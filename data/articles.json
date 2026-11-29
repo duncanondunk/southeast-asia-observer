@@ -1,5 +1,91 @@
 [
  {
+  "slug": "johor-singapore-rts-niise-trial-2026",
+  "title": "边境软件先上线：新柔地铁通关试运行与五分钟之外的账",
+  "subtitle": "12月两站模拟检验二维码与自动闸门；票价未定、认证未落，真正待解的是谁接住跨境人流",
+  "category": "经济产业",
+  "tags": [
+   "新柔地铁",
+   "一地两检",
+   "跨境治理",
+   "柔佛",
+   "新加坡",
+   "马来西亚",
+   "经济特区",
+   "移民",
+   "东南亚"
+  ],
+  "country": "马来西亚/新加坡",
+  "date": "2026-11-29",
+  "readingTime": 10,
+  "featured": false,
+  "summary": "据《星洲日报》报道，马来西亚12月1日起在新山与兀兰北试运行国家综合移民系统，检验二维码、自动闸门和两国海关移民检疫共址流程。5分钟车程之外，通关速度才决定每小时万人运力；车辆入境费上调与票价未定同时发生，新线不会自动带来繁荣，而是重新分配机会。",
+  "image": "images/articles/johor-singapore-rts-niise-trial-2026.jpg",
+  "imageCredit": "Pexels — photo 25227919",
+  "imageAccessed": "2026-11-29",
+  "imageAlt": "地铁站台上乘客正在上下车，车门敞开，站台灯光与轨道延伸至远处，象征跨境通勤的通关与运力考验。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "新柔地铁12月起试运行马国移民通关系统",
+    "url": "https://www.zaobao.com.sg/news/sea/story20261128-10071951",
+    "date": "2026-11-28"
+   },
+   {
+    "source": "The Star",
+    "title": "Full NIISe simulation at Bukit Chagar RTS station starts Dec 1, says Home Ministry",
+    "url": "https://www.thestar.com.my/news/nation/2026/11/27/full-niise-simulation-at-bukit-chagar-rts-station-starts-dec-1-says-home-ministry",
+    "date": "2026-11-27"
+   },
+   {
+    "source": "Bernama",
+    "title": "RTS Link: Who Will Reap Economic Benefits?",
+    "url": "https://www.bernama.com/en/bfokus/news.php?id=2637976",
+    "date": "2026-11-23"
+   },
+   {
+    "source": "Land Transport Authority (LTA)",
+    "title": "Updates for Foreign-Registered Vehicles Entering Singapore",
+    "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/updates-foreign-registered-vehicles-entering-singapore.html",
+    "date": "2026-02-06"
+   }
+  ],
+  "en": {
+   "title": "The border goes into beta: the RTS Link clearance trial and the ledger beyond five minutes",
+   "subtitle": "Two December simulations test QR codes and e-gates; fares and certification are pending, and the harder question is who captures the cross-border flow",
+   "category": "Economy & Industry",
+   "country": "Malaysia/Singapore",
+   "summary": "A December trial of Malaysia's NIISe system at Bukit Chagar and Woodlands North will test QR clearance, e-gates and co-located checks before the RTS Link opens. The five-minute ride is not the bottleneck: gate throughput is. With vehicle-entry fees rising and fares unset, the line will redistribute cross-border opportunity rather than create it automatically.",
+   "imageAlt": "Passengers board and alight from a metro train at a station platform, with open doors and tracks receding into the distance, evoking cross-border commuting and clearance capacity.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "Malaysia to trial immigration clearance system at RTS Link stations from December",
+     "url": "https://www.zaobao.com.sg/news/sea/story20261128-10071951",
+     "date": "2026-11-28"
+    },
+    {
+     "source": "The Star",
+     "title": "Full NIISe simulation at Bukit Chagar RTS station starts Dec 1, says Home Ministry",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/27/full-niise-simulation-at-bukit-chagar-rts-station-starts-dec-1-says-home-ministry",
+     "date": "2026-11-27"
+    },
+    {
+     "source": "Bernama",
+     "title": "RTS Link: Who Will Reap Economic Benefits?",
+     "url": "https://www.bernama.com/en/bfokus/news.php?id=2637976",
+     "date": "2026-11-23"
+    },
+    {
+     "source": "Land Transport Authority (LTA)",
+     "title": "Updates for Foreign-Registered Vehicles Entering Singapore",
+     "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/updates-foreign-registered-vehicles-entering-singapore.html",
+     "date": "2026-02-06"
+    }
+   ]
+  }
+ },
+ {
   "slug": "mahjong-remix-american-diaspora-heritage-2026",
   "title": "被「魔改」的麻将牌：美国热潮里的华裔文化焦虑",
   "subtitle": "搜索量暴涨4000%、一套牌卖400美元：美国麻将热争的不是玩法，而是谁有权把家庭记忆改造成商品并署名",
