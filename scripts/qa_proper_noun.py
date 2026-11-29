@@ -68,6 +68,10 @@ COMPOUND_PROTECT = [
     # carries this bug. Skip all currency occurrences and gloss 印尼 where
     # it stands for the country (e.g. 印尼人).
     "印尼盾",
+    # Prefix containment: 北京 inside the company name 北京石油化工工程有限公司
+    # (Beijing Petrochemical Engineering). Glossing the city mid-name produces
+    # "北京（Beijing）石油化工工程有限公司", which fragments the legal entity.
+    "北京石油化工工程有限公司",
 ]
 
 
