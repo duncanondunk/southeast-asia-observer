@@ -1,5 +1,66 @@
 [
  {
+  "slug": "mahjong-remix-american-diaspora-heritage-2026",
+  "title": "被「魔改」的麻将牌：美国热潮里的华裔文化焦虑",
+  "subtitle": "搜索量暴涨4000%、一套牌卖400美元：美国麻将热争的不是玩法，而是谁有权把家庭记忆改造成商品并署名",
+  "category": "华侨华人",
+  "tags": [
+   "华侨华人",
+   "麻将",
+   "文化认同",
+   "文化传承",
+   "文化挪用",
+   "离散叙事",
+   "美国",
+   "东南亚"
+  ],
+  "country": "美国",
+  "date": "2026-11-29",
+  "readingTime": 13,
+  "featured": false,
+  "summary": "据《纽约时报》报道，美国麻将热潮中，厂商把汉字牌面换成牛仔靴等图案，高价出售，引发华裔不满。争论表面是设计，实质是文化署名权：本土化不等于抹去来源，东南亚的经验说明文化活力来自使用，但改编必须留下出处。",
+  "image": "images/articles/mahjong-remix-american-diaspora-heritage-2026.jpg",
+  "imageCredit": "Pexels — photo 28996233",
+  "imageAccessed": "2026-11-29",
+  "imageAlt": "俯拍的传统麻将牌，汉字与筒条图案清晰可见，象征围绕牌面设计的文化归属之争。",
+  "references": [
+   {
+    "source": "中国侨网",
+    "title": "中国麻将在美国走红 美式「魔改」牌面引发争议",
+    "url": "https://www.chinaqw.com/hwjy/2026/11-25/414599.shtml",
+    "date": "2026-11-25"
+   },
+   {
+    "source": "凤凰网（转引《纽约时报》）",
+    "title": "搜索暴涨4000%，美国人排队学，麻将成出海新顶流",
+    "url": "https://news.ifeng.com/c/8yHadmIkych",
+    "date": "2026-11-23"
+   }
+  ],
+  "en": {
+   "title": "Remixing the tiles: mahjong's American boom and the diaspora's cultural anxiety",
+   "subtitle": "Searches up 4,000 per cent and sets sold for 400 dollars: the fight is over who may turn family memory into a product and sign it",
+   "category": "Overseas Chinese",
+   "country": "United States",
+   "summary": "A US mahjong boom has put premium sets with cowboy-boot tiles at odds with Chinese-American players who see their childhood New Year ritual stripped of its markers. The dispute is less about design than cultural credit: localisation is legitimate, but market dominance that hides origins turns shared memory into an uncredited product. Southeast Asia shows that use, not purity, keeps a tradition alive — yet adaptation still owes attribution.",
+   "imageAlt": "Overhead view of traditional mahjong tiles with clearly visible Chinese characters and suit symbols, evoking the dispute over tile design and cultural ownership.",
+   "references": [
+    {
+     "source": "China Qiao Wang",
+     "title": "Mahjong craze in the US sparks a dispute over Americanised tiles",
+     "url": "https://www.chinaqw.com/hwjy/2026/11-25/414599.shtml",
+     "date": "2026-11-25"
+    },
+    {
+     "source": "Ifeng (citing The New York Times)",
+     "title": "Searches up 4,000 per cent: mahjong becomes America’s latest tabletop craze",
+     "url": "https://news.ifeng.com/c/8yHadmIkych",
+     "date": "2026-11-23"
+    }
+   ]
+  }
+ },
+ {
   "slug": "china-cambodia-ream-tanks-drills-2026",
   "title": "坦克坐船出国：云壤港跑通的“最后一公里”",
   "subtitle": "解放军首次用071型两栖船坞登陆舰把主战坦克运到海外卸载；联合演习的课目写着反恐反海盗，装备清单却指向另一套预案",
