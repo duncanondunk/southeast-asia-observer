@@ -1,5 +1,79 @@
 [
  {
+  "slug": "indonesia-smart-cities-mou-2026",
+  "title": "500亿美元备忘录不是钱：印尼“十座智慧城市”的三道考题",
+  "subtitle": "十座城、150万套住房、500亿美元意向；地点与融资未明，真正的考题是把备忘录变成可入住的社区",
+  "category": "经济产业",
+  "tags": [
+   "印尼",
+   "智慧城市",
+   "主权财富基金",
+   "中印尼关系",
+   "住房",
+   "基础设施",
+   "技术转让",
+   "东南亚",
+   "城市治理"
+  ],
+  "country": "印尼",
+  "date": "2026-11-29",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据《南华早报》报道，印尼主权基金与陕西建工牵头财团签署500亿美元备忘录，拟建10座智慧城市、150万套住房。但地点、融资与采购均未公布；从备忘录到入住，还须跨过选址、融资、数据治理与本地就业几道关。签约金额不是外资到账。",
+  "image": "images/articles/indonesia-smart-cities-mou-2026.jpg",
+  "imageCredit": "Unsplash",
+  "imageAccessed": "2026-11-29",
+  "imageAlt": "建筑工地上，数名戴安全帽的工人站在开阔的施工区域俯瞰正在平整的场地，远处可见道路与施工机械，象征新城从蓝图走向建设。",
+  "references": [
+   {
+    "source": "南华早报 South China Morning Post",
+    "title": "Chinese group to develop 10 smart city sites in Indonesia under US$50 billion deal",
+    "url": "https://www.scmp.com/economy/global-economy/article/3375762/chinese-group-develop-10-smart-city-sites-indonesia-under-us50-billion-deal",
+    "date": "2026-11-26"
+   },
+   {
+    "source": "腾讯新闻",
+    "title": "印尼与中国达成四项战略合作协议，投资规模超过印尼去年全年外资总额",
+    "url": "https://news.qq.com/rain/a/20261124A08S7500",
+    "date": "2026-11-24"
+   },
+   {
+    "source": "Indonesian Post",
+    "title": "Indonesia Eyes 10 Smart Cities, 1.5 Million Homes in Deal With China",
+    "url": "http://indonesianpost.com/2026/11/26/indonesia-china-10-smart-cities-50-billion-deal",
+    "date": "2026-11-26"
+   }
+  ],
+  "en": {
+   "title": "A US$50 billion memo is not money: three tests for Indonesia's ten smart cities",
+   "subtitle": "Ten cities, 1.5 million homes, a US$50 billion MoU. With sites and financing undisclosed, the test is conversion into liveable communities",
+   "category": "Economy & Industry",
+   "country": "Indonesia",
+   "summary": "Indonesia's Danantara and a Shaanxi Construction-led consortium signed a US$50 billion MoU for ten smart cities with 1.5 million homes. No sites, financing or procurement have been disclosed. The real test is conversion into serviced, affordable communities, not the headline figure.",
+   "imageAlt": "Workers in hard hats stand on an open construction site overlooking graded land and equipment, evoking the step from urban blueprints to physical delivery.",
+   "references": [
+    {
+     "source": "South China Morning Post",
+     "title": "Chinese group to develop 10 smart city sites in Indonesia under US$50 billion deal",
+     "url": "https://www.scmp.com/economy/global-economy/article/3375762/chinese-group-develop-10-smart-city-sites-indonesia-under-us50-billion-deal",
+     "date": "2026-11-26"
+    },
+    {
+     "source": "Tencent News",
+     "title": "Indonesia and China sign four strategic cooperation agreements exceeding last year's total foreign investment",
+     "url": "https://news.qq.com/rain/a/20261124A08S7500",
+     "date": "2026-11-24"
+    },
+    {
+     "source": "Indonesian Post",
+     "title": "Indonesia Eyes 10 Smart Cities, 1.5 Million Homes in Deal With China",
+     "url": "http://indonesianpost.com/2026/11/26/indonesia-china-10-smart-cities-50-billion-deal",
+     "date": "2026-11-26"
+    }
+   ]
+  }
+ },
+ {
   "slug": "johor-singapore-rts-niise-trial-2026",
   "title": "边境软件先上线：新柔地铁通关试运行与五分钟之外的账",
   "subtitle": "12月两站模拟检验二维码与自动闸门；票价未定、认证未落，真正待解的是谁接住跨境人流",
