@@ -72,6 +72,13 @@ COMPOUND_PROTECT = [
     # (Beijing Petrochemical Engineering). Glossing the city mid-name produces
     # "北京（Beijing）石油化工工程有限公司", which fragments the legal entity.
     "北京石油化工工程有限公司",
+    # Prefix containment: 马尼拉 inside the bay name 马尼拉湾 (Manila Bay).
+    # Glossing the city mid-toponym produces "马尼拉（Manila）湾", which is
+    # not a valid place name. Seen in the 2026-11-30 Pamarawan article.
+    "马尼拉湾",
+    # Infix containment: 东南亚 inside the institute name 尤索夫伊萨东南亚研究院
+    # (ISEAS–Yusof Ishak Institute). Seen in the 2026-11-30 Myanmar article.
+    "尤索夫伊萨东南亚研究院",
 ]
 
 
