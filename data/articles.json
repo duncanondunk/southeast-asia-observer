@@ -1,5 +1,76 @@
 [
  {
+  "slug": "philippines-pamarawan-nature-based-breakwater-2026",
+  "title": "竹桩与蚝壳能否守住海岸：菲律宾帕马拉万的另一种治水账",
+  "subtitle": "两年未淹水是真的，造价口径打架、渔民失收也是真的；自然工法的考验在维护与补偿，不在竹竿本身",
+  "category": "气候变化",
+  "tags": [
+   "菲律宾",
+   "气候适应",
+   "洪涝",
+   "生态防波堤",
+   "海岸防护",
+   "红树林"
+  ],
+  "country": "菲律宾",
+  "date": "2026-11-30",
+  "readingTime": 10,
+  "featured": false,
+  "summary": "据《联合早报》报道，菲律宾帕马拉万村弃混凝土，改用竹桩与蚝壳建生态防波堤，两年未再进水。但造价口径不一、50余名渔民失去收入，竹材也会腐烂。自然工法要推广，须补齐维护预算、补偿机制与在地水文评估。",
+  "image": "images/articles/philippines-pamarawan-nature-based-breakwater-2026.jpg",
+  "imageCredit": "Unsplash",
+  "imageAccessed": "2026-11-30",
+  "imageAlt": "近岸礁石上浪花飞溅，海面延伸至薄雾中的远岸，象征海浪冲击下寻求韧性防护的低洼海岸社区。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "弃混凝土改用竹竿蚝壳 菲律宾首创生态防波堤护家园",
+    "url": "https://www.zaobao.com.sg/news/sea/story20261129-9962906",
+    "date": "2026-11-29"
+   },
+   {
+    "source": "法新社 AFP（经 Vietnam.vn 转述）",
+    "title": "菲律宾某岛屿应对海平面上升的独特方法",
+    "url": "https://www.vietnam.vn/zh-cn/doc-dao-cach-chong-nuoc-bien-dang-cao-tai-mot-hon-dao-cua-philippines",
+    "date": "2026-10-29"
+   },
+   {
+    "source": "Ocean Economist",
+    "title": "Philippine Village Uses Bamboo and Oyster Shells to Prevent Flooding",
+    "url": "https://oceaneconomist.com/articles/philippines-bamboo-coastal-flood-protection",
+    "date": "2026-11-14"
+   }
+  ],
+  "en": {
+   "title": "Bamboo poles and oyster shells: the other coastal defence ledger in Pamarawan",
+   "subtitle": "Two dry years are real; so are disputed costs and displaced fishers. The test of nature-based works lies in maintenance and compensation, not the poles themselves",
+   "category": "Climate Change",
+   "country": "Philippines",
+   "summary": "According to Lianhe Zaobao, Pamarawan swapped concrete for bamboo poles and oyster-shell breakwaters and stayed dry for two years. But cost estimates disagree, more than 50 fishers lost income, and bamboo decays. Replication needs maintenance budgets, compensation and site-specific hydrology.",
+   "imageAlt": "Waves breaking over a nearshore rock, with the sea stretching towards a hazy coastline, evoking a low-lying community seeking resilient coastal protection.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "Philippines builds first nature-based breakwater with bamboo poles and oyster shells",
+     "url": "https://www.zaobao.com.sg/news/sea/story20261129-9962906",
+     "date": "2026-11-29"
+    },
+    {
+     "source": "AFP (via Vietnam.vn)",
+     "title": "A Philippine island's unusual method of coping with rising sea levels",
+     "url": "https://www.vietnam.vn/zh-cn/doc-dao-cach-chong-nuoc-bien-dang-cao-tai-mot-hon-dao-cua-philippines",
+     "date": "2026-10-29"
+    },
+    {
+     "source": "Ocean Economist",
+     "title": "Philippine Village Uses Bamboo and Oyster Shells to Prevent Flooding",
+     "url": "https://oceaneconomist.com/articles/philippines-bamboo-coastal-flood-protection",
+     "date": "2026-11-14"
+    }
+   ]
+  }
+ },
+ {
   "slug": "thailand-silk-road-cup-khon-kaen-2026",
   "title": "丝路杯十年：东北泰国的中文比赛，真正测出的是什么",
   "subtitle": "12所高校、53部短视频、10届赛事，说明中文正在成为区域技能；但登场不等于就业，掌声也不等于岗位",
