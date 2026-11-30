@@ -1,5 +1,82 @@
 [
  {
+  "slug": "indonesia-fuel-subsidy-price-freeze-2026",
+  "title": "一万盾的沉默契约：普拉博沃燃料补贴的财政账单",
+  "subtitle": "当最富裕家庭拿走过半补贴，冻结油价不再是民生保护，而是一道谁付账、何时调价、能否公开账本的治理题",
+  "category": "经济产业",
+  "tags": [
+   "印尼",
+   "燃料补贴",
+   "财政赤字",
+   "印尼盾",
+   "生活成本",
+   "社会稳定",
+   "华商",
+   "东南亚",
+   "普拉博沃",
+   "石油",
+   "补贴",
+   "通货膨胀"
+  ],
+  "country": "印尼",
+  "date": "2026-11-30",
+  "readingTime": 12,
+  "featured": false,
+  "summary": "据《日经亚洲》报道，普拉博沃把汽油价冻结在每升10000印尼盾，2026年燃料补贴或达500万亿盾，逼近支出一成。世界银行指最富五分之一拿走过半好处，涨价讨论却已启动。文章认为，考题不是价格高低，而是谁付账、何时调价与能否公开账本。",
+  "image": "images/articles/indonesia-fuel-subsidy-price-freeze-2026.jpg",
+  "imageCredit": "Unsplash",
+  "imageAccessed": "2026-11-30",
+  "imageAlt": "一辆红色轿车停靠在城市建筑前，隐喻燃料补贴同样惠及高收入车主。",
+  "references": [
+   {
+    "source": "日经亚洲 Nikkei Asia",
+    "title": "Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy",
+    "url": "https://s.nikkei.com/4ATLoXR",
+    "date": "2026-11-27"
+   },
+   {
+    "source": "亚洲日报 Asia Daily",
+    "title": "Indonesia Weighs Fuel Price Rise as Subsidy Bill Strains Budget",
+    "url": "https://asiadaily.org/news/20851",
+    "date": "2026-11-27"
+   },
+   {
+    "source": "IDN Financials",
+    "title": "补贴前的Pertalite和Solar价格突破每升18000印尼盾",
+    "url": "https://www.idnfinancials.com/cn/news/71861/",
+    "date": "2026-11-27"
+   }
+  ],
+  "en": {
+   "title": "The quiet contract at 10,000 rupiah: Prabowo's fuel subsidy bill",
+   "subtitle": "When the richest households take more than half the subsidy, a frozen fuel price becomes a question of who pays, when to adjust and whether the ledger can be made public",
+   "category": "Economy & Industry",
+   "country": "Indonesia",
+   "summary": "Nikkei Asia reports that Prabowo's 10,000-rupiah fuel price freeze may cost 500 trillion rupiah in 2026, nearly a tenth of spending, while the richest fifth captures over half the benefit. The real test is who pays, when prices move and whether the ledger becomes public.",
+   "imageAlt": "A red car parked in front of urban buildings, evoking how fuel subsidies also benefit higher-income motorists.",
+   "references": [
+    {
+     "source": "Nikkei Asia",
+     "title": "Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy",
+     "url": "https://s.nikkei.com/4ATLoXR",
+     "date": "2026-11-27"
+    },
+    {
+     "source": "Asia Daily",
+     "title": "Indonesia Weighs Fuel Price Rise as Subsidy Bill Strains Budget",
+     "url": "https://asiadaily.org/news/20851",
+     "date": "2026-11-27"
+    },
+    {
+     "source": "IDN Financials",
+     "title": "Pre-subsidy Pertalite and Solar prices exceed 18,000 rupiah per litre",
+     "url": "https://www.idnfinancials.com/cn/news/71861/",
+     "date": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
   "slug": "myanmar-asean-exit-brinkmanship-2026",
   "title": "“退出东盟”是筹码：缅甸军政府的表演与东盟的考题",
   "subtitle": "真正的问题不是缅甸会不会退群，而是东盟能否把司法裁决与双边接触，翻译成可核验的政治代表权门槛",
