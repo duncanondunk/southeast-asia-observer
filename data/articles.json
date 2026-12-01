@@ -1,5 +1,89 @@
 [
  {
+  "slug": "malaysia-nvidia-customer-list-disclosure-2026",
+  "title": "客户名单：马来西亚为什么要追问英伟达把芯片卖给了谁",
+  "subtitle": "政府索要买家资料，暴露出东道国从房东到守门人的角色转换；名单能查买家，查不到算力去向",
+  "category": "经济产业",
+  "tags": [
+   "马来西亚",
+   "英伟达",
+   "人工智能",
+   "数据中心",
+   "出口管制",
+   "供应链",
+   "算力"
+  ],
+  "country": "马来西亚",
+  "date": "2026-12-01",
+  "readingTime": 12,
+  "featured": false,
+  "summary": "据《联合早报》报道，马来西亚要求英伟达交出客户资料，严防人工智能芯片经数据中心转出口。文章认为，客户名单只回答谁买的，答不了谁在用；在远程算力与多层租约下，东道国要从房东变守门人，透明必须双向，真正的考验是敢不敢拒绝订单。",
+  "image": "images/articles/malaysia-nvidia-customer-list-disclosure-2026.jpg",
+  "imageCredit": "Unsplash — photo 1591405351990-4726e331f141",
+  "imageAccessed": "2026-12-01",
+  "imageAlt": "两块电脑显卡并列摆放，黑色风扇与金属外壳占据画面，呼应围绕图形处理器买家身份的监管追问。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "为加强监督 马国要英伟达提供客户名单",
+    "url": "https://www.zaobao.com.sg/news/sea/story20261130-10083456",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "彭博社 Bloomberg（经 Business Faces 转述）",
+    "title": "Gigabyte Traces Shanghai-Reported Nvidia Server to Malaysian Buyer",
+    "url": "https://businessfaces.net/article/300899",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "纽约时报 The New York Times（经 Malaysia Times 转述）",
+    "title": "Alibaba used YTL’s Johor data centre to access Nvidia AI chips: NYT",
+    "url": "https://malaysia-times.com/en/articles/scoop-my-news-303425-alibaba-used-ytls-johor-data-centre-to-access-nvidia-ai-chips-nyt",
+    "date": "2026-11-20"
+   },
+   {
+    "source": "华尔街见闻 WallstreetCN（转引 The Information）",
+    "title": "出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%",
+    "url": "https://wallstreetcn.com/articles/3787038",
+    "date": "2026-12-01"
+   }
+  ],
+  "en": {
+   "title": "The Customer List: Why Malaysia Is Asking Nvidia Who Bought Its Chips",
+   "subtitle": "A demand for buyer names exposes the host's shift from landlord to gatekeeper; a list can identify a purchaser, not where the compute goes",
+   "category": "Economy & Industry",
+   "country": "Malaysia",
+   "summary": "Malaysia has asked Nvidia to disclose its customers, hoping to stop AI chips being re-exported through its data centres. A buyer list answers who purchased the hardware, not who consumes the compute or holds it as collateral. With remote access, layered leases and a US licensing regime reaching overseas halls, Kuala Lumpur is being pushed from landlord to gatekeeper. Effective oversight needs location tracking, beneficial ownership data and reciprocal transparency — and, finally, the willingness to refuse an order.",
+   "imageAlt": "Two computer graphics cards side by side, black cooling fans and metal casings filling the frame, evoking the regulatory question of who bought the chips.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "Malaysia asks Nvidia for customer list to strengthen oversight",
+     "url": "https://www.zaobao.com.sg/news/sea/story20261130-10083456",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "Bloomberg (via Business Faces)",
+     "title": "Gigabyte Traces Shanghai-Reported Nvidia Server to Malaysian Buyer",
+     "url": "https://businessfaces.net/article/300899",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "The New York Times (via Malaysia Times)",
+     "title": "Alibaba used YTL’s Johor data centre to access Nvidia AI chips: NYT",
+     "url": "https://malaysia-times.com/en/articles/scoop-my-news-303425-alibaba-used-ytls-johor-data-centre-to-access-nvidia-ai-chips-nyt",
+     "date": "2026-11-20"
+    },
+    {
+     "source": "WallstreetCN (citing The Information)",
+     "title": "Export curbs leave Nvidia GPUs idle as rental quotes fall over 30 per cent",
+     "url": "https://wallstreetcn.com/articles/3787038",
+     "date": "2026-12-01"
+    }
+   ]
+  }
+ },
+ {
   "slug": "sea-rice-farmers-climate-food-bill-2026",
   "title": "插秧日历失灵之后：东南亚稻米的账单，最后落在谁手里",
   "subtitle": "气候异常改写农时、压低单产，价格管制又把调整成本推给农民；东南亚真正缺的不是产量，而是可预期性",
