@@ -1,5 +1,81 @@
 [
  {
+  "slug": "sea-rice-farmers-climate-food-bill-2026",
+  "title": "插秧日历失灵之后：东南亚稻米的账单，最后落在谁手里",
+  "subtitle": "气候异常改写农时、压低单产，价格管制又把调整成本推给农民；东南亚真正缺的不是产量，而是可预期性",
+  "category": "气候变化",
+  "tags": [
+   "气候变化",
+   "东南亚",
+   "马来西亚",
+   "泰国",
+   "越南",
+   "农业",
+   "气候适应",
+   "厄尔尼诺",
+   "粮食安全",
+   "水稻",
+   "生活成本"
+  ],
+  "country": "东南亚",
+  "date": "2026-12-01",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据《南华早报》报道，马来西亚稻农因天气异常面临插秧提前、单产腰斩与成本上涨；泰国越南出口价升至近两年高位。文章认为，价格管制把调整压力推给生产端，补贴拖延更透支韧性，出路是恢复农时与政策的可预期性。",
+  "image": "images/articles/sea-rice-farmers-climate-food-bill-2026.jpg",
+  "imageCredit": "Pexels (pexels.com/photos/32975157)",
+  "imageAccessed": "2026-12-01",
+  "imageAlt": "一位农人弯腰在水田中插秧，身后是成排绿色秧苗与水面倒影，呼应农时被气候打乱的主题。",
+  "references": [
+   {
+    "source": "南华早报 South China Morning Post",
+    "title": "Southeast Asia's rice farmers are being squeezed. Your wallet could be next",
+    "url": "https://www.scmp.com/week-asia/economics/article/3375805/southeast-asias-rice-farmers-are-being-squeezed-your-wallet-could-be-next",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "雪兰莪媒体 Media Selangor",
+    "title": "学者促检讨稻米价格机制 缓解农耕成本压力保生计",
+    "url": "https://mediaselangor.com/zh/2026/11/408259",
+    "date": "2026-11-20"
+   },
+   {
+    "source": "台泰时报",
+    "title": "泰国稻农面临成本上涨压力 2026年主季稻米产量估减2.34%",
+    "url": "https://taithaitimes.com/article/detail/32455",
+    "date": "2026-11-19"
+   }
+  ],
+  "en": {
+   "title": "When the Planting Calendar Breaks: Who Pays for Southeast Asia's Rice?",
+   "subtitle": "Erratic weather rewrites planting dates and cuts yields, while price caps push adjustment onto farmers; what Southeast Asia lacks is predictability, not output",
+   "category": "Climate Change",
+   "country": "Southeast Asia",
+   "summary": "Erratic weather has pushed transplanting dates forward and halved yields in Malaysia, while Thai and Vietnamese export prices hit two-year highs. The article argues that price caps shift adjustment onto farmers and delayed subsidies erode resilience; the answer is predictability, not just volume.",
+   "imageAlt": "A farmer bends over a flooded paddy transplanting seedlings, rows of young green shoots and their reflection behind, evoking a planting calendar disrupted by climate change.",
+   "references": [
+    {
+     "source": "South China Morning Post",
+     "title": "Southeast Asia's rice farmers are being squeezed. Your wallet could be next",
+     "url": "https://www.scmp.com/week-asia/economics/article/3375805/southeast-asias-rice-farmers-are-being-squeezed-your-wallet-could-be-next",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "Media Selangor",
+     "title": "Scholars urge a review of rice pricing to ease farming costs and protect livelihoods",
+     "url": "https://mediaselangor.com/zh/2026/11/408259",
+     "date": "2026-11-20"
+    },
+    {
+     "source": "Tai Thai Times",
+     "title": "Thai rice farmers face rising costs; 2026 main-season output forecast down 2.34 per cent",
+     "url": "https://taithaitimes.com/article/detail/32455",
+     "date": "2026-11-19"
+    }
+   ]
+  }
+ },
+ {
   "slug": "thai-fujian-chamber-inauguration-2026",
   "title": "泰国前政要为华侨“站台”：闽商商会就职典礼里的中泰合作真问题",
   "subtitle": "两位泰国前政要在商会典礼上肯定华侨贡献；真正的问题是乡情网络能否变成可交付、可问责的产业接口",
