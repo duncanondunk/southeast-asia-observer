@@ -1,5 +1,91 @@
 [
  {
+  "slug": "philippines-trump-security-pledges-test-2026",
+  "title": "承诺的账单：菲律宾要怎样检验特朗普的“历史性”安全保证",
+  "subtitle": "军购贷款与客机大单构成华丽清单，装备名录和交付表却缺席；防务承诺不应按采购份额计价",
+  "category": "地缘政治",
+  "tags": [
+   "菲律宾",
+   "美国",
+   "美菲",
+   "南海",
+   "防务合作",
+   "军购",
+   "贸易",
+   "华商",
+   "小马科斯"
+  ],
+  "country": "菲律宾",
+  "date": "2026-12-01",
+  "readingTime": 13,
+  "featured": false,
+  "summary": "据《日经亚洲》报道，菲律宾正检验特朗普“历史性”安全承诺：军购贷款与专项赠与数额惊人，装备名录、条款和交付表却缺席，直升机要等到2029年；100%采购美国农产品能源的说法也被马尼拉否认。防务不应按采购份额计价，公开清单、剥离贸易、宽容多元经贸三问决定成色。",
+  "image": "images/articles/philippines-trump-security-pledges-test-2026.jpg",
+  "imageCredit": "Unsplash — photo 1474302770737-173ee21bab63",
+  "imageAccessed": "2026-12-01",
+  "imageAlt": "夕阳下停在机场跑道上的喷气式飞机，机身剪影与暖色天光构成装备采购承诺的注脚。",
+  "references": [
+   {
+    "source": "日经亚洲 Nikkei Asia",
+    "title": "Philippines tests Trump's 'historic' security pledges",
+    "url": "https://asia.nikkei.com/politics/defense/philippines-tests-trump-s-historic-security-pledges2",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "美国白宫 White House（经美国国务院事实简报）",
+    "title": "为美国工人达成历史性经济协议并巩固美国在亚洲的领导地位",
+    "url": "https://www.state.gov/translations/chinese/%E4%BA%8B%E5%AE%9E%E7%AE%80%E6%8A%A5%EF%BC%9A%E5%94%90%E7%BA%B3%E5%BE%B7%C2%B7%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%BB%E7%BB%9F%E4%B8%BA%E7%BE%8E%E5%9B%BD%E5%B7%A5%E4%BA%BA%E8%BE%BE%E6%88%90%E5%8E%86",
+    "date": "2026-11-18"
+   },
+   {
+    "source": "菲律宾星报 Philippine Star",
+    "title": "Philippines seeks 6 Chinooks under US loan package",
+    "url": "https://www.philstar.com/the-freeman/the-freeman/cebu-news/2026/11/27/2572953/philippines-seeks-6-chinooks-under-us-loan-package",
+    "date": "2026-11-27"
+   },
+   {
+    "source": "菲律宾每日问询者报 Inquirer",
+    "title": "PH, US eye $2-billion defense loan, expanded trade ties",
+    "url": "https://globalnation.inquirer.net/349116/ph-us-eye-2-billion-defense-loan-expanded-trade-ties",
+    "date": "2026-11-19"
+   }
+  ],
+  "en": {
+   "title": "The Bill for \"Historic\" Security: What the Philippines Is Being Asked to Test",
+   "subtitle": "Arms loans and airliner orders make a glossy inventory, but the weapons list and delivery schedule are missing; a security pledge should not carry a purchase receipt",
+   "category": "Geopolitics",
+   "country": "Philippines",
+   "summary": "Nikkei Asia reports that Manila is testing Trump's 'historic' security pledges: a US$2bn arms loan and US$400mn grant arrive without a weapons list, terms or delivery schedule, while the much-trumpeted 100 percent US sourcing pledge is disputed by Philippine officials. The article argues that deterrence cannot be measured in press-release totals, that the Mutual Defense Treaty should not be priced in purchase orders, and that Chinese Filipino businesses should not pay for great-power confrontation.",
+   "imageAlt": "A jet parked on an airport runway at sunset, its silhouette against warm light evoking the package of arms financing and airliner orders.",
+   "references": [
+    {
+     "source": "Nikkei Asia",
+     "title": "Philippines tests Trump's 'historic' security pledges",
+     "url": "https://asia.nikkei.com/politics/defense/philippines-tests-trump-s-historic-security-pledges2",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "The White House (via US State Department fact sheet)",
+     "title": "Historic economic deals for American workers and US leadership in Asia",
+     "url": "https://www.state.gov/translations/chinese/%E4%BA%8B%E5%AE%9E%E7%AE%80%E6%8A%A5%EF%BC%9A%E5%94%90%E7%BA%B3%E5%BE%B7%C2%B7%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%BB%E7%BB%9F%E4%B8%BA%E7%BE%8E%E5%9B%BD%E5%B7%A5%E4%BA%BA%E8%BE%BE%E6%88%90%E5%8E%86",
+     "date": "2026-11-18"
+    },
+    {
+     "source": "Philippine Star",
+     "title": "Philippines seeks 6 Chinooks under US loan package",
+     "url": "https://www.philstar.com/the-freeman/the-freeman/cebu-news/2026/11/27/2572953/philippines-seeks-6-chinooks-under-us-loan-package",
+     "date": "2026-11-27"
+    },
+    {
+     "source": "Inquirer",
+     "title": "PH, US eye $2-billion defense loan, expanded trade ties",
+     "url": "https://globalnation.inquirer.net/349116/ph-us-eye-2-billion-defense-loan-expanded-trade-ties",
+     "date": "2026-11-19"
+    }
+   ]
+  }
+ },
+ {
   "slug": "malaysia-nvidia-customer-list-disclosure-2026",
   "title": "客户名单：马来西亚为什么要追问英伟达把芯片卖给了谁",
   "subtitle": "政府索要买家资料，暴露出东道国从房东到守门人的角色转换；名单能查买家，查不到算力去向",
