@@ -1,5 +1,102 @@
 [
  {
+  "slug": "vietnam-mvista-licence-financing-gates-2026",
+  "title": "一张许可证之后：越南首条私营国际海缆的四道闸门",
+  "subtitle": "许可只证明政府放行：股权一成、融资两成、买家未定，海缆离现金流还有四道闸门",
+  "category": "经济产业",
+  "tags": [
+   "越南",
+   "海底光缆",
+   "数字基础设施",
+   "人工智能",
+   "东南亚",
+   "华商",
+   "数字主权",
+   "数据中心"
+  ],
+  "country": "越南",
+  "date": "2026-12-02",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据联合早报报道，越南向斯塔维安颁发首张私营国际海缆许可证，连接新马泰越四国，全长2500公里、设计容量每秒576太比特，2029年投用。许可证不等于工程量：融资谅解仅7000万美元，对4亿美元总预算；股权一成却承担815.6公里越南段，登陆审批与容量承购仍未落地。文章追问容量口径与开放接入成色。",
+  "image": "images/articles/vietnam-mvista-licence-financing-gates-2026.jpg",
+  "imageCredit": "Unsplash — photo 1451187580459-43490279c0fa",
+  "imageAccessed": "2026-12-02",
+  "imageAlt": "从太空俯瞰夜色中的地球弧面，城市灯火沿海岸线密集亮起，暗色海面与星空形成对比。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "越南企业获准铺设海底电缆 连接新马泰越四国",
+    "url": "https://www.zaobao.com/news/sea/story20261201-10089708",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "路透社 Reuters（经 Baird Maritime 转载）",
+    "title": "Vietnam grants licence for four-nation undersea data cable",
+    "url": "https://www.bairdmaritime.com/marine-projects/marine-infrastructure/vietnam-grants-licence-for-four-nation-undersea-data-cable",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "新华网 Xinhua",
+    "title": "First private submarine cable investment license issued in Vietnam",
+    "url": "https://english.news.cn/asiapacific/20261201/e3aa36b939a840a194e1b16b75b81c14/c.html",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "越南之声 VOV World",
+    "title": "Vietnam's first international submarine cable set to enter service by 2029",
+    "url": "https://vovworld.vn/news/vietnams-first-international-submarine-cable-set-to-enter-service-by-2029-2484656.vov5",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "The-Delta 行业分析",
+    "title": "Vietnam licenses its first private international submarine cable",
+    "url": "https://the-delta.io/article/vietnam-first-private-submarine-cable-licence-mvista-2026",
+    "date": "2026-12-01"
+   }
+  ],
+  "en": {
+   "title": "After the Licence: Four Gates Facing Vietnam's First Private International Cable",
+   "subtitle": "A permit proves permission, not demand: one-tenth equity, one-fifth pledged funding and no signed buyers stand between Hanoi and 2029",
+   "category": "Economy & Industry",
+   "country": "Vietnam",
+   "summary": "Lianhe Zaobao reports Vietnam has licensed Stavian HighTech's MViSTA cable linking four Southeast Asian countries: 2,500 km, 576 Tbps design capacity, service in 2029. A licence is not a finished project. US$70 million in pledged financing covers less than a fifth of the roughly US$400 million cost; a 10 percent stake carries the Vietnamese segment; landing approvals and capacity contracts remain outstanding. The analysis asks whose capacity numbers count and what open access really means.",
+   "imageAlt": "The curve of Earth at night seen from space, city lights glowing along coastlines against dark oceans and a star-filled sky.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "Vietnam firm licensed to lay undersea cable linking four countries",
+     "url": "https://www.zaobao.com/news/sea/story20261201-10089708",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "Reuters (via Baird Maritime)",
+     "title": "Vietnam grants licence for four-nation undersea data cable",
+     "url": "https://www.bairdmaritime.com/marine-projects/marine-infrastructure/vietnam-grants-licence-for-four-nation-undersea-data-cable",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "Xinhua",
+     "title": "First private submarine cable investment license issued in Vietnam",
+     "url": "https://english.news.cn/asiapacific/20261201/e3aa36b939a840a194e1b16b75b81c14/c.html",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "VOV World",
+     "title": "Vietnam's first international submarine cable set to enter service by 2029",
+     "url": "https://vovworld.vn/news/vietnams-first-international-submarine-cable-set-to-enter-service-by-2029-2484656.vov5",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "The-Delta",
+     "title": "Vietnam licenses its first private international submarine cable",
+     "url": "https://the-delta.io/article/vietnam-first-private-submarine-cable-licence-mvista-2026",
+     "date": "2026-12-01"
+    }
+   ]
+  }
+ },
+ {
   "slug": "sea-cross-border-qr-payments-2026",
   "title": "万亿门槛之后：东南亚二维码支付的国境问题",
   "subtitle": "1万亿美元说明规模，说明不了规则：三道门槛决定二维码能否真正越境",
