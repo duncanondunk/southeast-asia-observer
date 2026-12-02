@@ -1,5 +1,94 @@
 [
  {
+  "slug": "sea-cross-border-qr-payments-2026",
+  "title": "万亿门槛之后：东南亚二维码支付的国境问题",
+  "subtitle": "1万亿美元说明规模，说明不了规则：三道门槛决定二维码能否真正越境",
+  "category": "经济产业",
+  "tags": [
+   "东南亚",
+   "跨境支付",
+   "二维码支付",
+   "电子支付",
+   "金融科技",
+   "普惠金融",
+   "东盟",
+   "华商",
+   "印尼",
+   "泰国",
+   "侨汇",
+   "数据治理"
+  ],
+  "country": "东南亚",
+  "date": "2026-12-02",
+  "readingTime": 10,
+  "featured": false,
+  "summary": "据日经亚洲报道，东南亚非银行卡数字交易额2026年首超1万亿美元，东盟谋求更深二维码跨境联通。规模不等于一体化：技术、汇率清算与消费者保护三道门槛仍在；本币计价不等于定价权在本土。文章追问统计口径、规则制定权与退出权，指出华商应从收款人转为制度接口。",
+  "image": "images/articles/sea-cross-border-qr-payments-2026.jpg",
+  "imageCredit": "Unsplash — photo 1556740738",
+  "imageAccessed": "2026-12-02",
+  "imageAlt": "女店员站在柜台后，顾客伸手用手机贴近支付终端完成付款，柜台后是明亮的商业空间。",
+  "references": [
+   {
+    "source": "日经亚洲 Nikkei Asia",
+    "title": "'World leader' Southeast Asia targets even deeper cross-border QR payments",
+    "url": "https://asia.nikkei.com/spotlight/asean-money/world-leader-southeast-asia-targets-even-deeper-cross-border-qr-payments",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "RobotToday 行业简报（转引日经亚洲）",
+    "title": "ASEAN Targets Deeper Cross-Border QR Payments as Regional Noncard Transactions Top $1 Trillion",
+    "url": "https://robottoday.com/industry-briefing/asean-targets-deeper-cross-border-qr-payments-as-regional-noncard-transactions-top-1-trillion/19342",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "越南新闻网 Vietnam.vn",
+    "title": "传统市场的小商贩们也开始熟悉无现金支付方式",
+    "url": "https://www.vietnam.vn/zh-cn/tieu-thuong-cho-truyen-thong-lam-quen-voi-thanh-toan-khong-tien-mat",
+    "date": "2026-10-28"
+   },
+   {
+    "source": "亚洲银行家 The Asian Banker",
+    "title": "How can banks capture value as cross-border QR networks expand?",
+    "url": "https://live.theasianbanker.com/updates-and-articles/how-can-banks-capture-value-as-cross-border-qr-networks-expand",
+    "date": "2026-11-18"
+   }
+  ],
+  "en": {
+   "title": "Beyond the Trillion Threshold: The Border Question in Southeast Asia's QR Payments",
+   "subtitle": "One trillion dollars proves scale, not integration: three gates decide whether a QR code can really cross a border",
+   "category": "Economy & Industry",
+   "country": "Southeast Asia",
+   "summary": "Nikkei Asia reports that Southeast Asia's non-card digital transactions passed US$1 trillion in 2026 as ASEAN seeks deeper cross-border QR links. Scale is not integration: technical standards, FX settlement and consumer protection remain unsettled. The analysis asks who defines the metric, who writes the rules and whether participants can exit, arguing that Chinese merchants should move from cash collection to institutional interface.",
+   "imageAlt": "A shop assistant stands behind a counter as a customer brings a phone close to a payment terminal, with a bright commercial interior behind them.",
+   "references": [
+    {
+     "source": "Nikkei Asia",
+     "title": "'World leader' Southeast Asia targets even deeper cross-border QR payments",
+     "url": "https://asia.nikkei.com/spotlight/asean-money/world-leader-southeast-asia-targets-even-deeper-cross-border-qr-payments",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "RobotToday industry briefing, relaying Nikkei Asia",
+     "title": "ASEAN Targets Deeper Cross-Border QR Payments as Regional Noncard Transactions Top $1 Trillion",
+     "url": "https://robottoday.com/industry-briefing/asean-targets-deeper-cross-border-qr-payments-as-regional-noncard-transactions-top-1-trillion/19342",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "Vietnam.vn",
+     "title": "Traditional market vendors are getting used to cashless payments",
+     "url": "https://www.vietnam.vn/zh-cn/tieu-thuong-cho-truyen-thong-lam-quen-voi-thanh-toan-khong-tien-mat",
+     "date": "2026-10-28"
+    },
+    {
+     "source": "The Asian Banker",
+     "title": "How can banks capture value as cross-border QR networks expand?",
+     "url": "https://live.theasianbanker.com/updates-and-articles/how-can-banks-capture-value-as-cross-border-qr-networks-expand",
+     "date": "2026-11-18"
+    }
+   ]
+  }
+ },
+ {
   "slug": "philippines-chinese-wind-power-security-2026",
   "title": "安全顾虑挡不住风机：菲律宾海上风电的中国账本",
   "subtitle": "350万美元的运维中心比装机数字更能说明问题：当安全话术遇上电价表，最后谁让步",
