@@ -1,5 +1,80 @@
 [
  {
+  "slug": "philippines-chinese-wind-power-security-2026",
+  "title": "安全顾虑挡不住风机：菲律宾海上风电的中国账本",
+  "subtitle": "350万美元的运维中心比装机数字更能说明问题：当安全话术遇上电价表，最后谁让步",
+  "category": "经济产业",
+  "tags": [
+   "菲律宾",
+   "海上风电",
+   "明阳智能",
+   "能源转型",
+   "能源安全",
+   "安全化",
+   "台风",
+   "供应链",
+   "中菲关系",
+   "东南亚"
+  ],
+  "country": "菲律宾",
+  "date": "2026-12-02",
+  "readingTime": 9,
+  "featured": false,
+  "summary": "据南华早报报道，明阳智能拟在菲律宾投建350万美元风电运维中心，并共同开发600兆瓦海上风电项目。安全顾虑挡不住工程账：台风适配、交付周期与长期运维决定选择。文章追问审查的边界与双重下注的代价：真正的安全是可审计、可替换、可本地维护，而非把供应商挡在门外。",
+  "image": "images/articles/philippines-chinese-wind-power-security-2026.jpg",
+  "imageCredit": "Pexels — photo 33655747",
+  "imageAccessed": "2026-12-02",
+  "imageAlt": "一排白色海上风力发电机从海面延伸至天际，叶片与塔筒映衬浅色天空，呈现离岸风电的规模化开发。",
+  "references": [
+   {
+    "source": "南华早报 South China Morning Post",
+    "title": "Why the Philippines is betting on Chinese wind power amid security concerns",
+    "url": "https://www.scmp.com/week-asia/economics",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "新浪财经 Sina Finance（转引龙船风电网）",
+    "title": "明阳智能与菲律宾深化海上风电合作",
+    "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaawz8955315.shtml",
+    "date": "2026-11-26"
+   },
+   {
+    "source": "马尼拉时报 Manila Times",
+    "title": "China's Ming Yang Smart Energy Moves to Establish Offshore Wind Hub in the Philippines",
+    "url": "https://manilatimes.com/china-s-ming-yang-smart-energy-moves-to-establish-offshore-wind-hub-in-the-philippines",
+    "date": "2026-11"
+   }
+  ],
+  "en": {
+   "title": "Security Rhetoric Meets the Turbine Bill: Why the Philippines Is Turning to Chinese Offshore Wind",
+   "subtitle": "A US$3.5 million maintenance centre says more than headline capacity: when security rhetoric meets a tariff schedule, which ledger wins?",
+   "category": "Economy & Industry",
+   "country": "Philippines",
+   "summary": "SCMP reports that Mingyang plans a US$3.5 million maintenance centre in the Philippines and a 600MW offshore wind project. Security rhetoric meets an engineering ledger: typhoon resilience, delivery time and lifetime operations decide the choice. The real question is what security review should scrutinise, and what dual-track diplomacy costs when turbine maintenance, prices and jobs share the same ledger.",
+   "imageAlt": "A row of white offshore wind turbines stretching over the sea under a pale sky, their towers and blades showing the scale of offshore wind development.",
+   "references": [
+    {
+     "source": "South China Morning Post",
+     "title": "Why the Philippines is betting on Chinese wind power amid security concerns",
+     "url": "https://www.scmp.com/week-asia/economics",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "Sina Finance, relaying Longchuan Wind Power Network",
+     "title": "Mingyang Smart Energy deepens offshore wind cooperation with the Philippines",
+     "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaawz8955315.shtml",
+     "date": "2026-11-26"
+    },
+    {
+     "source": "Manila Times",
+     "title": "China's Ming Yang Smart Energy Moves to Establish Offshore Wind Hub in the Philippines",
+     "url": "https://manilatimes.com/china-s-ming-yang-smart-energy-moves-to-establish-offshore-wind-hub-in-the-philippines",
+     "date": "2026-11"
+    }
+   ]
+  }
+ },
+ {
   "slug": "chinese-cuisine-unesco-heritage-diaspora-2026",
   "title": "谁来代表中餐：非遗名录之外的半部侨史",
   "subtitle": "申遗承认的是知识与实践，申报却由国家提交；南洋灶台上的再创造，才是这套遗产仍在生长的证据",

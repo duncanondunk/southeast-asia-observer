@@ -2,6 +2,13 @@
  "version": "2026-12-02",
  "rule": "同一 core_material 不得发布≥2次，除非满足例外之一：研究视角实质变化 / 出现新材料 / 事件根本转折 / 产生新热点。film:Dear You 已存在3篇，属历史遗留，今后禁止再发。",
  "materials": {
+  "project:菲律宾引入明阳智能海上风电与本地运维中心·安全顾虑与电价账(2026-11)": {
+   "slugs": [
+    "philippines-chinese-wind-power-security-2026"
+   ],
+   "exception": null,
+   "note": "全新素材：核心为西内格罗600兆瓦漂浮式项目与北吕宋2吉瓦合作，以及350万美元本地运维中心所代表的服务绑定；与既有东南亚能源安全、菲律宾电价、中菲经贸类条目的焦点不同。"
+  },
   "event:CPTPP河内会议启动印尼菲律宾与阿联酋加入谈判(2026-11)": {
    "slugs": [
     "cptpp-expansion-indonesia-philippines-2026"
