@@ -1,5 +1,82 @@
 [
  {
+  "slug": "us-rv-lauan-borneo-deforestation-offtrack-2026",
+  "title": "房车卖的是旷野，账单却寄到婆罗洲",
+  "subtitle": "调查揭美国房车业每天约砍500棵印尼热带树；“合法”木材为何挡不住毁林，认证成本又为何不是借口",
+  "category": "气候变化",
+  "tags": [
+   "印尼",
+   "美国",
+   "东南亚",
+   "供应链",
+   "零毁林",
+   "原住民",
+   "环境",
+   "欧盟",
+   "棕榈油",
+   "关税",
+   "房车",
+   "木材"
+  ],
+  "country": "印尼",
+  "date": "2026-12-03",
+  "readingTime": 10,
+  "featured": false,
+  "summary": "据《联合早报》报道，两家环保组织调查发现，美国房车业每天约砍500棵印尼热带树，三家胶合板厂占其对美出口38%。文章指出，印尼的“合法”木材体系不等于无毁林，行业协会一边以“不可替代”挡责，一边迅速游说关税豁免；认证成本每车最多20美元（约144元人民币），仅占巨头利润约1%。",
+  "image": "images/articles/us-rv-lauan-borneo-deforestation-offtrack-2026.jpg",
+  "imageCredit": "Unsplash — photo 1504280390367-361c6d9f38f4",
+  "imageAccessed": "2026-12-03",
+  "imageAlt": "晨雾中的林间草地搭起数顶橙红色帐篷，远处树木与山峦隐约可见，画面传达亲近自然的户外露营氛围。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "日砍约500棵热带树木 环保报告揭美房车业涉印尼非法伐木",
+    "url": "https://www.zaobao.com.sg/news/sea/story20261202-10090437",
+    "date": "2026-12-02"
+   },
+   {
+    "source": "地球之眼 Earthsight",
+    "title": "Off Track: American RV makers still driving deforestation in Borneo",
+    "url": "https://www.earthsight.org.uk/news/off-track-latest",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "地球之眼 Earthsight",
+    "title": "America's RVs driving rainforest destruction",
+    "url": "https://www.earthsight.org.uk/news/off-track-press",
+    "date": "2026-11-30"
+   }
+  ],
+  "en": {
+   "title": "The Open Road, the Bill from Borneo",
+   "subtitle": "An investigation links America's RV industry to 500 tropical trees felled daily in Indonesia — and asks why \"legal\" timber is not deforestation-free",
+   "category": "Climate Change",
+   "country": "Indonesia",
+   "summary": "Lianhe Zaobao reports that two NGOs linked America's RV industry to about 500 tropical trees felled daily in Indonesia, with three mills supplying 38 percent of lauan exports to the US. The article argues that Indonesian legality certification is not deforestation-free, that certification would add at most US$20 per vehicle, and that the industry lobbies faster for tariff exemptions than for procurement reform.",
+   "imageAlt": "Orange-red tents pitched on a misty forest clearing at dawn, with trees and hills fading into the background.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "500 tropical trees felled daily: US RV industry linked to illegal Indonesian logging",
+     "url": "https://www.zaobao.com.sg/news/sea/story20261202-10090437",
+     "date": "2026-12-02"
+    },
+    {
+     "source": "Earthsight",
+     "title": "Off Track: American RV makers still driving deforestation in Borneo",
+     "url": "https://www.earthsight.org.uk/news/off-track-latest",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "Earthsight",
+     "title": "America's RVs driving rainforest destruction",
+     "url": "https://www.earthsight.org.uk/news/off-track-press",
+     "date": "2026-11-30"
+    }
+   ]
+  }
+ },
+ {
   "slug": "jetro-chinese-rivals-japanese-firms-thailand-2026",
   "title": "日企把中企列为头号对手：泰国榜单换人了，东南亚产业秩序也在换",
   "subtitle": "日本贸易振兴机构调查显示中企在14个可比市场成为日企头号对手，成本之外，决策速度与本地网络才是关键变量",

@@ -3004,6 +3004,15 @@
    ],
    "exception": null,
    "note": "全新素材（日经亚洲 2026-12-01，转引 JETRO 8—9月对81个国家和地区17577家日企调查）：15个可比市场中14个日企更多点名中企为最大对手，泰国中企由第三升至第一。与 event:泰国中资EV投资首超日本、industry:中国车企泰国EV产业链、event:东盟电气化汽车销量飙升等条目区分：本篇核心素材为日企竞争认知调查本身，而非销量、投资额或产业链事实。"
+  },
+  "investigation:美国房车业柳桉木胶合板供应链与印尼婆罗洲毁林·非法采伐(Off Track,2026-11)": {
+   "core_material": "investigation:美国房车业柳桉木胶合板供应链与印尼婆罗洲毁林·非法采伐(Off Track,2026-11)",
+   "slugs": [
+    "us-rv-lauan-borneo-deforestation-offtrack-2026"
+   ],
+   "exception": null,
+   "note": "与 policy:欧盟零毁林法规EUDR与东南亚橡胶棕榈上游(2026-11) 不同：那篇讨论欧盟法规与橡胶/棕榈上游，本篇聚焦美国房车需求侧、印尼柳桉胶合板供应链、Lacey Act 与 TREE Act 的监管空白、部落圣树与认证成本。源：联合早报2026-12-02转引美联社，原始报告 Earthsight/Auriga Nusantara《Off Track》2026-11-30。",
+   "added": "2026-12-03"
   }
  }
 }
