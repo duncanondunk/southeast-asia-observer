@@ -1,5 +1,56 @@
 [
  {
+  "slug": "penang-clan-jetties-living-heritage-2026",
+  "title": "槟城姓氏桥：一座“桥”上的宗族互助与活态侨史",
+  "subtitle": "从闽南宗族的互助契约到世界遗产的门票，桥上居民如何在旅游与居住权之间守住自己的历史",
+  "category": "华侨华人",
+  "tags": [
+   "华侨华人",
+   "马来西亚",
+   "槟城",
+   "姓氏桥",
+   "宗族",
+   "文化遗产",
+   "寻根",
+   "南洋",
+   "口述史",
+   "东南亚"
+  ],
+  "country": "马来西亚",
+  "date": "2026-12-03",
+  "readingTime": 13,
+  "featured": false,
+  "summary": "据中国侨网报道，槟城乔治市现存7座姓氏桥，2008年随老城区列入世界遗产。文章指出，一桥一姓的聚落本质是闽南宗族的互助契约，同姓扎堆同一行当；桥上居民世代口述南侨机工出征史，厦门宗亲以族谱、奖学金和祭祖维系双向网络。申遗保住木屋，也把居民推到旅游与居住权的张力中，活态遗产不能只剩打卡布景。",
+  "image": "images/articles/penang-clan-jetties-living-heritage-2026.jpg",
+  "imageCredit": "Pexels — photo 37903229",
+  "imageAccessed": "2026-12-03",
+  "imageAlt": "槟城乔治市的海边高脚木屋聚落，深色木屋沿木板栈道伸向海面，一名居民坐在屋外的木平台上。",
+  "references": [
+   {
+    "source": "中国侨网（转引《人民日报海外版》）",
+    "title": "马来西亚槟城有一处姓氏桥——叫桥不是桥 桥上住着侨",
+    "url": "https://www.chinaqw.com/qwxs/2026/12-02/414838.shtml",
+    "date": "2026-12-02"
+   }
+  ],
+  "en": {
+   "title": "Penang’s Clan Jetties: Kinship, Survival and the Problem of Living Heritage",
+   "subtitle": "From a Minnan mutual-aid contract to a World Heritage ticket: how jetty residents defend their history between tourism and tenure",
+   "category": "Overseas Chinese",
+   "country": "Malaysia",
+   "summary": "China Qiao Wang reports that Penang's seven surviving clan jetties, inscribed with George Town's historic core in 2008, are less bridges than stilt settlements built on surname-based mutual aid. Each clan held a trade; residents still recount the South Seas mechanics who left Lim Jetty for wartime Yunnan, while Xiamen clansmen sustain genealogies, scholarships and ancestral rites. Heritage status saved the houses but turned residents into exhibits, raising questions about tenure and the price of a 'living' monument.",
+   "imageAlt": "Wooden stilt houses above the water at Penang’s clan jetties, with a resident sitting outside a weathered timber house along the boardwalk.",
+   "references": [
+    {
+     "source": "China Qiao Wang (via People’s Daily Overseas Edition)",
+     "title": "Penang’s clan jetties: a bridge that is not a bridge, and the overseas Chinese who live on it",
+     "url": "https://www.chinaqw.com/qwxs/2026/12-02/414838.shtml",
+     "date": "2026-12-02"
+    }
+   ]
+  }
+ },
+ {
   "slug": "vietnam-mvista-licence-financing-gates-2026",
   "title": "一张许可证之后：越南首条私营国际海缆的四道闸门",
   "subtitle": "许可只证明政府放行：股权一成、融资两成、买家未定，海缆离现金流还有四道闸门",
