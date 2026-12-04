@@ -1,5 +1,105 @@
 [
  {
+  "slug": "indonesia-singapore-green-power-27-cents-2026",
+  "title": "27美分一度电：印尼给新加坡的“主权溢价”，谁来决定价格",
+  "subtitle": "印尼把对新加坡的绿电报价定在每千瓦时27美分，远高于光伏发电成本；总统、部长与主权基金权责错位，让一份承诺变成投资风险评估题",
+  "category": "气候变化",
+  "tags": [
+   "印尼",
+   "新加坡",
+   "东南亚",
+   "绿色电力",
+   "跨境电力",
+   "电网",
+   "太阳能",
+   "能源转型",
+   "能源安全",
+   "资源民族主义",
+   "电力"
+  ],
+  "country": "印尼",
+  "date": "2026-12-04",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据《联合早报》报道，印尼拟以每千瓦时27美分向新加坡出口绿电，比当地管制电价高约22%。文章指出，报价远高于光伏成本，却缺执行协议、许可期限与规则稳定性；总统、部长与主权基金权责交错，巴淡岛组件厂已因不确定而撤离。主权溢价若无制度承接，只会抬高双方风险。",
+  "image": "images/articles/indonesia-singapore-green-power-27-cents-2026.jpg",
+  "imageCredit": "Unsplash — photo 1508514177221-188b1cf16e9d",
+  "imageAccessed": "2026-12-04",
+  "imageAlt": "一排排深蓝色太阳能光伏板沿草地铺开，上方是蓝天与流云，呈现大规模光伏发电场的开阔景象。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "印尼拟对新加坡出口绿电 报价较本地住家受管制电价高逾两成",
+    "url": "https://www.zaobao.com.sg/news/sea/story20261203-10098468",
+    "date": "2026-12-03"
+   },
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "新加坡印尼签三项谅解备忘录 推动电力贸易与低碳发展",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20250613-6731399",
+    "date": "2025-06-14"
+   },
+   {
+    "source": "海峡时报 The Straits Times",
+    "title": "Indonesia energy minister proposes price of 27 US cents per kWh for electricity exports to Singapore",
+    "url": "https://www.straitstimes.com/asia/se-asia/indonesias-bahlil-proposes-price-of-27-us-cents-per-kwh-for-electricity-exports-to-singapore",
+    "date": "2026-12-03"
+   },
+   {
+    "source": "时代财智 Fortune Times",
+    "title": "印尼百吉瓦太阳能雄心遇阻 对新加坡清洁电力出口卡关",
+    "url": "https://www.fortunetimes.sg/cn?p=62657",
+    "date": "2026-11-30"
+   },
+   {
+    "source": "安塔拉通讯社 ANTARA",
+    "title": "Indonesia proposes 27-cent per kWh tariff for Singapore power exports",
+    "url": "https://en.antaranews.com/news/446911/indonesia-proposes-27-cent-per-kwh-tariff-for-singapore-power-exports",
+    "date": "2026-12-02"
+   }
+  ],
+  "en": {
+   "title": "The Price of Sovereignty: Indonesia's 27-Cent Power Offer to Singapore",
+   "subtitle": "Indonesia's 27-cent offer to Singapore sits far above solar generation costs, but the real obstacle is an unsigned deal, five-year permits and a tug of war over who can sell the power",
+   "category": "Climate Change",
+   "country": "Indonesia",
+   "summary": "Lianhe Zaobao reports Indonesia's proposal to sell green power to Singapore at US$0.27 per kWh, about 22 percent above the city-state's regulated household tariff. The article argues that the premium rests on political leverage rather than project economics: generation costs are far lower, no implementing agreement exists, permits are reviewed every five years while projects need twenty-five, and a Batam module maker has already left. Sovereignty without rules prices itself.",
+   "imageAlt": "Rows of dark blue solar photovoltaic panels stretch across a grassy field beneath a bright blue sky with wispy clouds.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "Indonesia proposes green power exports to Singapore at 27 US cents per kWh, over 20 percent above regulated household tariff",
+     "url": "https://www.zaobao.com.sg/news/sea/story20261203-10098468",
+     "date": "2026-12-03"
+    },
+    {
+     "source": "Lianhe Zaobao",
+     "title": "Singapore and Indonesia sign three MOUs on cross-border power trade and low-carbon development",
+     "url": "https://www.zaobao.com.sg/news/singapore/story20250613-6731399",
+     "date": "2025-06-14"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Indonesia energy minister proposes price of 27 US cents per kWh for electricity exports to Singapore",
+     "url": "https://www.straitstimes.com/asia/se-asia/indonesias-bahlil-proposes-price-of-27-us-cents-per-kwh-for-electricity-exports-to-singapore",
+     "date": "2026-12-03"
+    },
+    {
+     "source": "Fortune Times",
+     "title": "Indonesia’s 100 GW solar ambition stalls as clean-power exports to Singapore remain stuck",
+     "url": "https://www.fortunetimes.sg/cn?p=62657",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "ANTARA",
+     "title": "Indonesia proposes 27-cent per kWh tariff for Singapore power exports",
+     "url": "https://en.antaranews.com/news/446911/indonesia-proposes-27-cent-per-kwh-tariff-for-singapore-power-exports",
+     "date": "2026-12-02"
+    }
+   ]
+  }
+ },
+ {
   "slug": "manila-binondo-chinatown-fire-2026",
   "title": "大火之后：马尼拉唐人街的安全账，谁来埋单",
   "subtitle": "岷伦洛火灾烧毁数百户人家：密度、电线与志愿消防队之间，缺的是把遗产当住房来治理的制度",
