@@ -1,5 +1,94 @@
 [
  {
+  "slug": "sea-data-centre-china-risk-premium-2026",
+  "title": "「中国风险」挡不住机房：东南亚数据中心的账单换了人付",
+  "subtitle": "芯片转口丑闻没有让机房停建，却把合规、融资与守门人成本写进了东南亚数据中心的账本",
+  "category": "经济产业",
+  "tags": [
+   "东南亚",
+   "新加坡",
+   "马来西亚",
+   "英伟达",
+   "数据中心",
+   "出口管制",
+   "算力",
+   "人工智能",
+   "供应链",
+   "华商",
+   "半导体",
+   "经济产业"
+  ],
+  "country": "东南亚",
+  "date": "2026-12-04",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据《南华早报》报道，芯片转口丑闻与133亿美元合约记录把东南亚数据中心推上合规前线。风险没有挡住扩建，却重定了成本归属：最终用户筛查、融资不确定性与本地守门人责任，正在决定下一轮资本流向。",
+  "image": "images/articles/sea-data-centre-china-risk-premium-2026.jpg",
+  "imageCredit": "Unsplash — photo 1550751827-4bd374c3f58b",
+  "imageAccessed": "2026-12-04",
+  "imageAlt": "深色背景中，一块电路板的线路纹理被冷白色光线照亮，细密的电路走线构成几何图案，向画面深处延伸。",
+  "references": [
+   {
+    "source": "南华早报 South China Morning Post",
+    "title": "‘China risk’ won’t halt Southeast Asia’s data centre boom",
+    "url": "https://www.scmp.com/opinion/asia-opinion/article/3376672/china-risk-wont-halt-southeast-asias-data-centre-boom",
+    "date": "2026-12-03"
+   },
+   {
+    "source": "路透社 Reuters",
+    "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+    "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "纽约时报 The New York Times",
+    "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+    "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "南华早报 South China Morning Post",
+    "title": "US export curbs could push US$20 billion China AI chip spending local firms: Nomura",
+    "url": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
+    "date": "2026-12-03"
+   }
+  ],
+  "en": {
+   "title": "\"China risk\" won't stop the server halls — it just changes who pays",
+   "subtitle": "The chip-diversion scandal has not stopped construction — it has written compliance, financing and gatekeeping costs into the region's ledger",
+   "category": "Economy & Industry",
+   "country": "Southeast Asia",
+   "summary": "The SCMP argues that the Nvidia chip-diversion scandal has repriced, not halted, Southeast Asia's data centre boom. The $13.3 billion Megaspeed ledger and nearly 400 servers found in China show how remote compute became a controlled export. Compliance screening, financing risk and local gatekeeping now determine who captures the next round of capital — the region's test is preserving its own rhythm inside someone else's rules.",
+   "imageAlt": "A close-up of a circuit board lit by cold white light, its fine conductive traces forming geometric patterns that recede into the dark background.",
+   "references": [
+    {
+     "source": "South China Morning Post",
+     "title": "‘China risk’ won’t halt Southeast Asia’s data centre boom",
+     "url": "https://www.scmp.com/opinion/asia-opinion/article/3376672/china-risk-wont-halt-southeast-asias-data-centre-boom",
+     "date": "2026-12-03"
+    },
+    {
+     "source": "Reuters",
+     "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+     "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+     "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "US export curbs could push US$20 billion China AI chip spending local firms: Nomura",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
+     "date": "2026-12-03"
+    }
+   ]
+  }
+ },
+ {
   "slug": "singapore-neutrality-us-china-ignored-2026",
   "title": "被两端忽视的中立：新加坡的真实账单",
   "subtitle": "美方以301调查提出最高20%拟议关税，公积金制度亦被审视；中立不是免费姿态，而是一项需要两端共同承认的规则服务",
