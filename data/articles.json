@@ -1,5 +1,82 @@
 [
  {
+  "slug": "manila-binondo-chinatown-fire-2026",
+  "title": "大火之后：马尼拉唐人街的安全账，谁来埋单",
+  "subtitle": "岷伦洛火灾烧毁数百户人家：密度、电线与志愿消防队之间，缺的是把遗产当住房来治理的制度",
+  "category": "华侨华人",
+  "tags": [
+   "华侨华人",
+   "菲律宾",
+   "马尼拉",
+   "唐人街",
+   "东南亚",
+   "侨社",
+   "社区",
+   "灾害",
+   "城市治理",
+   "公共安全",
+   "文化遗产",
+   "志愿消防"
+  ],
+  "country": "菲律宾",
+  "date": "2026-12-04",
+  "readingTime": 10,
+  "featured": false,
+  "summary": "据中国侨网报道，12月3日马尼拉岷伦洛唐人街火灾造成数百栋房屋损毁、数百户家庭流离失所。文章指出，密度、易燃建材与老化电线叠加使街区高危；华人志愿消防队长期补位，不能替代规划、检查与改造资金。活态遗产的底线，是让居民住得安全。",
+  "image": "images/articles/manila-binondo-chinatown-fire-2026.jpg",
+  "imageCredit": "Pexels — photo 35924340",
+  "imageAccessed": "2026-12-04",
+  "imageAlt": "马尼拉唐人街街景，红灯笼与金色龙柱上方密布交错的架空电线，店铺与楼上住宅紧贴，一名居民倚在窗边。",
+  "references": [
+   {
+    "source": "中国侨网",
+    "title": "菲律宾马尼拉唐人街发生火灾 数百户家庭流离失所",
+    "url": "https://www.chinaqw.com/hqhr/2026/12-03/414960.shtml",
+    "date": "2026-12-03"
+   },
+   {
+    "source": "中国侨网（2024年报道，腾讯新闻转载）",
+    "title": "火灾已致11死，全球最老唐人街怎样了？",
+    "url": "https://news.qq.com/rain/a/20240804A03DBP00",
+    "date": "2024-08-04"
+   },
+   {
+    "source": "维基百科 Wikipedia",
+    "title": "Binondo",
+    "url": "https://en.wikipedia.org/wiki/Binondo",
+    "date": "2026-12-04"
+   }
+  ],
+  "en": {
+   "title": "After the Flames: Manila's Chinatown and the Cost of Surviving Density",
+   "subtitle": "A fourth-alarm fire in Binondo destroyed hundreds of homes; heritage status and volunteer brigades cannot replace planning, inspection and retrofit",
+   "category": "Overseas Chinese",
+   "country": "Philippines",
+   "summary": "China Qiao Wang reports that a 3 December fire in Manila's Binondo destroyed hundreds of homes and displaced hundreds of families. Density, flammable materials and ageing wiring made the blaze predictable; the district's celebrated volunteer fire brigades cannot substitute for planning, inspections and retrofit funding. Preserving living heritage must begin with residents' right to live safely.",
+   "imageAlt": "A Manila Chinatown street where red lanterns and a golden dragon pole sit beneath a dense web of overhead cables, with shops below upper-floor homes and a resident at a window.",
+   "references": [
+    {
+     "source": "China Qiao Wang",
+     "title": "Fire in Manila's Chinatown leaves hundreds of families homeless",
+     "url": "https://www.chinaqw.com/hqhr/2026/12-03/414960.shtml",
+     "date": "2026-12-03"
+    },
+    {
+     "source": "China Qiao Wang (2024 report, via Tencent News)",
+     "title": "Eleven dead in a fire: how is the world's oldest Chinatown?",
+     "url": "https://news.qq.com/rain/a/20240804A03DBP00",
+     "date": "2024-08-04"
+    },
+    {
+     "source": "Wikipedia",
+     "title": "Binondo",
+     "url": "https://en.wikipedia.org/wiki/Binondo",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ },
+ {
   "slug": "china-identities-southeast-asia-expectations-2026",
   "title": "三张面孔的北京：东南亚究竟在面对哪一个中国",
   "subtitle": "全球南方、大国能力、领导期待——三重身份彼此拉扯时，小国该相信哪一张面孔",
