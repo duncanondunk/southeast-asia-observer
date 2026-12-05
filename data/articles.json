@@ -1,5 +1,81 @@
 [
  {
+  "slug": "indonesia-danantara-soe-consolidation-2026",
+  "title": "关掉一千家国企之后：普拉博沃的效率账本，谁来验证",
+  "subtitle": "从1074家到约70家，印尼把国家瘦身写成招商说明书；但利润数字、审计口径与公共责任，才是这场改革的真正考题",
+  "category": "经济产业",
+  "tags": [
+   "印尼",
+   "普拉博沃",
+   "国有企业",
+   "主权财富基金",
+   "反腐败",
+   "财政赤字",
+   "公司治理",
+   "投资",
+   "纳土纳",
+   "东南亚",
+   "经济产业"
+  ],
+  "country": "印尼",
+  "date": "2026-12-05",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据南华早报报道，普拉博沃宣布截至12月2日已解散400家国企，2027年8月前仅保留约70家。国家瘦身被写成招商话术：节省、利润与开放港口机场同时登场。但基金回报率、子公司夹层与审计口径表明，真正的考题不是关多少家，而是能否交代谁受益、谁负责。",
+  "image": "images/articles/indonesia-danantara-soe-consolidation-2026.jpg",
+  "imageCredit": "Unsplash — photo 1521737604893-d14cc237f11d",
+  "imageAccessed": "2026-12-05",
+  "imageAlt": "数名同事围坐在长桌旁使用笔记本电脑讨论，桌上有绿植，体现治理与审计团队围绕国企账本讨论的场景。",
+  "references": [
+   {
+    "source": "南华早报 South China Morning Post",
+    "title": "Indonesia's Prabowo defends tough reforms, warns of more firings in anti-corruption drive",
+    "url": "https://www.scmp.com/week-asia/people/article/3376742/indonesias-prabowo-defends-tough-reforms-warns-more-firings-anti-corruption-drive",
+    "date": "2026-12-04"
+   },
+   {
+    "source": "路透社 Reuters（经 Kontan English）",
+    "title": "Indonesia's Danantara to Cut State Companies from 1,000 to 70 by 2027, Prabowo Says",
+    "url": "https://english.kontan.co.id/news/indonesias-danantara-to-cut-state-companies-from-1000-to-70-by-2027-prabowo-says",
+    "date": "2026-12-03"
+   },
+   {
+    "source": "雅加达邮报 The Jakarta Post",
+    "title": "House chides Danantara about overseas investments",
+    "url": "https://www.thejakartapost.com/business/2026/11/27/house-chides-danantara-about-overseas-investments",
+    "date": "2026-11-27"
+   }
+  ],
+  "en": {
+   "title": "After a Thousand State Firms: Who Audits Prabowo's Efficiency Ledger?",
+   "subtitle": "Indonesia is shrinking its state sector from 1,074 firms to about 70 as a pitch to investors. The real test is auditable returns, not press-release arithmetic",
+   "category": "Economy & Industry",
+   "country": "Indonesia",
+   "summary": "SCMP reports that Prabowo has dissolved 400 of Indonesia's 1,074 state firms and wants about 70 left by August 2027. Shrinking the state is pitched as efficiency and an investment invitation, opening ports, airports and hotels to private capital. Yet a 2.2 percent return on assets, unaudited subsidiary layers and generous dividend targets suggest the harder question is not how many firms close, but whether the remaining ones can be audited and held to public obligations.",
+   "imageAlt": "Several colleagues sitting around a long table with laptops in discussion, with a plant on the table, evoking a governance or audit team examining state-firm accounts.",
+   "references": [
+    {
+     "source": "South China Morning Post",
+     "title": "Indonesia's Prabowo defends tough reforms, warns of more firings in anti-corruption drive",
+     "url": "https://www.scmp.com/week-asia/people/article/3376742/indonesias-prabowo-defends-tough-reforms-warns-more-firings-anti-corruption-drive",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "Reuters (via Kontan English)",
+     "title": "Indonesia's Danantara to Cut State Companies from 1,000 to 70 by 2027, Prabowo Says",
+     "url": "https://english.kontan.co.id/news/indonesias-danantara-to-cut-state-companies-from-1000-to-70-by-2027-prabowo-says",
+     "date": "2026-12-03"
+    },
+    {
+     "source": "The Jakarta Post",
+     "title": "House chides Danantara about overseas investments",
+     "url": "https://www.thejakartapost.com/business/2026/11/27/house-chides-danantara-about-overseas-investments",
+     "date": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
   "slug": "world-teochew-conference-phnom-penh-2026",
   "title": "潮起湄江：世界潮商大会首次出海，侨商网络如何把「乡情」变成「产能」",
   "subtitle": "大会创办21年来首次走出国门落地金边，从捐资到造链、从贸易到数字服务，侨商网络正被重新定义",
