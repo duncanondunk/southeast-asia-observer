@@ -1,5 +1,79 @@
 [
  {
+  "slug": "vietnam-vinfast-mexico-nissan-plant-2026",
+  "title": "比亚迪又输一局：越南车企拿下墨西哥工厂，谁在发「通行证」",
+  "subtitle": "维纳迅驰以3.7亿美元收购日产墨西哥工厂，比亚迪与吉利黯然出局；决定胜负的不是出价，而是资本来源与原产地审查",
+  "category": "经济产业",
+  "tags": [
+   "越南",
+   "墨西哥",
+   "维纳迅驰",
+   "汽车",
+   "电动汽车",
+   "中国汽车",
+   "原产地规则",
+   "关税",
+   "东南亚"
+  ],
+  "country": "越南",
+  "date": "2026-12-05",
+  "readingTime": 12,
+  "featured": false,
+  "summary": "据《日经亚洲》报道，越南维纳迅驰以3.7亿美元拿下日产墨西哥工厂，比亚迪与吉利出局。决定性变量不是出价而是资本来源：美墨加协定把「原产地」变成身份审查，东南亚企业凭非中国资本身份获得准入；中国车企的出路不在硬闯北美，而在把东盟供应链做深。",
+  "image": "images/articles/vietnam-vinfast-mexico-nissan-plant-2026.jpg",
+  "imageCredit": "Unsplash — photo 1565043666747-69f6646db940",
+  "imageAccessed": "2026-12-05",
+  "imageAlt": "一排深色轿车并排停放，车头朝向镜头，象征汽车产业竞争与整车工厂的争夺。",
+  "references": [
+   {
+    "source": "日经亚洲 Nikkei Asia",
+    "title": "Mexico keeps BYD roadblocked as VinFast reaches deal for Nissan plant",
+    "url": "https://s.nikkei.com/3VUfDz0",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "日经亚洲 Nikkei Asia",
+    "title": "VinFast buys its way into Mexico amid stalled US factory plan",
+    "url": "https://s.nikkei.com/4jm5xQB",
+    "date": "2026-12-01"
+   },
+   {
+    "source": "参考消息（经腾讯新闻）",
+    "title": "越企拿下日产奔驰在墨合资工厂",
+    "url": "https://news.qq.com/rain/a/20261203A0C17900",
+    "date": "2026-12-03"
+   }
+  ],
+  "en": {
+   "title": "BYD loses again: a Vietnamese carmaker buys a Mexican plant, and who issues the passport?",
+   "subtitle": "VinFast acquired Nissan's Mexican plant for US$370 million, leaving BYD and Geely behind; the deciding factor was not the bid but capital origin and origin rules",
+   "category": "Economy & Industry",
+   "country": "Vietnam",
+   "summary": "Nikkei Asia reports that Vietnam's VinFast beat BYD and Geely to Nissan's Mexican plant with a US$370 million bid. The deciding factor was not price but capital origin: USMCA rules have turned rules of origin into an identity screen, handing Southeast Asian firms a passport Chinese rivals cannot obtain. China's answer lies in deepening ASEAN supply chains rather than forcing entry into North America.",
+   "imageAlt": "A row of dark sedans parked side by side, symbolising competition in the automotive industry and the contest for vehicle plants.",
+   "references": [
+    {
+     "source": "Nikkei Asia",
+     "title": "Mexico keeps BYD roadblocked as VinFast reaches deal for Nissan plant",
+     "url": "https://s.nikkei.com/3VUfDz0",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "Nikkei Asia",
+     "title": "VinFast buys its way into Mexico amid stalled US factory plan",
+     "url": "https://s.nikkei.com/4jm5xQB",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "Reference News (via Tencent News)",
+     "title": "Vietnamese company wins Nissan-Mercedes joint plant in Mexico",
+     "url": "https://news.qq.com/rain/a/20261203A0C17900",
+     "date": "2026-12-03"
+    }
+   ]
+  }
+ },
+ {
   "slug": "indonesia-danantara-soe-consolidation-2026",
   "title": "关掉一千家国企之后：普拉博沃的效率账本，谁来验证",
   "subtitle": "从1074家到约70家，印尼把国家瘦身写成招商说明书；但利润数字、审计口径与公共责任，才是这场改革的真正考题",
