@@ -1,5 +1,69 @@
 [
  {
+  "slug": "world-teochew-conference-phnom-penh-2026",
+  "title": "潮起湄江：世界潮商大会首次出海，侨商网络如何把「乡情」变成「产能」",
+  "subtitle": "大会创办21年来首次走出国门落地金边，从捐资到造链、从贸易到数字服务，侨商网络正被重新定义",
+  "category": "华侨华人",
+  "tags": [
+   "华侨华人",
+   "潮商",
+   "华商",
+   "商会",
+   "产业对接",
+   "民间外交",
+   "数字经济",
+   "人工智能",
+   "企业出海",
+   "数据治理",
+   "柬埔寨"
+  ],
+  "country": "柬埔寨",
+  "date": "2026-12-05",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据中国侨网报道，世界潮商大会创办21年来首次走出国门，落地金边。大会把「乡情」变现为「产能」，潮商角色从捐资转向造链；数字服务「词元出海」入场，也带来跨境合规新题。热会场需要冷账本：落地率、红利分配与在地融入，决定侨商网络能否从血缘信任升级为制度信任。",
+  "image": "images/articles/world-teochew-conference-phnom-penh-2026.jpg",
+  "imageCredit": "Unsplash — photo 1551836022-d5d88e9218df",
+  "imageAccessed": "2026-12-05",
+  "imageAlt": "两位亚裔商务人士在办公桌前交谈，一人手持钢笔在纸上记录，桌上有笔记本电脑与文件，体现侨商面对面洽谈的场景。",
+  "references": [
+   {
+    "source": "中国侨网",
+    "title": "第十一届世界潮商大会在柬埔寨举行",
+    "url": "https://www.chinaqw.com/jjkj/2026/12-04/414987.shtml",
+    "date": "2026-12-04"
+   },
+   {
+    "source": "中国新闻网",
+    "title": "潮商出海开新局 乡情连心向五洲 第十一届世界潮商大会在金边开幕",
+    "url": "https://news.qq.com/rain/a/20261203A0DS0W00",
+    "date": "2026-12-03"
+   }
+  ],
+  "en": {
+   "title": "Tides on the Mekong: The Teochew Conference Goes Overseas, and Diaspora Capital Moves from Giving to Building Chains",
+   "subtitle": "After 21 years the conference leaves China for Phnom Penh: from giving to chain-building, from trade to digital services, the diaspora network is being redefined",
+   "category": "Overseas Chinese",
+   "country": "Cambodia",
+   "summary": "China Qiao Wang reports that the World Teochew Business Conference has left China for the first time in 21 years, landing in Phnom Penh. The gathering turns kinship into capacity and shifts the diaspora role from giving to chain-building, while digital token exports add fresh compliance questions. The real test lies in conversion, benefit distribution and local embeddedness — whether diaspora networks can move from kinship trust to institutional trust.",
+   "imageAlt": "Two Asian businesspeople talking at a desk, one taking notes with a pen while a laptop and documents lie before them, evoking face-to-face diaspora business talks.",
+   "references": [
+    {
+     "source": "China Qiao Wang",
+     "title": "The 11th World Teochew Business Conference Held in Cambodia",
+     "url": "https://www.chinaqw.com/jjkj/2026/12-04/414987.shtml",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "China News Service",
+     "title": "Teochew business opens new ground as the 11th World Teochew Business Conference opens in Phnom Penh",
+     "url": "https://news.qq.com/rain/a/20261203A0DS0W00",
+     "date": "2026-12-03"
+    }
+   ]
+  }
+ },
+ {
   "slug": "sea-data-centre-china-risk-premium-2026",
   "title": "「中国风险」挡不住机房：东南亚数据中心的账单换了人付",
   "subtitle": "芯片转口丑闻没有让机房停建，却把合规、融资与守门人成本写进了东南亚数据中心的账本",
