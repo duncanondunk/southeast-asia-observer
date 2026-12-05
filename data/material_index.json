@@ -3069,6 +3069,13 @@
    ],
    "exception": null,
    "note": "全新素材（日经亚洲 12-01 报道：Mexico keeps BYD roadblocked as VinFast reaches deal for Nissan plant）：越南维纳迅驰击败比亚迪与吉利收购日产COMPAS工厂，核心是墨西哥联邦政府以美墨加协定与对美谈判为由过滤中国资本。与泰国EV消费税、JETRO竞争认知调查、英伟达出口管制等既有条目明确区分。"
+  },
+  "policy:亚航对国际航班征收CORSIA碳附加费·30%排放覆盖与座位分级(2026-12)": {
+   "slugs": [
+    "airasia-corsia-carbon-surcharge-2026"
+   ],
+   "exception": null,
+   "note": "全新素材（联合早报 2026-12-04，路透社/星报/AsiaOne 交叉核验）：核心为2027-01-15起RM2–15分级碳附加费、约30%人均排放覆盖、平躺座双倍、CORSIA增量基准与碳信用/SAF资金用途。与 event:东南亚廉航第二季亏损(2026-08,燃油+货币贬值)（成本压力与票价，非碳定价）及 trend:东南亚廉航复苏受制于制造端与租赁市场(2026-11)（运力供给与租赁，非环境收费）明确区分。"
   }
  }
 }

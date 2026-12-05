@@ -1,5 +1,101 @@
 [
  {
+  "slug": "airasia-corsia-carbon-surcharge-2026",
+  "title": "2令吉的气候账单：亚航碳附加费与东南亚的「三成答案」",
+  "subtitle": "亚航1月15日起对国际航班征收2至15令吉碳附加费，声称覆盖约三成人均排放；金额之外，增量定价与资金去向才是真考题",
+  "category": "气候变化",
+  "tags": [
+   "亚航",
+   "碳附加费",
+   "碳抵消",
+   "可持续航空燃料",
+   "国际民航组织",
+   "东南亚",
+   "气候变化"
+  ],
+  "country": "马来西亚",
+  "date": "2026-12-05",
+  "readingTime": 11,
+  "featured": false,
+  "summary": "据《联合早报》报道，亚航1月15日起对国际航班征收2至15令吉碳附加费，自称覆盖约三成人均排放。问题不在金额，而在账本：国际航空碳抵消和减排计划只为超出2019年基准的增量定价，存量排放免费；钱可在碳信用与可持续航空燃料间自由选择。把成本写进票价是进步，但三成答案掩盖不了七成空白。",
+  "image": "images/articles/airasia-corsia-carbon-surcharge-2026.jpg",
+  "imageCredit": "Unsplash — photo 1569154941061-e231b4725ef1",
+  "imageAccessed": "2026-12-05",
+  "imageAlt": "一架客机停在机场停机坪正面朝向镜头，两侧引擎与航站楼清晰可见，象征航空旅行与碳排放成本。",
+  "references": [
+   {
+    "source": "联合早报 Lianhe Zaobao",
+    "title": "亚航国际航班1月15日起征收碳附加费",
+    "url": "https://www.zaobao.com.sg/news/sea/story20261204-10104767",
+    "date": "2026-12-04"
+   },
+   {
+    "source": "路透社 Reuters（经 The Hindu）",
+    "title": "AirAsia to impose carbon surcharge on international flights",
+    "url": "https://www.thehindu.com/news/international/airasia-to-impose-carbon-surcharge-on-international-fights/article71776394.ece",
+    "date": "2026-12-04"
+   },
+   {
+    "source": "星报 The Star",
+    "title": "AirAsia to enforce RM2 to RM15 carbon surcharge on international flights from Jan 15",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/04/airasia-to-enforce-rm2-to-rm15-carbon-surcharge-on-international-flights-from-jan-15",
+    "date": "2026-12-04"
+   },
+   {
+    "source": "AsiaOne（转引路透社）",
+    "title": "Malaysia's AirAsia to add carbon surcharge on international routes",
+    "url": "https://www.asiaone.com/money/malaysias-airasia-add-carbon-surcharge-international-routes",
+    "date": "2026-12-04"
+   },
+   {
+    "source": "财经（新浪财经转载）",
+    "title": "2027年起，购买国际航班机票或将加付碳费",
+    "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahzta4763332.shtml",
+    "date": "2026-11-28"
+   }
+  ],
+  "en": {
+   "title": "The RM2 climate bill: AirAsia's carbon surcharge and Southeast Asia's 30 percent answer",
+   "subtitle": "AirAsia will charge RM2 to RM15 on international tickets from 15 January and says it covers about 30 percent of per-passenger emissions; the real test is baseline design and where the money goes",
+   "category": "Climate Change",
+   "country": "Malaysia",
+   "summary": "Lianhe Zaobao reports that AirAsia will charge RM2 to RM15 on international tickets from 15 January, covering about 30 percent of per-passenger emissions. The amount matters less than the ledger: CORSIA prices only growth above a 2019-based threshold, historic emissions remain free, and proceeds may fund either credits or fuel. Itemising the cost is progress; a 30 percent answer leaves 70 percent unpriced.",
+   "imageAlt": "A passenger jet parked on an airport apron facing the camera, with its engines and the terminal behind it, symbolising air travel and the cost of aviation emissions.",
+   "references": [
+    {
+     "source": "Lianhe Zaobao",
+     "title": "AirAsia to impose a carbon surcharge on international flights from 15 January",
+     "url": "https://www.zaobao.com.sg/news/sea/story20261204-10104767",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "Reuters (via The Hindu)",
+     "title": "AirAsia to impose carbon surcharge on international flights",
+     "url": "https://www.thehindu.com/news/international/airasia-to-impose-carbon-surcharge-on-international-fights/article71776394.ece",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "The Star",
+     "title": "AirAsia to enforce RM2 to RM15 carbon surcharge on international flights from Jan 15",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/04/airasia-to-enforce-rm2-to-rm15-carbon-surcharge-on-international-flights-from-jan-15",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "AsiaOne (Reuters)",
+     "title": "Malaysia's AirAsia to add carbon surcharge on international routes",
+     "url": "https://www.asiaone.com/money/malaysias-airasia-add-carbon-surcharge-international-routes",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "Caixin (via Sina Finance)",
+     "title": "From 2027, international air tickets may carry a carbon fee",
+     "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahzta4763332.shtml",
+     "date": "2026-11-28"
+    }
+   ]
+  }
+ },
+ {
   "slug": "vietnam-vinfast-mexico-nissan-plant-2026",
   "title": "比亚迪又输一局：越南车企拿下墨西哥工厂，谁在发「通行证」",
   "subtitle": "维纳迅驰以3.7亿美元收购日产墨西哥工厂，比亚迪与吉利黯然出局；决定胜负的不是出价，而是资本来源与原产地审查",
