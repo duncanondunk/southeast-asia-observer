@@ -79,6 +79,20 @@ COMPOUND_PROTECT = [
     # Infix containment: 东南亚 inside the institute name 尤索夫伊萨东南亚研究院
     # (ISEAS–Yusof Ishak Institute). Seen in the 2026-11-30 Myanmar article.
     "尤索夫伊萨东南亚研究院",
+    # Infix containment: 纳土纳 inside the sea name 北纳土纳海域 (North Natuna
+    # Sea). Glossing the island group mid-toponym produces
+    # "北纳土纳（Natuna）海域", which fragments the full sea name; the whole
+    # toponym should be treated as one unit. Seen in the 2026-12-05 Danantara
+    # article.
+    "北纳土纳海域",
+    # Prefix containment: 印尼 / 泰国 inside AirAsia subsidiary brand names
+    # (Indonesia AirAsia / Thai AirAsia / Thai AirAsia X). The English segment
+    # treats these as whole brand names; glossing the country mid-brand produces
+    # "印尼（Indonesia）亚航", which is not a valid brand rendering. Seen in the
+    # 2026-12-05 AirAsia carbon-surcharge article.
+    "印尼亚航",
+    "泰国亚航",
+    "泰国亚航长程",
 ]
 
 
