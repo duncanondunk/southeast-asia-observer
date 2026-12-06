@@ -93,6 +93,11 @@ COMPOUND_PROTECT = [
     "印尼亚航",
     "泰国亚航",
     "泰国亚航长程",
+    # Prefix containment: 东盟 inside the official forum name 东盟—印太论坛
+    # (ASEAN–Indo-Pacific Forum). Glossing only the first component produces
+    # "东盟（ASEAN）—印太论坛", which fragments the event title. Seen in the
+    # 2026-12-06 SCMP–Kadin article.
+    "东盟—印太论坛",
 ]
 
 
@@ -185,6 +190,21 @@ def annotate_zh(zh, glossary):
         if m:
             continue
         insertions.append((idx, cn, en))
+
+    # Overlap guard: a shorter glossary term may start *inside* a longer one
+    # (e.g. 印尼 inside 中印尼 in the same title). Without this, both get a
+    # gloss and the output reads "中印尼（China–Indonesia）（Indonesia）".
+    # Sort by position (longer first at the same position), keep the first
+    # non-overlapping span, prune any later span that starts before it ends.
+    insertions.sort(key=lambda t: (t[0], -len(t[1])))
+    deduped = []
+    covered_until = -1
+    for ins_pos, ins_cn, ins_en in insertions:
+        if ins_pos < covered_until:
+            continue
+        deduped.append((ins_pos, ins_cn, ins_en))
+        covered_until = ins_pos + len(ins_cn)
+    insertions = deduped
 
     insertions.sort(reverse=True)  # apply right-to-left to avoid drift
     out = zh
