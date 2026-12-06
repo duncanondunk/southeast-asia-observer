@@ -1,5 +1,104 @@
 [
   {
+    "slug": "vietnam-geleximco-chery-cars-chips-robots-2026",
+    "title": "八万辆之后：奇瑞与越南伙伴把整车、芯片和机器人画在同一张图上",
+    "subtitle": "整车厂投产、芯片与机器人厂房同日奠基，2027年销售目标近乎翻七倍；真正的考题是芯片量产、七成本地化与本地工程人才能否同步落地",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "奇瑞",
+      "汽车",
+      "电动汽车",
+      "半导体",
+      "机器人",
+      "本地化",
+      "产业链",
+      "华商",
+      "经济产业"
+    ],
+    "country": "越南",
+    "date": "2026-12-06",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，奇瑞与越南葛莱西姆科在兴安省同时铺开整车、芯片与机器人项目，2027年8万辆销售目标接近此前七倍。文章认为，真正的考题不是产能数字，而是2028年芯片量产、七成本地化与本地工程人才能否同步落地。",
+    "image": "images/articles/vietnam-geleximco-chery-cars-chips-robots-2026.jpg",
+    "imageCredit": "Unsplash — photo 1581092160607-ee22621dd758",
+    "imageAccessed": "2026-12-06",
+    "imageAlt": "工程实训车间里，戴护目镜的年轻工程师俯身检查设备，背景是机械臂与工作台，呈现制造业人才培育场景。",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
+        "url": "https://asia.nikkei.com/business/automobiles/vietnam-s-geleximco-pushes-into-cars-chips-and-robots-with-chery",
+        "date": "2026-12-01"
+      },
+      {
+        "source": "新安晚报",
+        "title": "投资3.19亿美元！奇瑞越南合资工厂落成投产",
+        "url": "https://epaper.ahwang.cn/xawb/20261202/html/content_20261202002005.htm",
+        "date": "2026-12-02"
+      },
+      {
+        "source": "芜湖新闻网",
+        "title": "奇瑞越南合资工厂落成投产",
+        "url": "https://www.wuhunews.cn/yaowen/2026-12-04/681624.html",
+        "date": "2026-12-04"
+      },
+      {
+        "source": "国复咨询",
+        "title": "Geleximco与奇瑞在越南开设3.19亿美元汽车工厂",
+        "url": "https://news.goalfore.cn/latest/detail/109792.html",
+        "date": "2026-12-03"
+      },
+      {
+        "source": "RobotToday",
+        "title": "Geleximco Expands Into Cars, Semiconductors and Robotics With Chery in Vietnam",
+        "url": "https://robottoday.com/industry-briefing/geleximco-expands-into-cars-semiconductors-and-robotics-with-chery-in-vietnam/19355",
+        "date": "2026-12-01"
+      }
+    ],
+    "en": {
+      "title": "Beyond 80,000: Chery and its Vietnamese partner draw cars, chips and robots on one blueprint",
+      "subtitle": "A car plant opens as chip and robot facilities break ground on the same day, with a 2027 sales target nearly seven times higher; the real test is chip output, 70% localisation and local engineers",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "Nikkei Asia reports that Chery and Geleximco are building car, chip and robot plants in Hung Yen, with a 2027 sales target of 80,000 vehicles, nearly seven times the earlier goal. The real test is not headline capacity but whether chip production, 70% localisation and Vietnamese engineers arrive on schedule.",
+      "imageAlt": "In an engineering workshop, a young engineer in safety glasses leans over equipment while machinery and workbenches fill the background, suggesting skills training for manufacturing.",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
+          "url": "https://asia.nikkei.com/business/automobiles/vietnam-s-geleximco-pushes-into-cars-chips-and-robots-with-chery",
+          "date": "2026-12-01"
+        },
+        {
+          "source": "Xin'an Evening News",
+          "title": "Chery's US$319 million Vietnam joint-venture plant starts production",
+          "url": "https://epaper.ahwang.cn/xawb/20261202/html/content_20261202002005.htm",
+          "date": "2026-12-02"
+        },
+        {
+          "source": "Wuhu News",
+          "title": "Chery Vietnam joint-venture plant commissioned",
+          "url": "https://www.wuhunews.cn/yaowen/2026-12-04/681624.html",
+          "date": "2026-12-04"
+        },
+        {
+          "source": "Goalfore",
+          "title": "Geleximco and Chery open a US$319 million car plant in Vietnam",
+          "url": "https://news.goalfore.cn/latest/detail/109792.html",
+          "date": "2026-12-03"
+        },
+        {
+          "source": "RobotToday",
+          "title": "Geleximco Expands Into Cars, Semiconductors and Robotics With Chery in Vietnam",
+          "url": "https://robottoday.com/industry-briefing/geleximco-expands-into-cars-semiconductors-and-robotics-with-chery-in-vietnam/19355",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-cpopc-chair-eudr-smallholders-2027",
     "title": "主席国换了，账单没换：马来西亚接掌棕榈油理事会的真考题",
     "subtitle": "扩大市场与保障小园主并列写进议程，但欧盟新规认的是地块坐标：工作组与认证互认只是入场券，测绘、审计和翻种才是真账单",
