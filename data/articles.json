@@ -1,5 +1,81 @@
 [
   {
+    "slug": "scmp-kadin-indonesia-business-narrative-2026",
+    "title": "续签的不是订单：中印尼经贸叙事由谁来写",
+    "subtitle": "《南华早报》与印尼工商会续签合作备忘录，把国际读者网络接上企业网络；平台能搭台，却不能替代项目层面的可验证信息",
+    "category": "经济产业",
+    "tags": [
+      "经济产业",
+      "印尼",
+      "东南亚",
+      "商会",
+      "中印尼关系",
+      "经贸合作",
+      "香港",
+      "投资",
+      "南华早报",
+      "商业叙事",
+      "产业升级"
+    ],
+    "country": "印尼",
+    "date": "2026-12-06",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《南华早报》报道，该报与印尼工商会续签合作备忘录，要把国际读者网络接上企业网络。真正考题不是签约仪式，而是能否把论坛与内容变成可追踪的项目清单、资金进度与就业数据；否则再热的叙事也抵不过落地账本。",
+    "image": "images/articles/scmp-kadin-indonesia-business-narrative-2026.jpg",
+    "imageCredit": "Unsplash — photo 1517245386807-bb43f82c33c4",
+    "imageAccessed": "2026-12-06",
+    "imageAlt": "两人在桌前交谈，手边放着笔记本电脑与记事本，背景有同事经过，呈现商业对话场景。",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties",
+        "url": "https://www.scmp.com/week-asia/economics/article/3376920/scmp-renews-kadin-indonesia-deal-forge-closer-china-indonesia-business-ties",
+        "date": "2026-12-04"
+      },
+      {
+        "source": "印尼工商会 Kadin Indonesia",
+        "title": "Kadin Indonesia Strengthens Indonesia–China Economic Cooperation at the China Conference Southeast Asia 2026",
+        "url": "https://kadin.id/en/kabar/kadin-indonesia-perkuat-kerja-sama-ekonomi-indonesia-china-di-china-conference-southeast-asia-2026/",
+        "date": "2026-02-10"
+      },
+      {
+        "source": "印尼工商会 Kadin Indonesia",
+        "title": "Indonesia-China Business Forum 2026 Generates US$15 Billion in Investment, Kadin Chairman Highlights Stability Amid Global Uncertainty",
+        "url": "https://kadin.id/en/kabar/indonesia-china-business-forum-2026-hasilkan-nilai-investasi-15-miliar-dolar-as-ketum-kadin-soroti-stabilitas-di-tengah-ketidakpastian-global",
+        "date": "2026-11-20"
+      }
+    ],
+    "en": {
+      "title": "A renewed memo, not an order book: who writes the Indonesia–China business story",
+      "subtitle": "SCMP and Kadin Indonesia have renewed a pact to link readers with companies; the platform can convene, but only project-level disclosure can turn business narrative into investable evidence",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "The South China Morning Post has renewed a memorandum with Kadin Indonesia to connect its international readership with Indonesia's business network. The agreement is less a trade deal than an attempt to shape the story of China–Indonesia commerce as investment shifts from raw materials to manufacturing, green energy and digital services. The real test is disclosure: named projects, disbursed capital, local content, jobs and complaints. Without those numbers, a well-networked platform risks amplifying optimism rather than building trust.",
+      "imageAlt": "Two people in conversation at a table with a laptop and notebook, a colleague passing behind them, evoking business dialogue.",
+      "references": [
+        {
+          "source": "South China Morning Post (scmp.com)",
+          "title": "SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties",
+          "url": "https://www.scmp.com/week-asia/economics/article/3376920/scmp-renews-kadin-indonesia-deal-forge-closer-china-indonesia-business-ties",
+          "date": "2026-12-04"
+        },
+        {
+          "source": "Kadin Indonesia (kadin.id)",
+          "title": "Kadin Indonesia Strengthens Indonesia–China Economic Cooperation at the China Conference Southeast Asia 2026",
+          "url": "https://kadin.id/en/kabar/kadin-indonesia-perkuat-kerja-sama-ekonomi-indonesia-china-di-china-conference-southeast-asia-2026/",
+          "date": "2026-02-10"
+        },
+        {
+          "source": "Kadin Indonesia (kadin.id)",
+          "title": "Indonesia-China Business Forum 2026 Generates US$15 Billion in Investment, Kadin Chairman Highlights Stability Amid Global Uncertainty",
+          "url": "https://kadin.id/en/kabar/indonesia-china-business-forum-2026-hasilkan-nilai-investasi-15-miliar-dolar-as-ketum-kadin-soroti-stabilitas-di-tengah-ketidakpastian-global",
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-100-baht-weekday-tourism-2026",
     "title": "100泰铢买不到周末：泰国把旅游补贴押在工作日",
     "subtitle": "泰国国家旅游局联合170多家企业推出100泰铢旅游券，试图把消费从周末挪到工作日；券面之外，供给分散与服务标准决定这笔补贴能否落到地方社区",
