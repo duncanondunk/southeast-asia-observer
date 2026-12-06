@@ -1,5 +1,115 @@
 [
   {
+    "slug": "malaysia-cpopc-chair-eudr-smallholders-2027",
+    "title": "主席国换了，账单没换：马来西亚接掌棕榈油理事会的真考题",
+    "subtitle": "扩大市场与保障小园主并列写进议程，但欧盟新规认的是地块坐标：工作组与认证互认只是入场券，测绘、审计和翻种才是真账单",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "棕榈油",
+      "欧盟",
+      "零毁林",
+      "小农",
+      "可持续认证",
+      "供应链",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-06",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据《联合早报》报道，马来西亚明年出任棕榈油生产国理事会主席，议程写着扩大市场与保护小园主。但欧盟零毁林新规认的是地块坐标与可核验数据：工作组和认证互认只是入场券，真正的账单落在小园主的测绘、审计与翻种上。",
+    "image": "images/articles/malaysia-cpopc-chair-eudr-smallholders-2027.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/33529812)",
+    "imageAccessed": "2026-12-06",
+    "imageAlt": "航拍视角下成排的油棕树与中间笔直道路，远处是山脉与海湾，呈现规模化种植园景观。",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "马国明年力拓棕榈油国际市场 维护小园主利益",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261205-10109847",
+        "date": "2026-12-05"
+      },
+      {
+        "source": "马新社 Bernama",
+        "title": "Malaysia as CPOPC chair 2027 targets wider palm oil market access",
+        "url": "https://www.bernama.com/radio/news.php?id=2644067",
+        "date": "2026-12-05"
+      },
+      {
+        "source": "欧盟委员会贸易总司 European Commission",
+        "title": "Delay until December 2026 and other developments in the implementation of EUDR",
+        "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation",
+        "date": "2025-12-23"
+      },
+      {
+        "source": "马新社 Bernama",
+        "title": "81.53 Pct Smallholders’ Oil Palm Planted Land MSPO-Certified",
+        "url": "https://www.bernama.com/en/news.php?id=2643486",
+        "date": "2026-12-03"
+      },
+      {
+        "source": "The Edge Malaysia",
+        "title": "Plantations minister says delay in EU deforestation rules an opportunity to better prepare for compliance",
+        "url": "https://theedgemalaysia.com/node/792379",
+        "date": "2026-02-10"
+      },
+      {
+        "source": "马来西亚可持续棕榈油认证 eMSPO",
+        "title": "MSPO Certification Progress Report",
+        "url": "https://emspo.org.my/public/dashboard",
+        "date": "2026-08-31"
+      }
+    ],
+    "en": {
+      "title": "The chair changes, the bill does not: Malaysia's real test at CPOPC",
+      "subtitle": "Market access and smallholder protection sit side by side on the agenda, but the EU rule reads plot coordinates: a task force and mutual recognition are entry tickets, while mapping, audits and replanting are the real bill",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "Lianhe Zaobao reports that Malaysia takes the CPOPC chair in 2027 with market access and smallholder protection on its agenda. But the EU deforestation rule asks for plot coordinates and verifiable data, not communiques. A task force and mutual recognition are entry tickets; the real bill is mapping, audits and replanting for smallholders.",
+      "imageAlt": "Aerial view of ordered rows of oil palm trees cut by a straight road, with mountains and a bay in the distance, showing a large plantation landscape.",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Malaysia to expand palm oil markets next year and protect smallholders as CPOPC chair",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261205-10109847",
+          "date": "2026-12-05"
+        },
+        {
+          "source": "Bernama",
+          "title": "Malaysia as CPOPC chair 2027 targets wider palm oil market access",
+          "url": "https://www.bernama.com/radio/news.php?id=2644067",
+          "date": "2026-12-05"
+        },
+        {
+          "source": "European Commission",
+          "title": "Delay until December 2026 and other developments in the implementation of EUDR",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation",
+          "date": "2025-12-23"
+        },
+        {
+          "source": "Bernama",
+          "title": "81.53 Pct Smallholders’ Oil Palm Planted Land MSPO-Certified",
+          "url": "https://www.bernama.com/en/news.php?id=2643486",
+          "date": "2026-12-03"
+        },
+        {
+          "source": "The Edge Malaysia",
+          "title": "Plantations minister says delay in EU deforestation rules an opportunity to better prepare for compliance",
+          "url": "https://theedgemalaysia.com/node/792379",
+          "date": "2026-02-10"
+        },
+        {
+          "source": "Malaysian Sustainable Palm Oil (eMSPO)",
+          "title": "MSPO Certification Progress Report",
+          "url": "https://emspo.org.my/public/dashboard",
+          "date": "2026-08-31"
+        }
+      ]
+    }
+  },
+  {
     "slug": "scmp-kadin-indonesia-business-narrative-2026",
     "title": "续签的不是订单：中印尼经贸叙事由谁来写",
     "subtitle": "《南华早报》与印尼工商会续签合作备忘录，把国际读者网络接上企业网络；平台能搭台，却不能替代项目层面的可验证信息",
