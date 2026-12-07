@@ -1,5 +1,54 @@
 [
   {
+    "slug": "asean-myanmar-icj-ruling-opening-2026",
+    "title": "裁决摆上桌，东盟还要请谁入席：缅甸议题的两本账",
+    "subtitle": "国际法院裁决抬高缅甸代表权门槛，成员国双边接触先行；新加坡2027年主席国如何定义“进展”，决定东盟的开放有没有价码",
+    "category": "地缘政治",
+    "tags": [
+      "缅甸",
+      "东盟",
+      "国际法院",
+      "罗兴亚人",
+      "五点共识",
+      "地缘政治",
+      "新加坡",
+      "华商"
+    ],
+    "country": "缅甸",
+    "date": "2026-12-07",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《日经亚洲》评论，东盟推进对缅接触撞上国际法院种族灭绝裁决。文章认为，裁决抬高代表权恢复门槛，成员国双边先行削弱集体标准；新加坡2027年主席国如何定义“进展”、华商如何把法律风险写入合规，决定接触是政策还是姿态。",
+    "image": "images/articles/asean-myanmar-icj-ruling-opening-2026.jpg",
+    "imageCredit": "Unsplash — photo 1517048676732-d65bc937f952",
+    "imageAccessed": "2026-12-07",
+    "imageAlt": "多位与会者围坐在长桌旁交谈，桌上放着笔记本与纸张，暖色光线透过窗户，隐喻东盟围绕缅甸议题的闭门磋商。",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
+        "url": "https://asia.nikkei.com/opinion/asean-s-myanmar-opening-collides-with-icj-genocide-ruling",
+        "date": "2026-12-01"
+      }
+    ],
+    "en": {
+      "title": "After the Ruling, Who Takes a Seat: ASEAN's Myanmar Opening Meets the Court",
+      "subtitle": "The ICJ ruling raises the bar for Myanmar's representation as bilateral contacts run ahead; Singapore's 2027 chairmanship must define what counts as progress",
+      "category": "Geopolitics",
+      "country": "Myanmar",
+      "summary": "Nikkei Asia argues that ASEAN's Myanmar engagement has collided with the ICJ genocide ruling. The piece contends that the judgment raises the threshold for restoring representation, while bilateral contacts dilute collective standards; Singapore's 2027 chairmanship and diaspora business compliance will decide whether engagement is policy or posture.",
+      "imageAlt": "Several people seated around a long meeting table with notebooks and papers, warm daylight through the windows, suggesting closed-door ASEAN deliberations on Myanmar.",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
+          "url": "https://asia.nikkei.com/opinion/asean-s-myanmar-opening-collides-with-icj-genocide-ruling",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
     "slug": "overseas-chinese-schools-boao-professionalization-2026",
     "title": "五十三位校长、三十三国：海外华校的真正考题不在「热闹」",
     "subtitle": "世青会会员齐聚博鳌，华文教育从留住根转向专业供给；师资、课程、治理与技术决定它能否真正扎根本土",
