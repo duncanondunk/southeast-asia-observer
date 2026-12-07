@@ -1,5 +1,53 @@
 [
   {
+    "slug": "overseas-chinese-schools-boao-professionalization-2026",
+    "title": "五十三位校长、三十三国：海外华校的真正考题不在「热闹」",
+    "subtitle": "世青会会员齐聚博鳌，华文教育从留住根转向专业供给；师资、课程、治理与技术决定它能否真正扎根本土",
+    "category": "华侨华人",
+    "tags": [
+      "华文教育",
+      "华侨华人",
+      "东南亚",
+      "教育",
+      "文化传承",
+      "人工智能",
+      "青年"
+    ],
+    "country": "全球",
+    "date": "2026-12-07",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据中国侨网报道，33国53位华校校长齐聚博鳌，探讨师资、课程、文化传承与人工智能。文章认为，海外华校正从留住根的符号工程转向专业供给，能否对接本土体系、以制度留住教师、在舞台上培育认同，决定其可持续性。",
+    "image": "images/articles/overseas-chinese-schools-boao-professionalization-2026.jpg",
+    "imageCredit": "Unsplash — photo 1523580494863-6f3031224c94",
+    "imageAccessed": "2026-12-07",
+    "imageAlt": "会场里坐满与会者，两位发言人站在舞台中央交流，头顶灯光与大屏呈现国际教育研讨场景。",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "世青会33国华校校长齐聚博鳌 共探海外华校新发展",
+        "url": "https://www.chinaqw.com/hwjy/2026/12-01/414805.shtml",
+        "date": "2026-12-01"
+      }
+    ],
+    "en": {
+      "title": "From Roots to Systems: What Thirty-Three Countries' Chinese-School Leaders Discussed in Boao",
+      "subtitle": "Fifty-three school leaders meet in Boao as Chinese-language education shifts from roots-keeping to professional supply; teachers, curriculum, governance and technology will decide whether it takes local root",
+      "category": "Overseas Chinese",
+      "country": "Global",
+      "summary": "China Qiao Wang reports that 53 Chinese-school leaders from 33 countries met in Boao to discuss teachers, curriculum, cultural transmission and AI. The piece argues that overseas Chinese schools are moving from symbolic roots-keeping to professional provision, and that sustainability depends on local integration, institutional teacher development and identity formed through performance.",
+      "imageAlt": "A packed conference hall with two speakers on stage and delegates seated at round tables, suggesting an international education forum.",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "Chinese-school principals from 33 countries gather in Boao to explore new directions for overseas Chinese education",
+          "url": "https://www.chinaqw.com/hwjy/2026/12-01/414805.shtml",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-geleximco-chery-cars-chips-robots-2026",
     "title": "八万辆之后：奇瑞与越南伙伴把整车、芯片和机器人画在同一张图上",
     "subtitle": "整车厂投产、芯片与机器人厂房同日奠基，2027年销售目标近乎翻七倍；真正的考题是芯片量产、七成本地化与本地工程人才能否同步落地",
