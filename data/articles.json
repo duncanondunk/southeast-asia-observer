@@ -1,5 +1,102 @@
 [
   {
+    "slug": "thailand-biofuel-trade-in-excise-2026",
+    "title": "8万泰铢换一辆车，1150亿泰铢换一季收成：泰国把农民收入写进油箱",
+    "subtitle": "以旧换新、免费改装与消费税下调同日启动，宣称每年为农业创造1150亿泰铢效益；燃油基金千亿赤字与26天的政策重叠期，才是这张账单的落款。",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "生物燃料",
+      "生物柴油",
+      "乙醇汽油",
+      "汽车产业",
+      "能源安全",
+      "消费税",
+      "农业"
+    ],
+    "country": "泰国",
+    "date": "2026-12-07",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据《联合早报》报道，泰国以最高8万泰铢以旧换新、免费改装和消费税下调推广B20、E20，称每年为农业带来1150亿泰铢效益。文章认为，真正推手是燃油基金千亿赤字，减税与补贴时钟错位，农户受益取决于价差能否传导到田头。",
+    "image": "images/articles/thailand-biofuel-trade-in-excise-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/12377482)",
+    "imageAccessed": "2026-12-07",
+    "imageAlt": "绿色加油枪插进白色汽车的油箱口，画面明亮，象征泰国以本土农作物为原料推广生物燃料。",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰国政府出台新措施推广使用生物燃料",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261206-10114074",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "彭博社 Bloomberg（经 The Star 转载）",
+        "title": "Thailand touts use of biofuels with vehicle trade-in incentives",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/thailand-touts-use-of-biofuels-with-vehicle-trade-in-incentives",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "福建省商务厅（引泰国税务厅）",
+        "title": "泰国下调部分汽油及汽油醇价格",
+        "url": "https://swt.fujian.gov.cn/mqchzhfwpt/chzx/hwscxx/202611/t20261112_7248669.htm",
+        "date": "2026-11-12"
+      },
+      {
+        "source": "InsideASEAN",
+        "title": "Thailand's Old-Car Trade-In Plan Offers 80,000 Baht Off New Vehicles",
+        "url": "https://insideasean.com/thailand/thailands-old-car-trade-in-plan-offers-80000-baht-off-new-vehicles",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "MGR Online 国际版中文版",
+        "title": "总理宣布B20使用量激增近一倍，化石燃料进口减少20%",
+        "url": "https://china.mgronline.com/politics/pm-boasts-b20-usage-nearly-doubles-to-1011-million-litres-per-day-cutting-fossil",
+        "date": "2026-11-14"
+      }
+    ],
+    "en": {
+      "title": "80,000 Baht for a Car, 115 Billion for the Harvest: Thailand's Fuel-Tank Ledger",
+      "subtitle": "Trade-ins, free retrofits and excise cuts start together with a claimed 115 billion baht in farm benefits; a billion-baht fuel fund deficit and just 26 days of overlap tell a different story.",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Bloomberg reports that Thailand pairs an 80,000-baht trade-in scheme, free B20/E20 retrofits and excise cuts with a claim of 115 billion baht in annual farm benefits. The article argues the real driver is a billion-baht fuel fund deficit, the tax break expires weeks after the scheme starts, and farm income depends on whether the price gap reaches the field.",
+      "imageAlt": "A green fuel nozzle inserted into the filler neck of a white car, illustrating Thailand's push for biofuels made from domestic crops.",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Thailand rolls out new measures to promote biofuels",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261206-10114074",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "Bloomberg (via The Star)",
+          "title": "Thailand touts use of biofuels with vehicle trade-in incentives",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/thailand-touts-use-of-biofuels-with-vehicle-trade-in-incentives",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "Fujian Department of Commerce (citing Thai Revenue Department)",
+          "title": "Thailand cuts retail prices of some petrol and gasohol",
+          "url": "https://swt.fujian.gov.cn/mqchzhfwpt/chzx/hwscxx/202611/t20261112_7248669.htm",
+          "date": "2026-11-12"
+        },
+        {
+          "source": "InsideASEAN",
+          "title": "Thailand's Old-Car Trade-In Plan Offers 80,000 Baht Off New Vehicles",
+          "url": "https://insideasean.com/thailand/thailands-old-car-trade-in-plan-offers-80000-baht-off-new-vehicles",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "MGR Online",
+          "title": "PM says B20 use nearly doubles to 10–11 million litres a day",
+          "url": "https://china.mgronline.com/politics/pm-boasts-b20-usage-nearly-doubles-to-1011-million-litres-per-day-cutting-fossil",
+          "date": "2026-11-14"
+        }
+      ]
+    }
+  },
+  {
     "slug": "asean-myanmar-icj-ruling-opening-2026",
     "title": "裁决摆上桌，东盟还要请谁入席：缅甸议题的两本账",
     "subtitle": "国际法院裁决抬高缅甸代表权门槛，成员国双边接触先行；新加坡2027年主席国如何定义“进展”，决定东盟的开放有没有价码",
