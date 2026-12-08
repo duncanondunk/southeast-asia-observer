@@ -1,5 +1,58 @@
 [
   {
+    "slug": "china-robots-indonesia-market-2026",
+    "title": "机器人下南洋：印尼市场考验的不是表演，而是售后",
+    "subtitle": "一个代理商7年卖出200多台，真正的门槛在备件、培训和开机率。",
+    "category": "经济产业",
+    "tags": [
+      "印尼",
+      "雅加达",
+      "机器人",
+      "人工智能",
+      "制造业",
+      "自动化",
+      "企业出海",
+      "中印尼关系",
+      "东南亚",
+      "产业链",
+      "科技合作",
+      "餐饮"
+    ],
+    "country": "印尼",
+    "date": "2026-12-08",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据中国侨网转引中新社报道，智元、宇树、普渡等中国机器人企业进入印尼餐饮与制造场景。文章认为，表演和出货量都不是落地标准；1674.9亿美元贸易额不等于本地服务能力，真正的考题是备件、培训与开机率。",
+    "image": "images/articles/china-robots-indonesia-market-2026.jpg",
+    "imageCredit": "Pexels",
+    "imageAccessed": "2026-12-08",
+    "imageAlt": "一位戴安全帽的女工程师手持笔记本电脑站在橙色机械臂旁，检查工业机器人设备。",
+    "references": [
+      {
+        "source": "中国侨网 China Qiao Wang",
+        "title": "中国机器人「下南洋」布局印尼市场",
+        "url": "https://www.chinaqw.com/jjkj/2026/12-07/415069.shtml",
+        "date": "2026-12-07"
+      }
+    ],
+    "en": {
+      "title": "Chinese Robots Go South: Indonesia's Market Rewards Maintenance, Not Spectacle",
+      "subtitle": "One agent has sold just over 200 units in seven years; the real barrier is spare parts, training and uptime.",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "China Qiao Wang reports that AgiBot, Unitree, Pudu and other Chinese robot makers are entering Indonesian restaurants and factories. The article argues that stage demonstrations and shipment figures are poor measures of deployment: US$167.49 billion in bilateral trade does not create local service capacity, and the real test is spare parts, training and uptime.",
+      "imageAlt": "A female engineer in a hard hat holds a laptop beside an orange robotic arm while inspecting industrial equipment.",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "Chinese robots expand into Indonesia’s market",
+          "url": "https://www.chinaqw.com/jjkj/2026/12-07/415069.shtml",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-mossad-alarm-evidence-gap-2026",
     "title": "摩萨德警报之后：马来西亚收紧边境，证据门槛不能松",
     "subtitle": "「3至4倍」缺少分母，泰南购地也不是间谍证据；真正被证明的风险落在特定个人与本地协助网络。",
