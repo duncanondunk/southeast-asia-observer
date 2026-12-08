@@ -1,5 +1,93 @@
 [
   {
+    "slug": "philippines-us-alliance-purchase-ledger-2026",
+    "title": "同盟换了报价单：马尼拉要付多少，才买得到华盛顿的安全承诺",
+    "subtitle": "安全承诺开始与客机订单、能源采购和基地使用权打包出售；问题是，账单由谁签、风险由谁扛。",
+    "category": "地缘政治",
+    "tags": [
+      "菲律宾",
+      "美国",
+      "美菲",
+      "战略自主",
+      "军事基地",
+      "军售",
+      "能源安全",
+      "粮食安全",
+      "中菲关系",
+      "东南亚",
+      "地缘政治"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-08",
+    "readingTime": 14,
+    "featured": false,
+    "summary": "据《南华早报》报道，特朗普把美菲同盟的安全承诺与军售、采购和基地使用权打包，声称菲律宾须自2027年起全部采购美国农产品与能源，但协议并未签署。文章指出，菲律宾进口依赖中国、出口依赖美国，战略自主的检验是公开合同、按价格与安全采购，并拒绝把国土变成前沿支点。",
+    "image": "images/articles/philippines-us-alliance-purchase-ledger-2026.jpg",
+    "imageCredit": "Unsplash — photo 1542296332-2e4473faf563",
+    "imageAccessed": "2026-12-08",
+    "imageAlt": "夕阳下的机场停机坪，一架宽体客机被牵引车缓缓推出，地勤车辆与工作人员在机翼旁作业。",
+    "en": {
+      "title": "The Alliance Gets a Price List: What Manila Owes Washington, and What It Cannot Afford",
+      "subtitle": "Security guarantees are being bundled with jet orders, energy purchases and basing rights. Who signs the bill, and who bears the risk?",
+      "category": "Geopolitics",
+      "country": "Philippines",
+      "summary": "The South China Morning Post reports that Washington is bundling alliance guarantees with arms sales, purchases and base access, with Trump demanding Manila buy all American farm and energy goods from 2027 - a pledge nobody signed. With imports from China and exports to the US, the test of Philippine autonomy is publishing contracts, buying on price and security, and refusing forward basing.",
+      "imageAlt": "A wide-body airliner being pushed back by a tug on an airport apron at sunset, with ground vehicles and crew working beside the wing.",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "Philippine News Agency (via Sina)",
+          "title": "Trump says Manila agreed to buy 100 percent of US agricultural and energy imports from January 2027",
+          "url": "https://k.sina.com.cn/article_7879923854_1d5ae188e02001y8pj.html",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "Manila Times",
+          "title": "Trump's imperial directive",
+          "url": "https://www.manilatimes.net/2026/12/06/opinion/columns/trumps-imperial-directive/2484264/amp",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "Power Philippines (IntelliNews)",
+          "title": "Trump says buy American. Manila asks: where's the rice?",
+          "url": "https://powerphilippines.com/trump-says-buy-american-manila-asks-wheres-the-rice",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "菲律宾通讯社（经新浪转述）",
+        "title": "特朗普要求菲律宾明年起100%采购美国农产品与能源，菲方称条款未定",
+        "url": "https://k.sina.com.cn/article_7879923854_1d5ae188e02001y8pj.html",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "马尼拉时报 Manila Times",
+        "title": "Trump's imperial directive",
+        "url": "https://www.manilatimes.net/2026/12/06/opinion/columns/trumps-imperial-directive/2484264/amp",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "Power Philippines（转引 IntelliNews）",
+        "title": "Trump says buy American. Manila asks: where's the rice?",
+        "url": "https://powerphilippines.com/trump-says-buy-american-manila-asks-wheres-the-rice",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
     "slug": "thailand-ai-investment-ai-stock-selloff-2026",
     "title": "股市在跌，审批在涨：泰国的人工智能投资有两只时钟",
     "subtitle": "救市工具管的是价格，审批表管的是资本开支；东南亚的两只时钟正在错位。",
