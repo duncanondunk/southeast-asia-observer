@@ -1,5 +1,90 @@
 [
   {
+    "slug": "thailand-ai-investment-ai-stock-selloff-2026",
+    "title": "股市在跌，审批在涨：泰国的人工智能投资有两只时钟",
+    "subtitle": "救市工具管的是价格，审批表管的是资本开支；东南亚的两只时钟正在错位。",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "东南亚",
+      "人工智能",
+      "数据中心",
+      "半导体",
+      "股市",
+      "投资",
+      "华商"
+    ],
+    "country": "泰国",
+    "date": "2026-12-08",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，亚洲人工智能股票持续下挫，韩国股指较6月高点低42%；同期泰国前9个月投资申请达503亿美元，人工智能项目占七成。文章指出，市场按秒计价、产业园按季度审批，两只时钟错位；出口管制与电力供给才是申请能否变成现金流的关键，华商的机会在于把规则翻译成可核验的订单。",
+    "image": "images/articles/thailand-ai-investment-ai-stock-selloff-2026.jpg",
+    "imageCredit": "Unsplash — photo 1611974789855-9c2a0a7236a3",
+    "imageAccessed": "2026-12-08",
+    "imageAlt": "深色背景上的股票K线走势图，红绿蜡烛图沿下降通道走低，几条彩色均线向右下方延伸。",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Asia's AI-dependent markets move to defend stock prices",
+        "url": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia（经 VibeTrader 转述）",
+        "title": "Asian Markets Defend Stock Prices as AI Selloff Pushes Benchmarks into Correction",
+        "url": "https://vibetrader.com/news/14348347-96cf-46b6-b1dd-02836f7bdd58",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "Thailand Business News",
+        "title": "Asian Authorities Step In as AI Equity Selloff Hits Regional Benchmarks",
+        "url": "https://www.thailand-business-news.com/markets/344311-asian-authorities-step-in-as-ai-equity-selloff-hits-regional-benchmarks",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "泰国投资促进委员会 BOI（经泰国驻美使馆）",
+        "title": "AI Drives 28 Percent Increase in Thailand's Investment Applications",
+        "url": "https://washingtondc.thaiembassy.org/en/content/ai-drives-28-percent-increase-in-thailand-s-invest?cate=64c93aa8fd9aa70789629292",
+        "date": "2026-10-26"
+      }
+    ],
+    "en": {
+      "title": "Markets Fall, Approvals Rise: Thailand's AI Buildout Runs on Two Clocks",
+      "subtitle": "Stabilization funds govern prices; approval sheets govern capital spending. Southeast Asia's two clocks are out of sync.",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Nikkei Asia reports Asian AI stocks sliding while Thailand's investment applications rose 28 percent, with AI projects worth over US$35 billion. Markets price expectations in seconds; approvals turn in quarters. Export licensing, power and verification, not equity prices, decide whether the pipeline becomes cash flow.",
+      "imageAlt": "A falling candlestick chart on a dark screen, red and green candles tracking a downward channel with colored moving-average lines.",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Asia's AI-dependent markets move to defend stock prices",
+          "url": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Nikkei Asia (via VibeTrader)",
+          "title": "Asian Markets Defend Stock Prices as AI Selloff Pushes Benchmarks into Correction",
+          "url": "https://vibetrader.com/news/14348347-96cf-46b6-b1dd-02836f7bdd58",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Thailand Business News",
+          "title": "Asian Authorities Step In as AI Equity Selloff Hits Regional Benchmarks",
+          "url": "https://www.thailand-business-news.com/markets/344311-asian-authorities-step-in-as-ai-equity-selloff-hits-regional-benchmarks",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "Thailand Board of Investment (via Royal Thai Embassy)",
+          "title": "AI Drives 28 Percent Increase in Thailand's Investment Applications",
+          "url": "https://washingtondc.thaiembassy.org/en/content/ai-drives-28-percent-increase-in-thailand-s-invest?cate=64c93aa8fd9aa70789629292",
+          "date": "2026-10-26"
+        }
+      ]
+    }
+  },
+  {
     "slug": "philippines-el-nino-hydro-60-percent-firming-2026",
     "title": "厄尔尼诺削掉六成水电：菲律宾缺的不是太阳能板，是旱季的可靠容量",
     "subtitle": "新增4吉瓦装机、再添2吉瓦，可3月至6月的缺口要按小时和电量结算。",
