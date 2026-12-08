@@ -1,5 +1,106 @@
 [
   {
+    "slug": "philippines-el-nino-hydro-60-percent-firming-2026",
+    "title": "厄尔尼诺削掉六成水电：菲律宾缺的不是太阳能板，是旱季的可靠容量",
+    "subtitle": "新增4吉瓦装机、再添2吉瓦，可3月至6月的缺口要按小时和电量结算。",
+    "category": "气候变化",
+    "tags": [
+      "菲律宾",
+      "厄尔尼诺",
+      "水电",
+      "可再生能源",
+      "能源安全",
+      "电池",
+      "液化天然气",
+      "太阳能",
+      "气候变化",
+      "东南亚",
+      "水资源",
+      "电力"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-08",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据联合早报报道，厄尔尼诺或使菲律宾明年3月至6月水电减发六成。文章指出，新增4吉瓦光伏与电池补的是装机，不是旱季电量；真正的考题是可靠容量、储能时长与水资源分配。",
+    "image": "images/articles/philippines-el-nino-hydro-60-percent-firming-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/6876537)",
+    "imageAccessed": "2026-12-08",
+    "imageAlt": "蓝天下的大规模太阳能光伏阵列，成排蓝色光伏板延伸至远处的山丘。",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "厄尔尼诺恐致菲明年水力发电锐减六成",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261207-10118147",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "Bloomberg / Energy Connects",
+        "title": "Philippines Bets on Renewables to Counter El Niño Hydro Loss",
+        "url": "https://www.energyconnects.com/news/utilities/2026/december/philippines-bets-on-renewables-to-counter-el-nino-hydro-loss",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "Asia Daily 亚洲日报",
+        "title": "厄尔尼诺或致菲律宾水力发电量下降60%，水资源需求相互竞争",
+        "url": "https://cn.asiadaily.org/news/19174",
+        "date": "2026-11-18"
+      },
+      {
+        "source": "Context.ph",
+        "title": "Power backup ready for El Niño",
+        "url": "https://context.ph/2026/10/20/power-backup-ready-for-el-nino/",
+        "date": "2026-10-20"
+      },
+      {
+        "source": "中国驻菲律宾大使馆经济商务处",
+        "title": "马科斯出席太阳能项目落成仪式",
+        "url": "https://ph.mofcom.gov.cn/jmxw/art/2026/art_f9a9e77a2c2f41bb84831ae0807d20db.html",
+        "date": "2026-07-15"
+      }
+    ],
+    "en": {
+      "title": "El Niño Cuts Hydropower by 60%: The Philippines Needs Firm Capacity, Not Just More Solar Panels",
+      "subtitle": "Four gigawatts added, two more coming — but the March-to-June shortfall is settled in megawatt-hours, not nameplate.",
+      "category": "Climate Change",
+      "country": "Philippines",
+      "summary": "Lianhe Zaobao reports that El Niño could cut Philippine hydropower by 60 percent next March to June. Four gigawatts of new solar and battery capacity add nameplate, not dry-season energy. The real tests are firm capacity, storage duration and water allocation.",
+      "imageAlt": "Rows of blue solar panels stretching towards distant hills under a bright blue sky.",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "El Niño may cut Philippine hydropower by 60 percent next year",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261207-10118147",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Bloomberg / Energy Connects",
+          "title": "Philippines Bets on Renewables to Counter El Niño Hydro Loss",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/philippines-bets-on-renewables-to-counter-el-nino-hydro-loss",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Asia Daily",
+          "title": "El Niño may cut hydropower by 60%; water demands compete",
+          "url": "https://cn.asiadaily.org/news/19174",
+          "date": "2026-11-18"
+        },
+        {
+          "source": "Context.ph",
+          "title": "Power backup ready for El Niño",
+          "url": "https://context.ph/2026/10/20/power-backup-ready-for-el-nino/",
+          "date": "2026-10-20"
+        },
+        {
+          "source": "Chinese Embassy in the Philippines, Economic and Commercial Office",
+          "title": "Marcos attends solar project completion ceremony",
+          "url": "https://ph.mofcom.gov.cn/jmxw/art/2026/art_f9a9e77a2c2f41bb84831ae0807d20db.html",
+          "date": "2026-07-15"
+        }
+      ]
+    }
+  },
+  {
     "slug": "china-robots-indonesia-market-2026",
     "title": "机器人下南洋：印尼市场考验的不是表演，而是售后",
     "subtitle": "一个代理商7年卖出200多台，真正的门槛在备件、培训和开机率。",
