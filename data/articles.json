@@ -1,5 +1,67 @@
 [
   {
+    "slug": "us-asia-trade-deficit-ai-imports-2026",
+    "title": "关税加码，逆差扩大：美国的亚洲账单暴露了什么",
+    "subtitle": "10月美国对亚太13个经济体逆差升至1213亿美元，人工智能设备进口正在压过关税工具。",
+    "category": "经济产业",
+    "tags": [
+      "美国",
+      "越南",
+      "东南亚",
+      "人工智能",
+      "半导体",
+      "关税",
+      "贸易逆差",
+      "供应链",
+      "华商"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-09",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "据日经亚洲报道，美国10月对亚太13个经济体逆差升至1213亿美元。本文指出，关税改变了贸易的护照而非总量：人工智能设备进口冲高，越南接过订单又大量进口中间品，台湾地区与韩国的芯片账单同步刷新纪录。把结构性逆差当成税率问题，谈判只会让数字搬家。",
+    "image": "images/articles/us-asia-trade-deficit-ai-imports-2026.jpg",
+    "imageCredit": "Unsplash — photo 1601584115197-04ecc0da31d7",
+    "imageAccessed": "2026-12-09",
+    "imageAlt": "一辆白色重型集装箱卡车行驶在晴朗蓝天下的公路上，车头朝向镜头，远处是低矮山丘与树木，象征跨境货物流动。",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "U.S. trade deficit with Asia widens as Trump tariffs fail to reverse trend",
+        "url": "https://asia.nikkei.com/location/southeast-asia",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "中央社 CNA（转述日经亚洲）",
+        "title": "美國對亞洲貿易逆差創新高　川普關稅未能扭轉趨勢",
+        "url": "https://www.cna.com.tw/news/aopl/202612080339.aspx",
+        "date": "2026-12-08"
+      }
+    ],
+    "en": {
+      "title": "Tariffs Up, Deficit Up: What America's Asian Trade Bill Really Says",
+      "subtitle": "A record US$121.3 billion deficit with 13 Asian economies shows that AI hardware imports, not tariff design, are setting the trade flow.",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "Nikkei Asia reports that America's October deficit with 13 Asian economies reached US$121.3 billion. Tariffs changed the passport on the goods, not the volume of trade: AI hardware imports surged, Vietnam took final assembly while importing inputs, and Taiwan (China) and Korea set new records. Treating a structural gap as a rate problem only rearranges the numbers.",
+      "imageAlt": "A white heavy container truck driving on a highway under a clear blue sky, viewed head-on, with low hills and trees in the distance, symbolising cross-border goods flows.",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "U.S. trade deficit with Asia widens as Trump tariffs fail to reverse trend",
+          "url": "https://asia.nikkei.com/location/southeast-asia",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "CNA (relaying Nikkei Asia)",
+          "title": "US trade deficit with Asia hits record as Trump tariffs fail to reverse the trend",
+          "url": "https://www.cna.com.tw/news/aopl/202612080339.aspx",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  },
+  {
     "slug": "nanning-diaspora-expertise-asean-2026",
     "title": "179篇建言之后：侨智走进南宁，交给东盟的到底是什么",
     "subtitle": "从低倾角卫星到民族医药，侨务的交付物正在改变。",
