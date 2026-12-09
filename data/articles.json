@@ -1,5 +1,91 @@
 [
   {
+    "slug": "indonesia-forest-fire-damage-ledger-2026",
+    "title": "印尼林火账本：440万亿盾之后，谁为泥炭地买单",
+    "subtitle": "两笔估算都不等于财政账单；真正的考题是泥炭地复湿、土地权属与生物柴油需求。",
+    "category": "气候变化",
+    "tags": [
+      "印尼",
+      "林火",
+      "泥炭地",
+      "厄尔尼诺",
+      "烟霾",
+      "生态修复",
+      "生物多样性",
+      "农业",
+      "生物柴油"
+    ],
+    "country": "印尼",
+    "date": "2026-12-09",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据联合早报报道，印尼大学等机构估算今年林火损失达440.45万亿印尼盾（约1735亿元人民币）。文章指出，损害估计不等于财政账单；真正考题是泥炭地复湿、土地权属与生物柴油需求能否在下一个旱季前改变。",
+    "image": "images/articles/indonesia-forest-fire-damage-ledger-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/34666499)",
+    "imageAccessed": "2026-12-09",
+    "imageAlt": "航拍视角下被林火烧过的山坡，烟雾仍从焦黑林地升起，一条弯曲公路穿过受灾区域。",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "今年林火重创印尼经济 损失高达310亿新元",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261208-10124529",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "EnviroNews Asia（转引 The Jakarta Post）",
+        "title": "Indonesia Wildfires Cause Rp440 Trillion in Losses",
+        "url": "https://environews.asia/indonesia-wildfires-cause-rp440-trillion-in-losses",
+        "date": "2026-12-03"
+      },
+      {
+        "source": "越南通讯社（经 Vietnam.vn）",
+        "title": "印尼森林火灾可能造成超过300亿美元的经济损失",
+        "url": "https://www.vietnam.vn/zh-cn/chay-rung-tai-indonesia-co-the-gay-thiet-hai-kinh-te-hon-30-ti-usd",
+        "date": "2026-11-20"
+      },
+      {
+        "source": "SuksesFinansial.id",
+        "title": "Karhutla 8 Provinsi Rugikan RI Rp440,45 Triliun, Sektor Pertanian Terparah",
+        "url": "http://suksesfinansial.id/detail/602016/karhutla-8-provinsi-rugikan-ri-rp44045-triliun-sektor-pertanian-terparah",
+        "date": "2026-12-03"
+      }
+    ],
+    "en": {
+      "title": "Indonesia's Wildfire Ledger: After Rp440 Trillion, Who Pays for the Peatland?",
+      "subtitle": "A damage estimate is not a budget line. The real test is whether land and peat governance changes before the next dry season.",
+      "category": "Climate Change",
+      "country": "Indonesia",
+      "summary": "Lianhe Zaobao reports that Indonesian researchers put this year's forest and peatland fire losses at Rp440.45 trillion (about US$24 billion). A rival Celios estimate adds health costs and exceeds US$30 billion. Neither figure is a fiscal bill. The real test is whether peatland rewetting, clearer land tenure and scrutiny of biodiesel-driven demand arrive before the next dry season.",
+      "imageAlt": "Aerial view of a fire-scorched hillside with smoke rising from burned forest and a winding road cutting through the damaged landscape.",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Indonesia wildfire losses reach S$31 billion this year",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261208-10124529",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "EnviroNews Asia (citing The Jakarta Post)",
+          "title": "Indonesia Wildfires Cause Rp440 Trillion in Losses",
+          "url": "https://environews.asia/indonesia-wildfires-cause-rp440-trillion-in-losses",
+          "date": "2026-12-03"
+        },
+        {
+          "source": "Vietnam News Agency (via Vietnam.vn)",
+          "title": "Wildfires in Indonesia may cause over US$30 billion in economic losses",
+          "url": "https://www.vietnam.vn/zh-cn/chay-rung-tai-indonesia-co-the-gay-thiet-hai-kinh-te-hon-30-ti-usd",
+          "date": "2026-11-20"
+        },
+        {
+          "source": "SuksesFinansial.id",
+          "title": "Fires in Eight Provinces Cost Indonesia Rp440.45 Trillion; Agriculture Hit Hardest",
+          "url": "http://suksesfinansial.id/detail/602016/karhutla-8-provinsi-rugikan-ri-rp44045-triliun-sektor-pertanian-terparah",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  {
     "slug": "us-asia-trade-deficit-ai-imports-2026",
     "title": "关税加码，逆差扩大：美国的亚洲账单暴露了什么",
     "subtitle": "10月美国对亚太13个经济体逆差升至1213亿美元，人工智能设备进口正在压过关税工具。",
