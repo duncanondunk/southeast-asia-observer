@@ -98,6 +98,12 @@ COMPOUND_PROTECT = [
     # "东盟（ASEAN）—印太论坛", which fragments the event title. Seen in the
     # 2026-12-06 SCMP–Kadin article.
     "东盟—印太论坛",
+    # Prefix containment: 印度尼西亚 inside the university name 印度尼西亚大学
+    # (University of Indonesia). Glossing the country mid-name produces
+    # "印度尼西亚（Indonesia）大学", which fragments the institution. Skip there;
+    # the country is glossed once via 印尼 in the title. Seen in the 2026-12-09
+    # Indonesia wildfire-damage article.
+    "印度尼西亚大学",
 ]
 
 
