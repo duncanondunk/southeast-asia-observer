@@ -1,5 +1,92 @@
 [
   {
+    "slug": "thailand-ev-rush-pickup-credit-ledger-2026",
+    "title": "加税挡不住抢购：泰国电动车的热闹，与皮卡车主的冷账",
+    "subtitle": "税墙能改变发票，改不了家庭债务；需求被借到2026年，账单会落在谁的账本上。",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "东南亚",
+      "电动汽车",
+      "消费税",
+      "汽车产业",
+      "本地化",
+      "供应链",
+      "生活成本",
+      "债务",
+      "经济产业"
+    ],
+    "country": "泰国",
+    "date": "2026-12-09",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据南华早报报道，泰国2027年将整车进口电动车消费税升至35%，车展出现抢购潮。文章指出，真正约束不是税率而是家庭债务与信贷：需求被提前支取后，账单会落在车企利润、银行拨备和购车家庭身上。",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Why Thailand is slamming the door on cheap EV imports as pickup sales stall",
+        "url": "https://www.scmp.com/week-asia/economics/article/3377143/why-thailand-slamming-door-cheap-ev-imports-pickup-sales-stall",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰国政府出台新措施推广使用生物燃料",
+        "url": "https://www.zaobao.com/news/sea/story20261206-10114074",
+        "date": "2026-12-06"
+      },
+      {
+        "source": "中央社 Focus Taiwan",
+        "title": "中国车低价挑战日系品牌 泰国进口电动车增税前买气升",
+        "url": "https://www.cna.com.tw/news/aopl/202612080256.aspx",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "泰国头条新闻 Thai Headlines",
+        "title": "加税倒计时：进口电动车消费税升至35%，5.1万辆提前购车背后的三笔账",
+        "url": "https://www.thaiheadlines.com/196041/",
+        "date": "2026-12-07"
+      }
+    ],
+    "image": "images/articles/thailand-ev-rush-pickup-credit-ledger-2026.jpg",
+    "imageCredit": "Unsplash — photo 1593941707882-a5bba14938c7",
+    "imageAccessed": "2026-12-09",
+    "imageAlt": "一根白色充电枪插在银灰色电动汽车的充电口上，蓝色光圈亮起，车身与充电线占据整个画面。",
+    "en": {
+      "title": "Thailand's EV Rush and the Pickup Ledger: Who Pays for the Tax Wall?",
+      "subtitle": "A tax wall can change the invoice, not household debt. Borrow demand from next year and the bill reappears in someone else’s ledger.",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "The SCMP reports that Thailand will raise excise tax on fully imported EVs to 35 per cent in 2027, triggering a buying rush. The real constraint is household debt and credit: pulled-forward demand moves the bill from showrooms to automakers' margins, bank provisions and buyers.",
+      "imageAlt": "A white charging plug inserted into the charging port of a silver electric car, its blue ring lit, with the car body and cable filling the frame.",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Why Thailand is slamming the door on cheap EV imports as pickup sales stall",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377143/why-thailand-slamming-door-cheap-ev-imports-pickup-sales-stall",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Thailand rolls out new measures to promote biofuels",
+          "url": "https://www.zaobao.com/news/sea/story20261206-10114074",
+          "date": "2026-12-06"
+        },
+        {
+          "source": "Focus Taiwan",
+          "title": "Chinese brands challenge Japanese rivals as EV tax hike spurs early buying in Thailand",
+          "url": "https://www.cna.com.tw/news/aopl/202612080256.aspx",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "Thai Headlines",
+          "title": "Countdown to the tax hike: three ledgers behind 51,000 early EV purchases in Thailand",
+          "url": "https://www.thaiheadlines.com/196041/",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-forest-fire-damage-ledger-2026",
     "title": "印尼林火账本：440万亿盾之后，谁为泥炭地买单",
     "subtitle": "两笔估算都不等于财政账单；真正的考题是泥炭地复湿、土地权属与生物柴油需求。",
