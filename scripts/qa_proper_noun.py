@@ -104,6 +104,16 @@ COMPOUND_PROTECT = [
     # the country is glossed once via 印尼 in the title. Seen in the 2026-12-09
     # Indonesia wildfire-damage article.
     "印度尼西亚大学",
+    # Cross-boundary false match: 中东 inside "中东南亚" — the 中 of 中美科技竞争
+    # / 发展中 + 东南亚. Without this guard the gloss lands mid-phrase as
+    # "中东（the Middle East）亚", which is factually wrong. Seen in the
+    # 2026-12-10 Malaysia AI-optionality and ADB-outlook articles.
+    "中东南亚",
+    # Institution names: glossing the country/city component mid-name produces
+    # a broken entity (cf. 印度尼西亚大学). Seen in the 2026-12-10 batch.
+    "东盟与中日韩宏观经济研究办公室",
+    "马来西亚国家银行",
+    "吉隆坡大学",
 ]
 
 
