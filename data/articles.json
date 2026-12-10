@@ -1,5 +1,105 @@
 [
   {
+    "slug": "adb-december-2026-asean-growth-ai-risk-2026",
+    "title": "5%的平均值之下：亚行上调越印泰，风险却写在同一台引擎里",
+    "subtitle": "上调名单与风险提示出自同一份报告：5%的平均增速遮住了区域分化，也遮住了增长引擎本身的脆弱。",
+    "category": "经济产业",
+    "tags": [
+      "东南亚",
+      "越南",
+      "菲律宾",
+      "印尼",
+      "泰国",
+      "经济增长",
+      "人工智能",
+      "外国直接投资",
+      "通货膨胀",
+      "亚洲开发银行",
+      "经济产业"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-10",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "亚行12月把越南今年增速预测上调至9%，印尼与泰国同步上调，菲律宾却降至2.6%。文章指出，同一份报告也警告人工智能周期温和回调或拉低2027年区域增速1.1个百分点；供给型通胀、外资企业占出口八成以上与芯片许可新规，说明上调数字里同时写着回撤条款。",
+    "image": "images/articles/adb-december-2026-asean-growth-ai-risk-2026.jpg",
+    "imageCredit": "Unsplash",
+    "imageAccessed": "2026-12-10",
+    "imageAlt": "物流仓库内堆满包裹的分拣货架",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "亚洲开发银行上调越印泰今明两年增长预测",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261209-10129978",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "亚洲开发银行 Asian Development Bank",
+        "title": "Slower Growth and Higher Inflation Test Policymakers",
+        "url": "https://www.adb.org/node/1197776",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "新华社 Xinhua",
+        "title": "亚行：亚太发展中经济体今明两年预计增长5%",
+        "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324863.shtml",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "北宁报网 Bac Ninh Newspaper",
+        "title": "国际专家视角下的越南经济：亮眼数据注入突破新动能",
+        "url": "https://cn.baobacninhtv.vn/%E5%9B%BD%E9%99%85%E4%B8%93%E5%AE%B6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E8%B6%8A%E5%8D%97%E7%BB%8F%E6%B5%8E%E4%BA%AE%E7%9C%BC%E6%95%B0%E6%8D%AE%E6%B3%A8%E5%85%A5%E7%AA%81%E7%A0%B4%E6%96%B0%E5%8A%A8%E8%83%BD-postid459493.bbg",
+        "date": "2026-12-03"
+      },
+      {
+        "source": "中新社 China News Service",
+        "title": "亚行预测亚太发展中经济体今明两年经济增长5%",
+        "url": "https://news.qq.com/rain/a/20261209A0FTZ700",
+        "date": "2026-12-09"
+      }
+    ],
+    "en": {
+      "title": "Beneath the 5%: ADB Upgrades Southeast Asia's Big Three — and Names the Risk in the Same Engine",
+      "subtitle": "The upgrades and the warning come from the same report: a 5% average hides both regional divergence and the fragility of the growth engine itself.",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "The ADB upgraded Vietnam, Indonesia and Thailand while cutting the Philippines, keeping the regional average at 5%. The same report warns that a moderate AI correction could shave 1.1 points off 2027 growth. With supply-side inflation, foreign firms dominating Vietnamese exports and chip licences delaying data centres, the upgrades carry their own retraction clause.",
+      "imageAlt": "Rows of shelves stacked with parcels inside a logistics warehouse",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "ADB Raises Growth Forecasts for Vietnam, Indonesia and Thailand This Year and Next",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261209-10129978",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Asian Development Bank",
+          "title": "Slower Growth and Higher Inflation Test Policymakers",
+          "url": "https://www.adb.org/node/1197776",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Xinhua",
+          "title": "ADB: Developing Asian Economies to Grow 5% This Year and Next",
+          "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324863.shtml",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Bac Ninh Newspaper",
+          "title": "International Experts on Vietnam Economy: Impressive Data Injects New Momentum for Breakthrough",
+          "url": "https://cn.baobacninhtv.vn/%E5%9B%BD%E9%99%85%E4%B8%93%E5%AE%B6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E8%B6%8A%E5%8D%97%E7%BB%8F%E6%B5%8E%E4%BA%AE%E7%9C%BC%E6%95%B0%E6%8D%AE%E6%B3%A8%E5%85%A5%E7%AA%81%E7%A0%B4%E6%96%B0%E5%8A%A8%E8%83%BD-postid459493.bbg",
+          "date": "2026-12-03"
+        },
+        {
+          "source": "China News Service",
+          "title": "ADB Forecasts 5% Growth for Developing Asian Economies This Year and Next",
+          "url": "https://news.qq.com/rain/a/20261209A0FTZ700",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-bigpay-airasia-trust-ledger-2026",
     "title": "钱包取不出钱：亚航系“减负”，先烧到的是信任",
     "subtitle": "央行点名电子钱包，表面是故障，背后是集团甩卖资产与透支信用的账本。",
