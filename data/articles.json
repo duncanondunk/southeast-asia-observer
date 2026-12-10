@@ -1,5 +1,79 @@
 [
   {
+    "slug": "malaysia-bigpay-airasia-trust-ledger-2026",
+    "title": "钱包取不出钱：亚航系“减负”，先烧到的是信任",
+    "subtitle": "央行点名电子钱包，表面是故障，背后是集团甩卖资产与透支信用的账本。",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "亚航",
+      "电子钱包",
+      "金融科技",
+      "公司治理",
+      "债务重组",
+      "消费者保护",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-10",
+    "readingTime": 8,
+    "featured": false,
+    "summary": "马来西亚央行就电子钱包BigPay取现受阻发出警告，牵出亚航母公司Capital A甩卖资产、裁员降薪的连锁账本。文章指出，资金可取与资金安全同等重要；品牌可从航空延伸到支付，治理与信用却无法出借，重组往往只是把风险换了记账位置。",
+    "image": "images/articles/malaysia-bigpay-airasia-trust-ledger-2026.jpg",
+    "imageCredit": "Unsplash",
+    "imageAccessed": "2026-12-10",
+    "imageAlt": "顾客在柜台用手机与刷卡设备完成支付",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "How Malaysia's central bank warning to BigPay exposes deeper strains across AirAsia brand",
+        "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "Capital Times Asia",
+        "title": "Bank Negara Orders BigPay to Explain E-Wallet Outage as Capital A Seeks a Buyer",
+        "url": "https://capitaltimes.asia/business/banking-finance/bank-negara-bigpay-outage-capital-a-sale",
+        "date": "2026-12-04"
+      },
+      {
+        "source": "Asean Coverage",
+        "title": "Bank Negara renews order for BigPay to address fund access problems",
+        "url": "http://finance.aseancoverage.com/news/bank-negara-renews-order-for-bigpay-to-address-fund-access-problems/n8527",
+        "date": "2026-12-07"
+      }
+    ],
+    "en": {
+      "title": "When an E-Wallet Freezes: AirAsia's Cleanup and the Price of Borrowed Trust",
+      "subtitle": "A central bank warning over blocked withdrawals lays bare a group selling assets while spending its credibility.",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "Malaysia's central bank warning to BigPay over blocked withdrawals exposes deeper strains at Capital A, from asset sales and job cuts to unhedged fuel exposure. The case shows an airline brand cannot lend credibility to an e-wallet without matching governance.",
+      "imageAlt": "A customer paying at a counter with a phone and a card reader",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "How Malaysia's central bank warning to BigPay exposes deeper strains across AirAsia brand",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Capital Times Asia",
+          "title": "Bank Negara Orders BigPay to Explain E-Wallet Outage as Capital A Seeks a Buyer",
+          "url": "https://capitaltimes.asia/business/banking-finance/bank-negara-bigpay-outage-capital-a-sale",
+          "date": "2026-12-04"
+        },
+        {
+          "source": "Asean Coverage",
+          "title": "Bank Negara renews order for BigPay to address fund access problems",
+          "url": "http://finance.aseancoverage.com/news/bank-negara-renews-order-for-bigpay-to-address-fund-access-problems/n8527",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  {
     "slug": "hainan-opera-nanyang-transmission-2026",
     "title": "乡音过海：琼剧下南洋，400个座位之后呢？",
     "subtitle": "满座是情感现场，座谈与校园才是传承现场：地方戏出海的关键，是侨社从主办方变成共同创作者。",
