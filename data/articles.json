@@ -1,5 +1,92 @@
 [
   {
+    "slug": "malaysia-ai-strategic-optionality-2026",
+    "title": "不选边，还是要选得起：马来西亚「战略选择权」背后的算力账",
+    "subtitle": "「对美中技术都开放」听着漂亮，但中立是要付溢价的：转运监管、两只时钟的时间差与华商自证清白的负担，都写在《日经亚洲》这句表态背后。",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "东南亚",
+      "人工智能",
+      "数据中心",
+      "中美竞争",
+      "战略选择权",
+      "柔佛",
+      "华商",
+      "半导体",
+      "出口管制"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-10",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "马来西亚投资发展局主席称对美中人工智能技术都开放，企业可享「战略选择权」。文章指出，这不是骑墙而是给中立标价：135座数据中心与2030年十强目标背后，是从2025年7月替美方守转运闸门的成本、芯片与客户核实两只时钟的时间差、华商自证清白的负担。中立能否成为可定价服务，取决于溢价能否被算力收益覆盖。",
+    "image": "images/articles/malaysia-ai-strategic-optionality-2026.jpg",
+    "imageCredit": "Unsplash — photo 1581092921461-eab62e97a780",
+    "imageAccessed": "2026-12-10",
+    "imageAlt": "技术人员在放大灯下用烙铁焊接蓝色电路板",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Malaysia stays open to US and Chinese AI despite tech rivalry",
+        "url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Malaysia stays open to US and Chinese AI despite tech rivalry（短链）",
+        "url": "https://s.nikkei.com/4lrAzaY",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "深流参考 Deep Current",
+        "title": "日经专访：马来西亚对中美AI技术都开放，要的是「战略选择权」",
+        "url": "https://buttondown.com/deepcurrent/archive/u6df1-u6d41-u53c2-u8003-u5916-u773c-u770b-u4e2d-6912",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "Hello Marvisa Today",
+        "title": "Malaysia keeps data centers open to US and China, Zafrul says",
+        "url": "https://hellomarvisaitoday.com/articles/b3e985c3-ab7a-4073-a132-5c3b58437f3c",
+        "date": "2026-12-07"
+      }
+    ],
+    "en": {
+      "title": "Strategic Optionality or the Ability to Choose: The Compute Ledger Behind Malaysia's Open-Door AI Policy",
+      "subtitle": "Open to all technologies sounds fine, but neutrality carries a premium: enforcement, a two-clock time lag and the compliance burden on Chinese business all sit behind Nikkei's quote.",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "Malaysia's investment chief says the country stays open to US and Chinese AI, letting firms exercise strategic optionality. This is less fence-sitting than pricing neutrality: behind 135 data centres and a 2030 top-ten goal lie enforcement costs for Washington, a two-clock lag between chip supply and customer vetting, and the compliance burden on Chinese business. Whether neutrality works as a priced service depends on if compute revenues cover the premium.",
+      "imageAlt": "A technician soldering a blue circuit board under a magnifying lamp",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Malaysia stays open to US and Chinese AI despite tech rivalry",
+          "url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Malaysia stays open to US and Chinese AI despite tech rivalry (short link)",
+          "url": "https://s.nikkei.com/4lrAzaY",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Deep Current",
+          "title": "Nikkei Interview: Malaysia Open to Both US and Chinese AI, Seeking Strategic Optionality",
+          "url": "https://buttondown.com/deepcurrent/archive/u6df1-u6d41-u53c2-u8003-u5916-u773c-u770b-u4e2d-6912",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "Hello Marvisa Today",
+          "title": "Malaysia keeps data centers open to US and China, Zafrul says",
+          "url": "https://hellomarvisaitoday.com/articles/b3e985c3-ab7a-4073-a132-5c3b58437f3c",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  {
     "slug": "adb-december-2026-asean-growth-ai-risk-2026",
     "title": "5%的平均值之下：亚行上调越印泰，风险却写在同一台引擎里",
     "subtitle": "上调名单与风险提示出自同一份报告：5%的平均增速遮住了区域分化，也遮住了增长引擎本身的脆弱。",
