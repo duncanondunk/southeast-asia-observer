@@ -1,5 +1,56 @@
 [
   {
+    "slug": "diaspora-new-media-camp-zhejiang-2026",
+    "title": "7天、一部手机与30次比价：侨界新生代拼出的中国，谁在听？",
+    "subtitle": "当华裔青年与华文媒体人接过镜头，良渚、机器人与义乌不再只是成就清单；真正决定说服力的，是他们是否被允许带着问题离开浙江。",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "华裔新生代",
+      "华文媒体",
+      "东南亚",
+      "泰国",
+      "印尼",
+      "老挝",
+      "人工智能",
+      "机器人",
+      "文化交流"
+    ],
+    "country": "中国",
+    "date": "2026-12-11",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "20余位侨界新生代用7天走完浙江，从良渚到机器人，拼出古老又“赛博”的中国。文章指出，真正变化的不是行程而是讲述者：当华裔青年与华文媒体人接过镜头，可验证的生活细节比口号更有说服力，但可信度取决于是否保留选题自主、素材核查与提问权。",
+    "image": "images/articles/diaspora-new-media-camp-zhejiang-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/13051725)",
+    "imageAccessed": "2026-12-11",
+    "imageAlt": "一位亚裔女性在阳光下举起手机拍摄城市高楼，身后是街头人群",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "7天时间，这些侨界新生代“拼”出了怎样的中国？",
+        "url": "https://www.chinaqw.com/hqhr/2026/12-10/415192.shtml",
+        "date": "2026-12-10"
+      }
+    ],
+    "en": {
+      "title": "Seven Days, One Phone, Thirty Quotes: Who Is Listening to the Diaspora's China Story?",
+      "subtitle": "When young Chinese diaspora media figures take the camera, Liangzhu, robots and Yiwu stop being an achievement list; what matters is whether they may leave Zhejiang with questions.",
+      "category": "Overseas Chinese",
+      "country": "China",
+      "summary": "More than twenty young diaspora media figures spent seven days in Zhejiang, from Liangzhu to Unitree robots and Yiwu. The real shift is the narrator, not the itinerary: when overseas Chinese youth hold the camera, verifiable daily detail beats slogans. Credibility, however, depends on editorial autonomy, checkable sources and the right to ask questions.",
+      "imageAlt": "A young Asian woman raising her phone to photograph city high-rises in sunlight, with pedestrians behind her",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "Seven days, these young diaspora members pieced together what kind of China?",
+          "url": "https://www.chinaqw.com/hqhr/2026/12-10/415192.shtml",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-ai-strategic-optionality-2026",
     "title": "不选边，还是要选得起：马来西亚「战略选择权」背后的算力账",
     "subtitle": "「对美中技术都开放」听着漂亮，但中立是要付溢价的：转运监管、两只时钟的时间差与华商自证清白的负担，都写在《日经亚洲》这句表态背后。",
