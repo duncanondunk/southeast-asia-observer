@@ -1,5 +1,79 @@
 [
   {
+    "slug": "japan-dbj-temasek-asean-buyout-fund-2026",
+    "title": "3亿美元买东南亚：日本国家资本与淡马锡的并购棋",
+    "subtitle": "一家是日本政府的政策银行，一家是新加坡的国有投资公司。两家国家资本联手设基金收购东南亚企业，买的到底是什么？",
+    "category": "经济产业",
+    "tags": [
+      "日本",
+      "新加坡",
+      "淡马锡",
+      "并购基金",
+      "医疗健康",
+      "供应链",
+      "经济安全",
+      "华商",
+      "东南亚"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-11",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，日本政策投资银行联手淡马锡设3亿美元东盟并购基金，收购医疗、信息技术与消费服务企业，整合后转让给日本企业。这不是风投，而是国家资本把东南亚企业纳入日本供应链的安全布局：东南亚是被配置的对象还是平等的伙伴，取决于本土企业能否留住技术与决策权。",
+    "image": "images/articles/japan-dbj-temasek-asean-buyout-fund-2026.jpg",
+    "imageCredit": "Unsplash — photo 1531973576160-7125cd663d86",
+    "imageAccessed": "2026-12-11",
+    "imageAlt": "现代办公室内，几名亚洲商务人士围桌讨论，桌上摆着笔记本电脑",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Japanese state-backed lender partners with Temasek for ASEAN buyout fund",
+        "url": "https://s.nikkei.com/3XaB3s9",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "越通社中文网 VietnamPlus（转引日经亚洲）",
+        "title": "日本与新加坡合作在东盟设立投资基金",
+        "url": "https://zh.vietnamplus.vn/article-post272259.vnp",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "恒都律师事务所 Hengdu Law（引用日本内阁府官方文件）",
+        "title": "日本将ECMO纳入特定重要物资范围（经济安全保障推进法施行令修正）",
+        "url": "https://hengdulaw.com/Category29-2471",
+        "date": "2026-10-28"
+      }
+    ],
+    "en": {
+      "title": "$300 Million to Buy Southeast Asia: Japan's State Capital and the Temasek Buyout Game",
+      "subtitle": "One is Japan's government-owned policy bank, the other Singapore's state investor. Two state capital giants join forces to buy Southeast Asian companies — what exactly are they buying?",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "Nikkei Asia reports that Japan policy bank DBJ and a Temasek-backed vehicle launched a 300 million dollar ASEAN buyout fund targeting healthcare, IT and consumer services, to consolidate firms and transfer them to Japanese buyers. This is state capital folding Southeast Asian companies into Japanese supply chains; whether they stay partners or become replaceable cogs is the real question.",
+      "imageAlt": "Asian business professionals gathered around a table in a modern office, discussing work with laptops",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Japanese state-backed lender partners with Temasek for ASEAN buyout fund",
+          "url": "https://s.nikkei.com/3XaB3s9",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "VietnamPlus (citing Nikkei Asia)",
+          "title": "Japan, Singapore cooperate to set up investment fund in ASEAN",
+          "url": "https://zh.vietnamplus.vn/article-post272259.vnp",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Hengdu Law (citing Japan Cabinet Office official documents)",
+          "title": "Japan adds ECMO to specified important materials under Economic Security Promotion Act",
+          "url": "https://hengdulaw.com/Category29-2471",
+          "date": "2026-10-28"
+        }
+      ]
+    }
+  },
+  {
     "slug": "asia-diaspora-shared-identity-newyork-2026",
     "title": "“模范少数族裔”不保平安：纽约地铁案与东南亚侨民的认同账",
     "subtitle": "一名广东厨师的死亡，把华裔、菲律宾裔与泰裔在美国的共同处境推到台前；但悲愤能否变成可核查的制度承诺，才是真正的考题。",
