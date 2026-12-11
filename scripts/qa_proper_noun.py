@@ -57,6 +57,12 @@ COMPOUND_PROTECT = [
     # Without this guard the gloss lands inside the sea name:
     # "泰国（Thailand）湾", which is not a valid toponym.
     "泰国湾",
+    # Suffix containment: 泰国 inside the diaspora enclave name 小泰国
+    # ("Little Thailand", e.g. New York's Little Thailand). Glossing the
+    # country mid-enclave produces "小泰国（Thailand）社区", which splits a
+    # proper community name; the country is glossed at its next standalone
+    # occurrence instead. Seen in the 2026-12-11 SCMP diaspora article.
+    "小泰国",
     # Prefix containment: 东盟 inside the official centre name
     # 中国—东盟国家人工智能应用合作中心. Fragmenting it produces
     # "中国—东盟（ASEAN）国家人工智能应用合作中心"; the centre should be
