@@ -3219,6 +3219,13 @@
       ],
       "exception": null,
       "note": "以国家资本并购基金的退出闭环（买入—整合—转让给日企）与医疗器械重要特定物资清单为切口，评估东南亚是被配置对象还是平等伙伴；与欧盟对东南亚资金紧缩、AI数据中心资本条目明确区分。"
+    },
+    "policy:一触即通2027年起商家二维码收款征0.5%手续费·回扣门槛与禁止转嫁(2026-12)": {
+      "slugs": [
+        "malaysia-tng-ewallet-merchant-fee-2027"
+      ],
+      "exception": null,
+      "note": "区别于 sea-cross-border-qr-payments-2026（东盟跨境二维码互联）与 malaysia-bigpay-airasia-trust-ledger-2026（BigPay提现受阻与信托账本）；本篇聚焦马来西亚国内一触即通商户折扣率、4000令吉回扣门槛、禁止转嫁条款及国行审批争议。"
     }
   }
 }

@@ -1,5 +1,102 @@
 [
   {
+    "slug": "malaysia-tng-ewallet-merchant-fee-2027",
+    "title": "一触即通开收0.5%：马来西亚数字支付的免费午餐谁买单",
+    "subtitle": "2027年起商家二维码收款每笔扣0.5%，4000令吉回扣线与禁止转嫁条款，把准公共基础设施的定价权推到台前",
+    "category": "经济产业",
+    "tags": [
+      "一触即通",
+      "电子钱包",
+      "二维码支付",
+      "金融科技",
+      "马来西亚",
+      "中小企业",
+      "商户手续费",
+      "消费者保护"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-11",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "一触即通2027年起对商家二维码收款抽0.5%，月收超4000令吉者不再免费，且不得转嫁消费者。这不是临时调价，而是豁免到期后延续数年的补贴退场；回扣门槛、先扣后退的现金流与国行审批疑问，暴露出私营钱包作为准公共基础设施的定价难题：账本必须公开。",
+    "image": "images/articles/malaysia-tng-ewallet-merchant-fee-2027.jpg",
+    "imageCredit": "Unsplash — photo 1556740749-887f6717d7e4",
+    "imageAccessed": "2026-12-11",
+    "imageAlt": "收银台前顾客在商户终端上付款，店主站在柜台后",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "明年1月起马国TNG向商家征0.5%手续费 禁转嫁消费者",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261210-10137013",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "新海峡时报 New Straits Times",
+        "title": "TNG eWallet to impose 0.5pct merchant fee from Jan 1",
+        "url": "https://www.nst.com.my/news/nation/2026/12/1596653/tng-ewallet-impose-05pct-merchant-fee-jan-1",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "当今大马 Malaysiakini",
+        "title": "TNG征手续费有无国行批准？马青忧商家负担加重",
+        "url": "https://www.malaysiakini.com/news/916268-%E6%98%AF%E5%90%A6%E9%80%9A%E7%9F%A5%E5%9B%BD%E8%A1%8C%E5%8F%8A%E8%8E%B7%E6%89%B9%E9%A9%AC%E9%9D%92%E5%BF%A7%E4%B8%80%E8%A7%A6%E5%8D%B3%E9%80%9A%E6%89%8B%E7%BB%AD%E8%B4%B9%E5%8A%A0%E9%87%8D%E5%95%86%E5%AE%B6",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "SOMO News",
+        "title": "TNG电子钱包跨境交易月额向10亿令吉迈进！非支付收入首超支付业务，2025年首次实现全年盈利",
+        "url": "https://news.somo.com.my/somo-news/tng-digital-cross-border-payments-rm1-billion-monthly-alan-ni-open-finance-2026",
+        "date": "2026-09-04"
+      },
+      {
+        "source": "中国报 Chinapress",
+        "title": "不申请数码银行执照、不急于上市：TNG数码专注日常数码伙伴",
+        "url": "https://www.chinapress.com.my/20260604/%e4%b8%8d%e6%80%a5%e4%b8%8a%e5%b8%82%e3%80%81%e4%b8%8d%e7%94%b3%e8%af%b7%e6%89%a7%e7%85%a7-tng%e6%95%b0%e7%a0%81%e4%b8%93%e6%b3%a8%e5%81%9a%e6%97%a5%e5%b8%b8%e6%95%b0%e7%a0%81%e4%bc%99/",
+        "date": "2026-06-04"
+      }
+    ],
+    "en": {
+      "title": "Touch 'n Go Charges 0.5%: Who Pays for Malaysia's Free Digital Lunch?",
+      "subtitle": "Every merchant QR payment costs 0.5% from 2027, with a RM4,000 rebate line and a ban on passing it on. Pricing power at a quasi-public utility is finally on the table.",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "From January 2027 Touch 'n Go will deduct 0.5% from merchant QR receipts, with a RM4,000 monthly rebate threshold and a strict ban on surcharging consumers. The fee ends a waiver that outlived its 2023 expiry, raising questions about small-trader cash flow, central-bank approval and the pricing of what is now quasi-public infrastructure. The real test is transparency, not the rate itself.",
+      "imageAlt": "A customer paying at a merchant's checkout terminal while the shopkeeper stands behind the counter",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "From January, Malaysia's TNG to charge merchants 0.5% fee; passing it on prohibited",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261210-10137013",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "New Straits Times",
+          "title": "TNG eWallet to impose 0.5pct merchant fee from Jan 1",
+          "url": "https://www.nst.com.my/news/nation/2026/12/1596653/tng-ewallet-impose-05pct-merchant-fee-jan-1",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Malaysiakini",
+          "title": "Did TNG notify Bank Negara on merchant fee? MCA Youth worries about burden on traders",
+          "url": "https://www.malaysiakini.com/news/916268-%E6%98%AF%E5%90%A6%E9%80%9A%E7%9F%A5%E5%9B%BD%E8%A1%8C%E5%8F%8A%E8%8E%B7%E6%89%B9%E9%A9%AC%E9%9D%92%E5%BF%A7%E4%B8%80%E8%A7%A6%E5%8D%B3%E9%80%9A%E6%89%8B%E7%BB%AD%E8%B4%B9%E5%8A%A0%E9%87%8D%E5%95%86%E5%AE%B6",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "SOMO News",
+          "title": "TNG eWallet cross-border monthly volume nears RM1 billion; non-payment revenue overtakes payments",
+          "url": "https://news.somo.com.my/somo-news/tng-digital-cross-border-payments-rm1-billion-monthly-alan-ni-open-finance-2026",
+          "date": "2026-09-04"
+        },
+        {
+          "source": "Chinapress",
+          "title": "No digital bank licence, no rush to list: TNG Digital focuses on being an everyday digital partner",
+          "url": "https://www.chinapress.com.my/20260604/%e4%b8%8d%e6%80%a5%e4%b8%8a%e5%b8%82%e3%80%81%e4%b8%8d%e7%94%b3%e8%af%b7%e6%89%a7%e7%85%a7-tng%e6%95%b0%e7%a0%81%e4%b8%93%e6%b3%a8%e5%81%9a%e6%97%a5%e5%b8%b8%e6%95%b0%e7%a0%81%e4%bc%99/",
+          "date": "2026-06-04"
+        }
+      ]
+    }
+  },
+  {
     "slug": "japan-dbj-temasek-asean-buyout-fund-2026",
     "title": "3亿美元买东南亚：日本国家资本与淡马锡的并购棋",
     "subtitle": "一家是日本政府的政策银行，一家是新加坡的国有投资公司。两家国家资本联手设基金收购东南亚企业，买的到底是什么？",
