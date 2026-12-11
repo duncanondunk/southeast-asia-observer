@@ -1,5 +1,80 @@
 [
   {
+    "slug": "asia-diaspora-shared-identity-newyork-2026",
+    "title": "“模范少数族裔”不保平安：纽约地铁案与东南亚侨民的认同账",
+    "subtitle": "一名广东厨师的死亡，把华裔、菲律宾裔与泰裔在美国的共同处境推到台前；但悲愤能否变成可核查的制度承诺，才是真正的考题。",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "东南亚",
+      "美国",
+      "亚裔",
+      "仇恨犯罪",
+      "身份政治",
+      "移民",
+      "文化认同",
+      "离散族群",
+      "社会政策"
+    ],
+    "country": "美国",
+    "date": "2026-12-11",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "纽约地铁案让华裔与菲律宾裔、泰裔等东南亚侨民产生共同身份认同。文章指出，千万美元募款测出情感网络，却换不来制度改变；真正的追责应落在仇恨动机认定、地铁巡逻数据、语言服务与分族裔统计上。",
+    "image": "images/articles/asia-diaspora-shared-identity-newyork-2026.jpg",
+    "imageCredit": "Unsplash — photo 1496442226666-8d4d0e62e6e9",
+    "imageAccessed": "2026-12-11",
+    "imageAlt": "黄昏时分的纽约时代广场十字路口，行人穿过霓虹广告牌之间的街道",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities",
+        "url": "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "环球时报 Global Times（复旦大学美国研究中心转载）",
+        "title": "Liang Jiecai's death draws calls for justice as Chinese communities voice safety fears",
+        "url": "https://cas.fudan.edu.cn/info/1040/35114.htm",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "南方周末 Southern Weekly",
+        "title": "梁杰财遇害，美国华裔“不再沉默”",
+        "url": "https://www.nfnews.com/content/Wyjq5gYko0.html",
+        "date": "2026-12-09"
+      }
+    ],
+    "en": {
+      "title": "The \"Model Minority\" Does Not Keep You Safe: A New York Subway Killing and the Identity Ledger of Southeast Asian Diasporas",
+      "subtitle": "A Guangdong chef's death pushed Chinese, Filipino and Thai communities into a shared frame; the real test is whether grief becomes verifiable institutional commitments.",
+      "category": "Overseas Chinese",
+      "country": "United States",
+      "summary": "A Guangdong chef's killing in New York triggered an unusual convergence of Chinese, Filipino and Thai diasporas. The article argues that a US$10 million fundraiser measures emotional proximity, not institutional capacity. Real accountability means published hate-crime assessments, transit patrol data, language access and ethnicity-specific statistics.",
+      "imageAlt": "A crowded Times Square crossing at dusk in New York, pedestrians moving between neon billboards",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities",
+          "url": "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Global Times (via Fudan University)",
+          "title": "Liang Jiecai's death draws calls for justice as Chinese communities voice safety fears",
+          "url": "https://cas.fudan.edu.cn/info/1040/35114.htm",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Southern Weekly",
+          "title": "Death of Chinese chef in US sparks unprecedented Asian-American mobilisation",
+          "url": "https://www.nfnews.com/content/Wyjq5gYko0.html",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  {
     "slug": "diaspora-new-media-camp-zhejiang-2026",
     "title": "7天、一部手机与30次比价：侨界新生代拼出的中国，谁在听？",
     "subtitle": "当华裔青年与华文媒体人接过镜头，良渚、机器人与义乌不再只是成就清单；真正决定说服力的，是他们是否被允许带着问题离开浙江。",
