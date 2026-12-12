@@ -1,5 +1,92 @@
 [
   {
+    "slug": "china-vietnam-friendship-pass-smart-border-2026",
+    "title": "无人车驶过国境线：友谊关智慧口岸试运行，省下的是时间还是成本？",
+    "subtitle": "32项通关环节拟减至4项、日通关车辆增至4400车次：真正的门槛不在无人车，而在两国海关的数据标准与查验互认",
+    "category": "经济产业",
+    "tags": [
+      "友谊关",
+      "智慧口岸",
+      "中越关系",
+      "口岸",
+      "通关便利化",
+      "互联互通",
+      "供应链",
+      "数字化",
+      "自动化",
+      "越南"
+    ],
+    "country": "越南",
+    "date": "2026-12-12",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "中越友谊关—友谊货运专用通道智慧口岸12月启动跨境试运行，目标是把通关环节从32项减至4项、日通关车辆增至4400车次。真正的门槛不在无人车，而在两国海关的数据标准与查验互认；效率红利如何分配、样板能否复制，比设备清单更值得追问。",
+    "image": "images/articles/china-vietnam-friendship-pass-smart-border-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/27732803)",
+    "imageAccessed": "2026-12-12",
+    "imageAlt": "集装箱货运场站内，一辆橙色卡车牵引着半挂车驶过堆满集装箱的区域",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "中越友谊关—友谊货运专用通道智慧口岸启动跨境试运行",
+        "url": "https://www.chinaqw.com/jjkj/2026/12-11/415253.shtml",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "国际在线广西频道",
+        "title": "中越友谊关—友谊货运专用通道智慧口岸启动跨境试运行",
+        "url": "https://gx.cri.cn/n/20261211/bb665305-457b-48c3-9e8f-c4129293fd5a.html",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "中国自由贸易区服务网（商务部）",
+        "title": "中国—东盟自贸区3.0版释放经贸合作新动能",
+        "url": "https://fta.mofcom.gov.cn/article/c/fzdongtai/202612/100394.html",
+        "date": "2026-12-01"
+      },
+      {
+        "source": "央视新闻 / 中国网",
+        "title": "赋能近21亿人口 中国—东盟自贸区3.0版新在哪？",
+        "url": "https://news.china.com.cn/2026-12/01/content_118796243.shtml",
+        "date": "2026-12-01"
+      }
+    ],
+    "en": {
+      "title": "Driverless Trucks Cross the Line: What a Smart Border Gate Actually Buys",
+      "subtitle": "Clearance steps may fall from 32 to four and daily trucks rise to 4,400 — but the real gate is data standards between two customs systems",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "China and Vietnam began a trial of a smart freight gate at Friendship Pass, targeting a cut from 32 clearance procedures to four and a near-tripling of daily truck throughput by 2027. The real obstacle is not driverless vehicles but negotiating data standards and mutual recognition between two customs systems. Who captures the efficiency dividend — and whether the model travels beyond this well-endowed corridor — matters more than the equipment list.",
+      "imageAlt": "An orange truck hauling a semi-trailer through a container yard stacked with shipping containers",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "China-Vietnam Friendship Pass–Friendship Freight Corridor Smart Port Launches Cross-Border Trial",
+          "url": "https://www.chinaqw.com/jjkj/2026/12-11/415253.shtml",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "CRI Guangxi",
+          "title": "China-Vietnam Friendship Pass–Friendship freight corridor smart port launches cross-border trial",
+          "url": "https://gx.cri.cn/n/20261211/bb665305-457b-48c3-9e8f-c4129293fd5a.html",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "China FTA Service Network (MOFCOM)",
+          "title": "China-ASEAN FTA 3.0 unleashes new momentum for economic and trade cooperation",
+          "url": "https://fta.mofcom.gov.cn/article/c/fzdongtai/202612/100394.html",
+          "date": "2026-12-01"
+        },
+        {
+          "source": "CCTV News / China.com.cn",
+          "title": "Empowering nearly 2.1 billion people: what is new in China-ASEAN FTA 3.0",
+          "url": "https://news.china.com.cn/2026-12/01/content_118796243.shtml",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-tng-ewallet-merchant-fee-2027",
     "title": "一触即通开收0.5%：马来西亚数字支付的免费午餐谁买单",
     "subtitle": "2027年起商家二维码收款每笔扣0.5%，4000令吉回扣线与禁止转嫁条款，把准公共基础设施的定价权推到台前",
