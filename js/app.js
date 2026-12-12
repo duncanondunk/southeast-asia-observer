@@ -73,7 +73,7 @@
     '中东': 'Middle East', '沙特': 'Saudi Arabia', '石油': 'Oil', '补贴': 'Subsidy', '电力': 'Electricity', '能源转型': 'Energy Transition', '液化天然气': 'LNG',
     '保山': 'Baoshan', '黄循财': 'Lawrence Wong', '数码经济': 'Digital Economy', '纺织业': 'Textile Industry', '军售': 'Arms Sales', '战斗机': 'Fighter Jets', '国防': 'Defence', '空军': 'Air Force', '国防现代化': 'Defense Modernization', '飞行安全': 'Aviation Safety',
     '股市': 'Stock Market', '外资': 'Foreign Capital', '治理': 'Governance',
-    '反对党': 'Opposition', '安华': 'Anwar Ibrahim', '资产没收': 'Asset Forfeiture', '反腐败': 'Anti-Corruption', '税收犯罪': 'Tax Crimes', '法治': 'Rule of Law', '金融中心': 'Financial Hub'
+    '反对党': 'Opposition', '安华': 'Anwar Ibrahim', '资产没收': 'Asset Forfeiture', '反腐败': 'Anti-Corruption', '税收犯罪': 'Tax Crimes', '法治': 'Rule of Law', '金融中心': 'Financial Hub', '渔业': 'Fisheries', '政府采购': 'Government Procurement', '劳工权益': 'Labour Rights'
   , '生物燃料': 'Biofuels', '生物柴油': 'Biodiesel', '乙醇汽油': 'Ethanol Blends', '汽车产业': 'Automotive Industry'
   , '充电设施': 'Charging Infrastructure', '排放': 'Emissions'
   , '林火': 'Wildfires', '泥炭地': 'Peatland', '生态修复': 'Ecological Restoration', '生物多样性': 'Biodiversity'

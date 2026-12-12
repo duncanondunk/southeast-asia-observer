@@ -1,5 +1,104 @@
 [
   {
+    "slug": "thailand-eu-fta-final-market-access-2026",
+    "title": "泰国—欧盟自贸协定卡在最后一公里：金枪鱼、大米与政府采购，谁让步？",
+    "subtitle": "文本已敲定、账还没算平：欧盟只给配额不给免税，泰国首次开放政府采购，曼谷急着年底签字、布鲁塞尔却不慌——华商的机会藏在合规账里",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "欧盟",
+      "自贸协定",
+      "农产品",
+      "渔业",
+      "政府采购",
+      "原产地规则",
+      "华商",
+      "经济多元化",
+      "劳工权益"
+    ],
+    "country": "泰国",
+    "date": "2026-12-12",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《日经亚洲》，泰欧自贸协定文本已收官，卡点转向市场准入：泰国要大米、糖、禽肉与金枪鱼的欧盟配额，欧盟要泰国汽车、服务业及首次政府采购开放。欧盟给配额不给免税、金枪鱼规则已定数量未定，叠加双方时钟差与2027年强迫劳动禁令，成色取决于配额、采购开放度与劳工条款能否落地，华商须转向可核验的合规能力。",
+    "image": "images/articles/thailand-eu-fta-final-market-access-2026.jpg",
+    "imageCredit": "Unsplash",
+    "imageAccessed": "2026-12-12",
+    "imageAlt": "仓储货架上整齐码放着成排纸箱与包裹，象征自贸协定下的商品准入与贸易流通",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Thailand, EU near trade deal; tuna, rice, sugar still in talks",
+        "url": "https://asia.nikkei.com/location/southeast-asia",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Thailand-EU Trade Deal Nears: Tuna, Rice and Sugar Remain in Talks (via InsideASEAN)",
+        "url": "https://insideasean.com/thailand/thailand-eu-trade-deal-nears-tuna-rice-and-sugar-remain-in-talks",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "Borderlex",
+        "title": "EU, Thailand still split on market access as deadline nears",
+        "url": "https://borderlex.net/2026/12/01/eu-thailand-still-split-on-market-access-as-deadline-nears",
+        "date": "2026-12-01"
+      },
+      {
+        "source": "The Nation Thailand",
+        "title": "Thailand-EU Free Trade Talks Enter Final Stretch Ahead of 2026 Deadline",
+        "url": "https://www.nationthailand.com/news/40074040",
+        "date": "2026-11-27"
+      },
+      {
+        "source": "Thai PBS World",
+        "title": "Thai and Dutch diplomats focused on Thai-EU FTA by year’s end",
+        "url": "https://www.thaipbsworld.com/economy/571321",
+        "date": "2026-11-26"
+      }
+    ],
+    "en": {
+      "title": "Thailand–EU FTA Stalls at the Last Mile: Tuna, Rice and Government Procurement — Who Blinks First?",
+      "subtitle": "Text settled, accounts not balanced: the EU offers quotas not duty-free access, Thailand opens government procurement for the first time, and Bangkok is in a hurry while Brussels is not — the Chinese business community’s edge lies in compliance",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Per Nikkei Asia, the Thailand–EU FTA text is settled but the endgame is market access: Bangkok wants EU quotas for rice, sugar, poultry and tuna, while Brussels wants Thai cars, services and a first-ever opening of public procurement. With the EU offering quotas rather than duty-free access, tuna rules set but volumes unresolved, a Bangkok–Brussels clock gap and a December 2027 forced-labour ban, the deal’s substance hinges on quota size, procurement scope and enforceable labour clauses — and on Chinese businesses shifting from agility to verifiable compliance.",
+      "imageAlt": "Warehouse shelves stacked with rows of cardboard boxes and parcels, symbolising goods access and trade flows under a free trade agreement",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Thailand, EU near trade deal; tuna, rice, sugar still in talks",
+          "url": "https://asia.nikkei.com/location/southeast-asia",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Nikkei Asia (via InsideASEAN)",
+          "title": "Thailand-EU Trade Deal Nears: Tuna, Rice and Sugar Remain in Talks",
+          "url": "https://insideasean.com/thailand/thailand-eu-trade-deal-nears-tuna-rice-and-sugar-remain-in-talks",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "Borderlex",
+          "title": "EU, Thailand still split on market access as deadline nears",
+          "url": "https://borderlex.net/2026/12/01/eu-thailand-still-split-on-market-access-as-deadline-nears",
+          "date": "2026-12-01"
+        },
+        {
+          "source": "The Nation Thailand",
+          "title": "Thailand-EU Free Trade Talks Enter Final Stretch Ahead of 2026 Deadline",
+          "url": "https://www.nationthailand.com/news/40074040",
+          "date": "2026-11-27"
+        },
+        {
+          "source": "Thai PBS World",
+          "title": "Thai and Dutch diplomats focused on Thai-EU FTA by year’s end",
+          "url": "https://www.thaipbsworld.com/economy/571321",
+          "date": "2026-11-26"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-ev-market-overtake-thailand-2026",
     "title": "越南摘下“东南亚最大电动车市场”：18.5万辆里，藏着多少出租车？",
     "subtitle": "三年约20倍、新车占比40%，但电动车仅占全部上路车辆7.5%：头衔是真的，成色要看谁在买、烧什么、排什么",
