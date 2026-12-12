@@ -1,5 +1,92 @@
 [
   {
+    "slug": "philippines-russia-war-trafficking-remittance-2026",
+    "title": "死亡奖金与侨汇账本：东南亚劳工如何被写成俄军兵源",
+    "subtitle": "据《南华早报》调查，七个东盟国家已有约480人被招募赴俄作战；当40万比索签约金对标2.15万比索的月均工资，「战争贩运」不再只是比喻。",
+    "category": "地缘政治",
+    "tags": [
+      "菲律宾",
+      "东南亚",
+      "俄罗斯",
+      "乌克兰",
+      "人口贩运",
+      "侨汇",
+      "地缘政治",
+      "东盟",
+      "领事保护",
+      "劳工"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-12",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《南华早报》调查，约480名来自七个东盟国家的人被招募赴俄作战，其中菲律宾128人。本文以签约金与死亡奖金的价差为切口，分析招募网络如何借用劳务移民通道运作，指出东盟各国在领事保护、边境拦截与对俄关系之间缺乏统一清单。",
+    "image": "images/articles/philippines-russia-war-trafficking-remittance-2026.jpg",
+    "imageCredit": "Unsplash",
+    "imageAccessed": "2026-12-12",
+    "imageAlt": "机舱内坐满乘客，狭窄座位与过道象征被劳务中介转运至远方的东南亚劳工",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Bound: the Southeast Asians fighting and dying for Russia",
+        "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "马尼拉时报 Manila Times",
+        "title": "145 Filipinos join Russian forces",
+        "url": "https://www.manilatimes.net/2026/12/10/news/national/145-filipinos-join-russian-forces/2486843/amp",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "Indonesia Now",
+        "title": "480 Southeast Asians Recruited for Russia's Army, 283 of Them Indonesian, Ukraine Says",
+        "url": "https://www.indonesianow.co/news/8783181/480-southeast-asians-recruited-for-russias-army-283-of-them-indonesian-ukraine-says",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "日本时报 The Japan Times",
+        "title": "How Russia’s war machine traps Asian workers",
+        "url": "https://www.japantimes.co.jp/commentary/2026/12/07/japan/russias-war-asian-workers",
+        "date": "2026-12-07"
+      }
+    ],
+    "en": {
+      "title": "Death Bonuses and Remittance Ledgers: How Southeast Asian Workers Became Russia's Manpower Pipeline",
+      "subtitle": "An SCMP investigation counts about 480 recruits from seven Asean states in Russia's army. Set against a 400,000-peso signing bonus and a 21,500-peso average monthly wage, \"war trafficking\" is more than a metaphor.",
+      "category": "Geopolitics",
+      "country": "Philippines",
+      "summary": "An SCMP investigation counts about 480 recruits from seven Asean states in Russia's army, including 128 Filipinos in 2026. Reading the drive through the gap between sign-on and death payouts, the article argues that \"war trafficking\" exploits the same labour-migration infrastructure sustaining Southeast Asian households, while Asean's fragmented consular and border responses leave the pipeline intact.",
+      "imageAlt": "Passengers seated shoulder to shoulder in a narrow aircraft cabin, symbolising Southeast Asian workers transported far from home by labour brokers",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Bound: the Southeast Asians fighting and dying for Russia",
+          "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "Manila Times",
+          "title": "145 Filipinos join Russian forces",
+          "url": "https://www.manilatimes.net/2026/12/10/news/national/145-filipinos-join-russian-forces/2486843/amp",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Indonesia Now",
+          "title": "480 Southeast Asians Recruited for Russia's Army, 283 of Them Indonesian, Ukraine Says",
+          "url": "https://www.indonesianow.co/news/8783181/480-southeast-asians-recruited-for-russias-army-283-of-them-indonesian-ukraine-says",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "The Japan Times",
+          "title": "How Russia’s war machine traps Asian workers",
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/07/japan/russias-war-asian-workers",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-eu-fta-final-market-access-2026",
     "title": "泰国—欧盟自贸协定卡在最后一公里：金枪鱼、大米与政府采购，谁让步？",
     "subtitle": "文本已敲定、账还没算平：欧盟只给配额不给免税，泰国首次开放政府采购，曼谷急着年底签字、布鲁塞尔却不慌——华商的机会藏在合规账里",
