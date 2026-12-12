@@ -120,6 +120,13 @@ COMPOUND_PROTECT = [
     "东盟与中日韩宏观经济研究办公室",
     "马来西亚国家银行",
     "吉隆坡大学",
+    # Prefix containment: 印尼 inside the university name 印尼安达拉斯大学
+    # (Andalas University, Indonesia). Glossing the country mid-name produces
+    # "印尼（Indonesia）安达拉斯大学", which fragments the institution. Skip
+    # there; the whole university should be rendered in further-reading or by
+    # the author if needed. Seen in the 2026-12-12 China–Vietnam smart-border
+    # article.
+    "印尼安达拉斯大学",
 ]
 
 
