@@ -1,5 +1,101 @@
 [
   {
+    "slug": "vietnam-ev-market-overtake-thailand-2026",
+    "title": "越南摘下“东南亚最大电动车市场”：18.5万辆里，藏着多少出租车？",
+    "subtitle": "三年约20倍、新车占比40%，但电动车仅占全部上路车辆7.5%：头衔是真的，成色要看谁在买、烧什么、排什么",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "电动车",
+      "汽车产业",
+      "能源转型",
+      "充电设施",
+      "排放",
+      "环境"
+    ],
+    "country": "越南",
+    "date": "2026-12-12",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "越南2025年卖出近18.5万辆电动车，较2022年增长近20倍，超过泰国成为东南亚最大电动车市场。但头衔成色需拆看：新车占比40%、全部车辆仅7.5%，增长主力是出租车与网约车车队，真正的硬仗在7640万辆电单车与追不上的充电网络。",
+    "image": "images/articles/vietnam-ev-market-overtake-thailand-2026.jpg",
+    "imageCredit": "Unsplash",
+    "imageAccessed": "2026-12-12",
+    "imageAlt": "展厅内一辆停在展台上的白色电动皮卡，车身线条分明，背景为明亮的展示厅",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "越南超越泰国成东南亚最大电动车市场",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261211-10134707",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "VnExpress",
+        "title": "Vietnam's electric car market grows nearly 20-fold in three years",
+        "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-electric-car-market-grows-nearly-20-fold-in-three-years-5154478.html",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "Xinhua",
+        "title": "Vietnam's electric car sales surge about 20-fold in 3 years",
+        "url": "https://english.news.cn/20261211/051b5542479f4ff19125ae97eaf884fb/c.html",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "IEA",
+        "title": "Global EV Outlook 2025",
+        "url": "https://www.iea.org/reports/global-ev-outlook-2025",
+        "date": "2025-05-14"
+      },
+      {
+        "source": "Asean Coverage",
+        "title": "Vietnam takes regional lead in electric vehicle market",
+        "url": "http://tech.aseancoverage.com/news/vietnam-moves-ahead-of-thailand-in-electric-car-sales/n8837",
+        "date": "2026-12-11"
+      }
+    ],
+    "en": {
+      "title": "Vietnam Takes Southeast Asia's EV Crown: How Many of Those 185,000 Sales Are Taxis?",
+      "subtitle": "Twentyfold in three years and 40 percent of new sales — yet EVs are just 7.5 percent of all vehicles. The title is real; the substance depends on who is buying, what burns, and what is emitted",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "Vietnam sold nearly 185,000 electric vehicles in 2025, almost twenty times its 2022 figure, overtaking Thailand as Southeast Asia's largest EV market. But the title needs unpacking: EVs are 40 percent of new sales yet just 7.5 percent of all vehicles, growth is driven by taxi and ride-hailing fleets, and the real battle lies in 76.4 million motorcycles and a charging network that cannot keep up.",
+      "imageAlt": "A white electric pickup truck on a display platform inside a bright showroom, its body lines sharply defined",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Vietnam overtakes Thailand as Southeast Asia's largest EV market",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261211-10134707",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "VnExpress",
+          "title": "Vietnam's electric car market grows nearly 20-fold in three years",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-electric-car-market-grows-nearly-20-fold-in-three-years-5154478.html",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Xinhua",
+          "title": "Vietnam's electric car sales surge about 20-fold in 3 years",
+          "url": "https://english.news.cn/20261211/051b5542479f4ff19125ae97eaf884fb/c.html",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "IEA",
+          "title": "Global EV Outlook 2025",
+          "url": "https://www.iea.org/reports/global-ev-outlook-2025",
+          "date": "2025-05-14"
+        },
+        {
+          "source": "Asean Coverage",
+          "title": "Vietnam takes regional lead in electric vehicle market",
+          "url": "http://tech.aseancoverage.com/news/vietnam-moves-ahead-of-thailand-in-electric-car-sales/n8837",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  },
+  {
     "slug": "china-vietnam-friendship-pass-smart-border-2026",
     "title": "无人车驶过国境线：友谊关智慧口岸试运行，省下的是时间还是成本？",
     "subtitle": "32项通关环节拟减至4项、日通关车辆增至4400车次：真正的门槛不在无人车，而在两国海关的数据标准与查验互认",
