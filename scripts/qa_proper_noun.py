@@ -127,6 +127,13 @@ COMPOUND_PROTECT = [
     # the author if needed. Seen in the 2026-12-12 China–Vietnam smart-border
     # article.
     "印尼安达拉斯大学",
+    # Infix containment: 东南亚 inside the Brookings programme name
+    # 李光耀东南亚研究协会 (Lee Kuan Yew Southeast Asia Programme).
+    # Glossing the region mid-name produces "李光耀东南亚（Southeast Asia）研究协会",
+    # which fragments the institution. The topic-reference line is skipped
+    # separately, so no standalone 东南亚 remains in that article. Seen in the
+    # 2026-12-13 Vietnam–US G20 trade-deal article.
+    "李光耀东南亚研究协会",
 ]
 
 
