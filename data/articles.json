@@ -1,5 +1,104 @@
 [
   {
+    "slug": "vietnam-us-g20-trade-deal-2026",
+    "title": "20%不是礼物：越南在美国关税账本上的“签约时刻”",
+    "subtitle": "特朗普将在二十国集团峰会与越南签署贸易协议。20%的税率不是礼物，而是35%威胁标出的合作价；签字之后，原产地核查、本地含量与电力才是真正的考场。",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "美国",
+      "关税",
+      "贸易协定",
+      "二十国集团",
+      "供应链",
+      "外国直接投资",
+      "转口贸易",
+      "原产地规则",
+      "贸易逆差"
+    ],
+    "country": "越南",
+    "date": "2026-12-13",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "美国官员12日称，特朗普将在二十国集团峰会与越南签署贸易协议。本文指出，20%税率是35%关税威胁标出的合作价，签字不等于税则生效；前九个月1910亿美元顺差仍在扩大，原产地核查、本地含量与电力供给才是协议落地的真正考验。",
+    "image": "images/articles/vietnam-us-g20-trade-deal-2026.jpg",
+    "imageCredit": "Unsplash",
+    "imageAccessed": "2026-12-13",
+    "imageAlt": "仓库货架整齐排列，纸箱与托盘沿通道向纵深延伸，顶灯照亮金属架，象征越南出口机器背后的物流与供应链",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "特朗普将在G20峰会期间与越南签署贸易协议",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261213-10146470",
+        "date": "2026-12-13"
+      },
+      {
+        "source": "路透社 Reuters",
+        "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+        "url": "https://www.straitstimes.com/asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+        "date": "2026-12-12"
+      },
+      {
+        "source": "彭博社 Bloomberg",
+        "title": "Vietnam says US trade deal done, days after unveiling Trump Tower plans",
+        "url": "https://straitstimes.com/asia/se-asia/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "越南通讯社 VietnamPlus",
+        "title": "布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇",
+        "url": "https://zh.vietnamplus.vn/article-post272492.vnp",
+        "date": "2026-12"
+      },
+      {
+        "source": "越南政府门户 Vietnam.vn",
+        "title": "越南与美国完成贸易协定谈判",
+        "url": "https://www.vietnam.vn/zh-cn/viet-nam-hoan-tat-dam-phan-hiep-dinh-thuong-mai-voi-my",
+        "date": "2026-12-09"
+      }
+    ],
+    "en": {
+      "title": "20 Percent Is Not a Gift: Vietnam's Signing Moment in America's Tariff Ledger",
+      "subtitle": "Trump is due to sign a trade deal with Vietnam at the G20 summit. The 20 percent rate is not a gift but a cooperation price calibrated against a 35 percent threat; origin checks, local content and electricity are the real test after the signature.",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "US officials say Trump will sign a trade deal with Vietnam at the G20 summit. The 20 percent rate is a cooperation price calibrated against a 35 percent threat, not a concession, and a signature is not an effective tariff schedule. With the surplus still widening, rules of origin, local content and electricity — not the headline rate — will decide whether the agreement changes anything real.",
+      "imageAlt": "Rows of warehouse shelving stacked with cartons and pallets receding into the distance under overhead lights, evoking the logistics behind Vietnam's export machine",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Trump to sign trade deal with Vietnam during G20 summit",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261213-10146470",
+          "date": "2026-12-13"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+          "url": "https://www.straitstimes.com/asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+          "date": "2026-12-12"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Vietnam says US trade deal done, days after unveiling Trump Tower plans",
+          "url": "https://straitstimes.com/asia/se-asia/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "VietnamPlus",
+          "title": "Brookings expert: G20 summit offers Vietnam room to expand bilateral and regional cooperation",
+          "url": "https://zh.vietnamplus.vn/article-post272492.vnp",
+          "date": "2026-12"
+        },
+        {
+          "source": "Vietnam.vn",
+          "title": "Vietnam completes trade agreement negotiations with the United States",
+          "url": "https://www.vietnam.vn/zh-cn/viet-nam-hoan-tat-dam-phan-hiep-dinh-thuong-mai-voi-my",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  {
     "slug": "brazil-sao-paulo-mazu-commemorative-day-2026",
     "title": "妈祖走进市政厅：巴西圣保罗的46票，与一位海上女神的公共转身",
     "subtitle": "当46票赞成、1票反对、1票弃权把妈祖诞辰写进圣保罗官方日历，海外民间信仰完成了从侨社内部仪式到城市文化遗产的转身——但提案人是本土议员，标签是联合国教科文组织的非遗名录。",
