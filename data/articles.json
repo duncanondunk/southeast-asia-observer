@@ -1,5 +1,93 @@
 [
   {
+    "slug": "malaysia-thailand-data-centre-waiting-game-2026",
+    "title": "停工不是退潮：柔佛与泰国的算力工地，在等一月的答卷",
+    "subtitle": "据《南华早报》报道，马来西亚与泰国多个数据中心项目停工，业主等候2027年1月中美谈判。停下来的不只是工期，还有租户身份、许可与融资的不确定性；纸面容量与真正通电容量之间，差着一个数量级。",
+    "category": "经济产业",
+    "tags": [
+      "东南亚",
+      "数据中心",
+      "马来西亚",
+      "泰国",
+      "柔佛",
+      "出口管制",
+      "人工智能",
+      "算力",
+      "数字经济",
+      "半导体",
+      "南华早报"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-13",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《南华早报》12月10日报道，马来西亚与泰国多个数据中心项目停工，业主等2027年1月中美谈判。本文认为停工不是需求退潮，而是租户身份与许可风险的重定价：机电环节一停，最贵的选择权被留到谈判后；纸面容量与真正通电容量差出一个量级。吉隆坡与曼谷应公开项目状态、实行可预期许可。",
+    "image": "images/articles/malaysia-thailand-data-centre-waiting-game-2026.jpg",
+    "imageCredit": "Unsplash — photo 1504307651254-35680f356dfd",
+    "imageAccessed": "2026-12-13",
+    "imageAlt": "建筑工地上两名戴安全帽与橙色工服的工人在钢筋与管线间作业，俯拍视角，象征数据中心建设停工前的施工状态",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "US AI chip curbs on China freeze Southeast Asia data centre projects: sources",
+        "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "The World of AI",
+        "title": "Developers pause Southeast Asia data centre projects over US chip curbs",
+        "url": "https://theworldofai.org/ai-news/26a7eb8c",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "Global Wealth Review",
+        "title": "Southeast Asian data centres hit a wall, and Washington's chip curbs get the blame",
+        "url": "https://globalwealthreview.com/a/southeast-asian-data-centres-hit-a-wall-and-washington-s-chip-curbs-get-the-blame",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "算力基建科（微信公众号）",
+        "title": "柔佛与泰国多个数据中心停工",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTczMDA4OQ==&mid=2247492612&idx=1&sn=4091d1420a69fc2acdd129f7f6612183",
+        "date": "2026-12-12"
+      }
+    ],
+    "en": {
+      "title": "The Pause Is Not a Retreat: Malaysia and Thailand's Data Centres Wait for January",
+      "subtitle": "The SCMP reports halted projects in Malaysia and Thailand as owners wait for January talks. What is suspended is not only construction but the uncertainty over tenants, permits and finance — and paper capacity far exceeds what is actually energised.",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "The SCMP reports data-centre construction pauses in Malaysia and Thailand as owners wait for January US–China talks. This is not a demand collapse but a repricing of tenant identity and permission risk: halting at the MEP stage preserves the most expensive option, while paper capacity far exceeds commissioned capacity. Kuala Lumpur and Bangkok should publish project-level status and predictable licensing rather than blanket freezes.",
+      "imageAlt": "Two hard-hatted workers in orange vests among rebar and cable on a construction deck seen from above, illustrating a data-centre building site before the pause",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "US AI chip curbs on China freeze Southeast Asia data centre projects: sources",
+          "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "The World of AI",
+          "title": "Developers pause Southeast Asia data centre projects over US chip curbs",
+          "url": "https://theworldofai.org/ai-news/26a7eb8c",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "Global Wealth Review",
+          "title": "Southeast Asian data centres hit a wall, and Washington's chip curbs get the blame",
+          "url": "https://globalwealthreview.com/a/southeast-asian-data-centres-hit-a-wall-and-washington-s-chip-curbs-get-the-blame",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Compute Infrastructure Desk (WeChat)",
+          "title": "Data-centre sites come to a halt in Johor and Thailand",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTczMDA4OQ==&mid=2247492612&idx=1&sn=4091d1420a69fc2acdd129f7f6612183",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  {
     "slug": "china-industrial-moat-china-plus-one-2026",
     "title": "中国的工业护城河：当“中国加一”遇上搬不走的供应链",
     "subtitle": "据《日经亚洲》分析，中国的制造业规模与配套网络正挡在东南亚出口导向增长之前。总装可以搬，零部件、物流与工艺诀窍搬不走；关税套利与低工资的账面便宜，正被供应链效率逐一抵消。",

@@ -3269,6 +3269,13 @@
       ],
       "exception": null,
       "note": "与 vietnam-us-market-economy-status-2026（市场经济地位）、us-section301-tariff-wall-sea-2026（六国关税墙）、trump-manila-asean-summit-2026（东盟峰会行）、us-asia-trade-deficit-ai-imports-2026（美国总体逆差）为不同素材；本篇聚焦12月13日披露的签约安排与20%/35%定价、原产地核查及本地含量/电力约束。"
+    },
+    "event:马来西亚与泰国数据中心项目停工等待2027年1月中美谈判窗口(2026-12)": {
+      "slugs": [
+        "malaysia-thailand-data-centre-waiting-game-2026"
+      ],
+      "exception": null,
+      "note": "全新素材（南华早报 2026-12-10 报道 3377526 + 路透社 12-08 柔佛许可证核查 + 泰国 11-10 内阁监管方针）。核心是项目级停工与业主等待 2027 年 1 月中美谈判的观望仓位，以及机电阶段暂停所保留的选择权；与 event:美国AI芯片出口管制延伸至东南亚数据中心致英伟达服务器伙伴暂停出货(2026-11)（BIS 规则与服务器交付）区分，与 event:新加坡超速国际芯片转口丑闻与133亿美元合约披露·东南亚数据中心风险溢价重定价(2026-12)（Megaspeed 转口丑闻与资本进场）区分，与 topic:东南亚AI数据中心建设热潮 及 event:热潮降温·电网承压（宏观增长/资源约束）不同。"
     }
   }
 }
