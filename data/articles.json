@@ -1,5 +1,80 @@
 [
   {
+    "slug": "china-industrial-moat-china-plus-one-2026",
+    "title": "中国的工业护城河：当“中国加一”遇上搬不走的供应链",
+    "subtitle": "据《日经亚洲》分析，中国的制造业规模与配套网络正挡在东南亚出口导向增长之前。总装可以搬，零部件、物流与工艺诀窍搬不走；关税套利与低工资的账面便宜，正被供应链效率逐一抵消。",
+    "category": "经济产业",
+    "tags": [
+      "中国+1",
+      "供应链",
+      "制造业",
+      "东南亚",
+      "东盟",
+      "华商",
+      "产业升级",
+      "中间品贸易",
+      "原产地规则",
+      "关税"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-13",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《日经亚洲》12月11日分析，中国占全球制造业近三成、配套完整，正挡住东南亚复制出口导向增长之路。本文指出“中国加一”搬走总装却搬不走配套：越南过半原料、柬埔寨六成服装原料来自中国；材料占代工成本九成以上，低工资不等于低成本；关税套利与反规避规则又关上后门。出路是转向本土零部件与可验证合规。",
+    "image": "images/articles/china-industrial-moat-china-plus-one-2026.jpg",
+    "imageCredit": "Unsplash — photo 1567789884554-0b844b597180",
+    "imageAccessed": "2026-12-13",
+    "imageAlt": "汽车总装线上多台橙色机械臂围绕车身作业，明亮厂房中的自动化生产线，象征制造业供应链配套能力",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "China's industrial edge blocks Southeast Asia's growth path",
+        "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "新华社 Xinhua",
+        "title": "读懂中国制造的世界价值",
+        "url": "https://news.qq.com/rain/a/20260927A0427T00",
+        "date": "2026-09-27"
+      },
+      {
+        "source": "国际在线 CRI",
+        "title": "中国是全球南方工业化的“搭梯者”",
+        "url": "https://news.cri.cn/20261207/d8cb1f98-f793-4dd0-a87b-84c4ce709003.html",
+        "date": "2026-12-07"
+      }
+    ],
+    "en": {
+      "title": "China's Industrial Moat: When \"China Plus One\" Meets a Supply Chain That Won't Move",
+      "subtitle": "Nikkei Asia argues that China's manufacturing scale and supplier networks stand in the way of Southeast Asia's export-led growth. Assembly can be relocated; components, logistics and process know-how cannot. Tariff arbitrage and cheap wages are being offset by supply-chain efficiency.",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "Nikkei Asia argues that China's manufacturing scale and supplier networks now block Southeast Asia's export-led growth. This article contends that China Plus One moves final assembly but not the upstream inputs: over half of Vietnam's materials and about 60 percent of Cambodia's garment inputs come from China. With materials exceeding 90 percent of contract-manufacturing costs, cheap wages do not mean low total cost, while tariff arbitrage and anti-transshipment rules close the back door. The way forward is local components and verifiable compliance.",
+      "imageAlt": "Orange robotic arms working around a car body on an assembly line in a bright factory, symbolising the supplier-network depth behind manufacturing",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "China's industrial edge blocks Southeast Asia's growth path",
+          "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "Xinhua",
+          "title": "Understanding the world value of Chinese manufacturing",
+          "url": "https://news.qq.com/rain/a/20260927A0427T00",
+          "date": "2026-09-27"
+        },
+        {
+          "source": "CRI",
+          "title": "China as the ladder-builder for Global South industrialisation",
+          "url": "https://news.cri.cn/20261207/d8cb1f98-f793-4dd0-a87b-84c4ce709003.html",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-us-g20-trade-deal-2026",
     "title": "20%不是礼物：越南在美国关税账本上的“签约时刻”",
     "subtitle": "特朗普将在二十国集团峰会与越南签署贸易协议。20%的税率不是礼物，而是35%威胁标出的合作价；签字之后，原产地核查、本地含量与电力才是真正的考场。",
