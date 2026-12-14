@@ -1,5 +1,69 @@
 [
   {
+    "slug": "indonesia-danantara-cio-resignation-2026",
+    "title": "基金换帅与国企瘦身：达南塔拉的盈利考题，比关停数字更难回答",
+    "subtitle": "首席投资官在首份财报后辞职，与偏弱盈利前景并置。国企从千余家砍到约七十家的漂亮账本之外，谁来验证利润的成色？",
+    "category": "经济产业",
+    "tags": [
+      "印尼",
+      "普拉博沃",
+      "主权财富基金",
+      "淡马锡",
+      "国有企业",
+      "公司治理",
+      "首席投资官",
+      "幸存者偏差",
+      "投资",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-14",
+    "readingTime": 8,
+    "featured": false,
+    "summary": "据日经亚洲报道，印尼主权基金达南塔拉首席投资官在首份财报数日后辞职，与偏弱盈利前景并置。一边是上千家国企砍到约七十家，一边是掌钱人换将。文章认为，关停数字可以一夜漂亮，但利润增长多少来自停止失血而非经营改善、换帅后谁签字拨款、上缴财政与再投资如何争现金，才是可验证治理的真考题。",
+    "image": "images/articles/indonesia-danantara-cio-resignation-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photos/1460925895917-afdab827c52f)",
+    "imageAccessed": "2026-12-14",
+    "imageAlt": "笔记本电脑屏幕上显示数据分析仪表盘，含折线图与统计指标，舷窗映出反光，象征基金财报与盈利前景",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Indonesian sovereign fund's CIO resigns amid weak profit outlook",
+        "url": "https://asia.nikkei.com/",
+        "date": "2026-12-01"
+      },
+      {
+        "source": "印尼商报 IndonesiaNow",
+        "title": "President Prabowo Subianto Cleans Up State Enterprises: 400 Firms Already Closed",
+        "url": "https://www.indonesianow.co/business-and-investment/8781504/president-prabowo-subianto-cleans-up-state-enterprises-400-firms-already-closed",
+        "date": "2026-12-03"
+      }
+    ],
+    "en": {
+      "title": "Fund Reshuffle and State Slim-Down: Danantara's Profit Test Is Harder Than Its Closure Count",
+      "subtitle": "The chief investment officer resigned after the first financial report, set against a weak profit outlook. Beyond the tidy ledger of cutting over a thousand firms to seventy, who verifies the quality of the profit?",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "Nikkei Asia reports that Danantara's chief investment officer resigned days after its first report, alongside a weak profit outlook. As Indonesia cuts over a thousand state firms to about seventy, the fund managing them is changing its investment chief. The real test is not the closure count: how much profit growth reflects genuine improvement rather than shedding losses, who signs off after the reshuffle, and how remittances compete with fresh investment for cash.",
+      "imageAlt": "A laptop screen showing a data analytics dashboard with line charts and statistics, its reflection on the desk, symbolising fund reporting and the profit outlook",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Indonesian sovereign fund's CIO resigns amid weak profit outlook",
+          "url": "https://asia.nikkei.com/",
+          "date": "2026-12-01"
+        },
+        {
+          "source": "IndonesiaNow",
+          "title": "President Prabowo Subianto Cleans Up State Enterprises: 400 Firms Already Closed",
+          "url": "https://www.indonesianow.co/business-and-investment/8781504/president-prabowo-subianto-cleans-up-state-enterprises-400-firms-already-closed",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  {
     "slug": "china-asean-agri-expo-indonesia-2026",
     "title": "从卖产品到卖产能：中国农业博览会首次落地印尼",
     "subtitle": "一场5000平方米的展会，展品从饲料、动物保健到智慧农机。它透露的，不只是中印尼农产品贸易，而是中国把整套农业产能往东盟铺的意图。",
