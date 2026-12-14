@@ -1,5 +1,94 @@
 [
   {
+    "slug": "malaysia-ecrl-railway-ledger-2026",
+    "title": "东海岸铁路通车之后：三本账，比一条轨道更难铺",
+    "subtitle": "剪彩之后才是考题：客流、债务与陆桥，哪一本账先能算清。",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "东海岸铁路",
+      "东南亚",
+      "一带一路",
+      "基础设施",
+      "中马关系",
+      "马六甲海峡",
+      "供应链",
+      "区域互联互通",
+      "物流",
+      "债务",
+      "经济产业"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-14",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据南华早报报道，马来西亚东海岸铁路12月12日通车，全长665公里、造价约180亿美元（约1203亿元人民币），曾因不公平被取消、砍价三分之一后重启。文章指出，剪彩只是开始：140万年客流待验证，货运要等2028年，融资条款始终未公开；陆桥能否连成区域网络，取决于沿线产业与通关协调，而非轨道本身。",
+    "image": "images/articles/malaysia-ecrl-railway-ledger-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photos/1532105956626-9569c03602f6)",
+    "imageAccessed": "2026-12-14",
+    "imageAlt": "火车站台俯瞰，两列列车停靠在钢架穹顶之下，站台灯笼整齐排列",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Malaysia's China-backed US$18 billion East Coast Rail Link takes maiden trip",
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
+        "date": "2026-12-12"
+      },
+      {
+        "source": "新华社 Xinhua",
+        "title": "中企承建马东铁首段工程开通运营 马来西亚总理现场点赞",
+        "url": "https://news.yunnan.cn/system/2026/12/12/034217604.shtml",
+        "date": "2026-12-12"
+      },
+      {
+        "source": "中央社 CNA",
+        "title": "一带一路里程碑 马来西亚东海岸铁路正式启用",
+        "url": "https://www.chinatimes.com/realtimenews/20261212002686-260408",
+        "date": "2026-12-12"
+      },
+      {
+        "source": "Vocemundi",
+        "title": "Malaysia's US$18 billion East Coast Rail Link begins operations",
+        "url": "https://vocemundi.com/malaysias-us-18-billion-east-coast-rail-link-begins-operations",
+        "date": "2026-12-12"
+      }
+    ],
+    "en": {
+      "title": "After the East Coast Rail Link Opens: Three Ledgers Harder to Lay Than Track",
+      "subtitle": "The ribbon is the easy part: ridership, debt and the land bridge still need to add up.",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "Malaysia's East Coast Rail Link opened on 12 December after cancellation and a one-third price cut. The commentary argues the real test lies beyond the ribbon: untested ridership, freight delayed to 2028, undisclosed financing, and a land bridge that becomes a network only through industry and coordination.",
+      "imageAlt": "Overhead view of a railway station concourse with two trains beneath a steel vaulted roof and rows of lamps",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Malaysia's China-backed US$18 billion East Coast Rail Link takes maiden trip",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
+          "date": "2026-12-12"
+        },
+        {
+          "source": "Xinhua",
+          "title": "China-built first section of Malaysia East Coast Rail Link opens",
+          "url": "https://news.yunnan.cn/system/2026/12/12/034217604.shtml",
+          "date": "2026-12-12"
+        },
+        {
+          "source": "CNA",
+          "title": "Belt and Road milestone: Malaysia East Coast Rail Link begins operations",
+          "url": "https://www.chinatimes.com/realtimenews/20261212002686-260408",
+          "date": "2026-12-12"
+        },
+        {
+          "source": "Vocemundi",
+          "title": "Malaysia's US$18 billion East Coast Rail Link begins operations",
+          "url": "https://vocemundi.com/malaysias-us-18-billion-east-coast-rail-link-begins-operations",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-diesel-subsidy-religious-charity-2026",
     "title": "补贴名单越划越细：马来西亚把柴油补贴发给宗教与慈善组织",
     "subtitle": "受惠名单从人扩到机构，执法津贴同步上调；定向补贴管得住分给谁，管不了总共花多少。",
