@@ -247,11 +247,14 @@ def annotate_zh(zh, glossary):
     applied = []
     for pos, cn, en in insertions:
         ins = pos + len(cn)
-        # If the term is immediately followed by a CJK closing bracket
-        # (》 or 」), place the gloss AFTER it so it is not trapped inside
-        # a book-title span, e.g. 《日经亚洲》（Nikkei Asia） rather than
-        # 《日经亚洲（Nikkei Asia）》.
-        if ins < len(out) and out[ins] in ("》", "」"):
+        # If the term is immediately followed by a closing bracket/quote,
+        # place the gloss AFTER it so it is not trapped inside a title or
+        # quotation span: 《日经亚洲》（Nikkei Asia） rather than
+        # 《日经亚洲（Nikkei Asia）》, and 共建"一带一路"（Belt and Road
+        # Initiative）倡议 rather than 共建"一带一路（Belt and Road
+        # Initiative）"倡议. The latter was seen in the 2026-12-14 ECRL
+        # article, where auto-generated copy uses ASCII straight quotes.
+        if ins < len(out) and out[ins] in ("》", "」", "”", '"', "'"):
             ins += 1
         out = out[:ins] + f"（{en}）" + out[ins:]
         applied.append((cn, en, pos))
