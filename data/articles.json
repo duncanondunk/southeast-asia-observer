@@ -1,5 +1,67 @@
 [
   {
+    "slug": "china-asean-agri-expo-indonesia-2026",
+    "title": "从卖产品到卖产能：中国农业博览会首次落地印尼",
+    "subtitle": "一场5000平方米的展会，展品从饲料、动物保健到智慧农机。它透露的，不只是中印尼农产品贸易，而是中国把整套农业产能往东盟铺的意图。",
+    "category": "经济产业",
+    "tags": [
+      "东南亚",
+      "中国—东盟",
+      "农业",
+      "农产品",
+      "印度尼西亚",
+      "产业链",
+      "经贸合作",
+      "智慧农业",
+      "动物保健"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-14",
+    "readingTime": 8,
+    "featured": false,
+    "summary": "中国国际农业合作（东盟）博览会12月10日在印尼唐格朗首次举办，展品覆盖畜牧、饲料、动物保健、智慧农业与农机全链条。文章认为，这场展会折射中国—东盟农业合作正从买卖农产品转向输出产能与技术：以家禽为切口、用本地协会织网、向常态化平台升级。但签约不等于落地，标准互认、服务与本地化才是出海的真正门槛。",
+    "image": "images/articles/china-asean-agri-expo-indonesia-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/37168031)",
+    "imageAccessed": "2026-12-14",
+    "imageAlt": "一位农民驾驶黄色农机在翻耕过的田地上作业，远处是乡村树木与房屋，象征现代农业机械与产能合作",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "中国国际农业合作（东盟）博览会在印尼开幕",
+        "url": "https://www.chinaqw.com/jjkj/2026/12-11/415269.shtml",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "中国新闻网",
+        "title": "中国国际农业合作（东盟）博览会在印尼开幕",
+        "url": "https://www.chinaqw.com/jjkj/2026/12-11/415269.shtml",
+        "date": "2026-12-11"
+      }
+    ],
+    "en": {
+      "title": "From Selling Products to Selling Capacity: China's Agri-Expo Debuts in Indonesia",
+      "subtitle": "A 5,000-square-metre expo displays everything from feed and animal health to smart machinery. It signals not just produce trade, but China’s intent to export an entire agricultural package to ASEAN.",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "China's first International Agricultural Cooperation (ASEAN) Expo opened in Tangerang, Indonesia, on 10 December, displaying feed, animal health, smart farming and machinery across the full chain. It marks a shift from trading produce to exporting capacity and technology, with poultry as the entry point and a standing platform as the goal. But signed deals are not delivered projects: standards, service and localisation remain the real threshold.",
+      "imageAlt": "A farmer drives a yellow tractor across freshly tilled fields, with rural trees and houses in the distance, symbolising modern farm machinery and capacity cooperation",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "China International Agricultural Cooperation (ASEAN) Expo Opens in Indonesia",
+          "url": "https://www.chinaqw.com/jjkj/2026/12-11/415269.shtml",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "China News Service",
+          "title": "China International Agricultural Cooperation (ASEAN) Expo Opens in Indonesia",
+          "url": "https://www.chinaqw.com/jjkj/2026/12-11/415269.shtml",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-thailand-data-centre-waiting-game-2026",
     "title": "停工不是退潮：柔佛与泰国的算力工地，在等一月的答卷",
     "subtitle": "据《南华早报》报道，马来西亚与泰国多个数据中心项目停工，业主等候2027年1月中美谈判。停下来的不只是工期，还有租户身份、许可与融资的不确定性；纸面容量与真正通电容量之间，差着一个数量级。",
