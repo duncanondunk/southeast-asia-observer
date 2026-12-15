@@ -1,5 +1,68 @@
 [
   {
+    "slug": "thailand-auto-middle-east-fta-resilience-2026",
+    "title": "993辆：泰国汽车的中东账，双边自贸协定修不了航运的洞",
+    "subtitle": "对中东出口前10个月下滑35.7%，泰国汽车业转向逐国谈自贸协定；关税工具修不了航运断链，皮卡与通用零部件才是真问题。",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "东南亚",
+      "汽车",
+      "中东",
+      "皮卡",
+      "贸易协定",
+      "供应链",
+      "产业韧性",
+      "日本",
+      "华商"
+    ],
+    "country": "泰国",
+    "date": "2026-12-15",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，中东航运中断令泰国汽车前10个月对中东出口下滑35.7%，产业界转而游说双边自贸协定并重申多动力系统。关税修不了物流断链，皮卡现金流与通用零部件本地化才是关键；华商需从关系套利转向可验证合规。",
+    "image": "images/articles/thailand-auto-middle-east-fta-resilience-2026.jpg",
+    "imageCredit": "Unsplash (photo-1619642751034-765dfdf7c58e)",
+    "imageAccessed": "2026-12-15",
+    "imageAlt": "机械师双手持扳手修理汽车发动机，背景为发动机舱部件",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Thai auto industry hunts Middle East trade deals to revive exports",
+        "url": "https://s.nikkei.com/4lJBrHY",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "观察者网 Guancha.cn",
+        "title": "中东航运受阻致出口下跌，泰国汽车业急寻双边FTA“突围”",
+        "url": "https://www.guancha.cn/qiche/2026_12_14_911881.shtml",
+        "date": "2026-12-14"
+      }
+    ],
+    "en": {
+      "title": "993 Units: Thailand's Middle East Auto Ledger — and the Shipping Hole a Free Trade Deal Cannot Fill",
+      "subtitle": "Exports to the Middle East fell 35.7 per cent in ten months. Bangkok is pursuing bilateral FTAs, but tariffs cannot repair a shipping disruption; pickups and common parts matter more.",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Nikkei Asia reports Thai vehicle exports to the Middle East fell 35.7 per cent in the first ten months as shipping disruption hit a market worth a fifth of total exports. Bangkok is pursuing bilateral FTAs and a multi-powertrain parts strategy. Tariffs cannot fix a logistics shock; pickup cash flow, localisation and verifiable compliance matter more.",
+      "imageAlt": "A mechanic's hands using a wrench on a car engine, with engine components in the background",
+      "references": [
+        {
+          "source": "Nikkei Asia (asia.nikkei.com)",
+          "title": "Thai auto industry hunts Middle East trade deals to revive exports",
+          "url": "https://s.nikkei.com/4lJBrHY",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Guancha (guancha.cn)",
+          "title": "Middle East shipping disruption hits exports; Thailand's auto industry seeks bilateral FTAs as a way out",
+          "url": "https://www.guancha.cn/qiche/2026_12_14_911881.shtml",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
+  {
     "slug": "philippines-christmas-noche-buena-price-ledger-2026",
     "title": "最长圣诞的账单：战争与干旱，把菲律宾的平安夜餐桌缩小了",
     "subtitle": "250件圣诞商品中154件涨价，通胀落在最穷的三成家庭头上更重——源头在中东油价与田里的旱情。",
