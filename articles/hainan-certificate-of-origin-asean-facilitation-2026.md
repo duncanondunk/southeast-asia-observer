@@ -2,7 +2,7 @@
 
 ## 26763份证书，133亿元：一张纸的分量
 
-12月14日，海口海关披露了一组数据：2026年1—11月，该关共签发各类原产地证书26763份，签证总金额超过133亿元，惠及辖区企业357家。其中，中国—东盟自贸区原产地证书签发4317份。据中国新闻网报道、中国侨网转载，这些证书正持续助力海南的橡胶制品、水产品与农产品深耕东南亚核心市场。
+12月14日，海口海关披露了一组数据：2026年1—11月，该关共签发各类原产地证书26763份，签证总金额超过133亿元，惠及辖区企业357家。其中，中国—东盟（ASEAN）自贸区原产地证书签发4317份。据中国新闻网报道、中国侨网（China Qiao Wang）转载，这些证书正持续助力海南的橡胶制品、水产品与农产品深耕东南亚（Southeast Asia）核心市场。
 
 原产地证书在外贸圈里有个通俗的称呼——“纸黄金”。它听起来像一叠公文，实则是自贸协定项下出口货物享受进口国关税减免的法定凭证。一张纸能不能把关税降下来，取决于它是否被目的国海关认可；而它能否及时到手，决定了货物能否按原计划清关。把这两个问题叠加起来看，海关签发的就不只是证书，而是企业现金流的时间表。
 
@@ -51,6 +51,7 @@
 **关税减免（Tariff reduction）**：自贸协定成员间按约定税率降低或取消进口关税的安排；其实际收益取决于企业能否合规取得并及时提交原产地证明。
 
 *话题参考：中国侨网（chinaqw.com）一周热点——《中国—东盟自贸区原产地证书助海南企业深耕东南亚市场》。*
+
 
 ===EN===
 
@@ -107,3 +108,4 @@ The certificate of origin is never the main character — the goods and the indu
 **Tariff reduction**: An arrangement under which FTA members lower or eliminate import duties at agreed rates; its actual payoff depends on whether firms can obtain and submit origin documentation in compliance and on time.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "中国—东盟自贸区原产地证书助海南企业深耕东南亚市场".*
+

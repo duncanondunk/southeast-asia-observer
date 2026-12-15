@@ -1,6 +1,6 @@
-# 993辆：泰国汽车的中东账，双边自贸协定修不了航运的洞
+# 993辆：泰国（Thailand）汽车的中东（the Middle East）账，双边自贸协定修不了航运的洞
 
-据《日经亚洲》报道，泰国汽车产业正在游说政府与中东国家签更多双边自由贸易协定，试图稳住一个被战事与航运中断打穿的出口市场。这个方向不算错，但得先问清楚：眼下把泰国车挡在中东门外的，究竟是关税，还是根本开不进去的航线？把两件事混为一谈，签得再快也可能只是纸面热闹。
+据《日经亚洲》（Nikkei Asia）报道，泰国汽车产业正在游说政府与中东国家签更多双边自由贸易协定，试图稳住一个被战事与航运中断打穿的出口市场。这个方向不算错，但得先问清楚：眼下把泰国车挡在中东门外的，究竟是关税，还是根本开不进去的航线？把两件事混为一谈，签得再快也可能只是纸面热闹。
 
 ## 993辆：一个市场怎样断崖式塌下来
 
@@ -63,6 +63,7 @@
 **供应链韧性（Supply Chain Resilience）**：衡量系统在航运中断、自然灾害等冲击下维持交付的能力，常用替代供应商数量、库存天数和备用物流路线衡量。
 
 *话题参考：《日经亚洲》(asia.nikkei.com)东南亚版 — "Thai auto industry hunts Middle East trade deals to revive exports"。*
+
 
 ===EN===
 
@@ -131,3 +132,4 @@ The "Detroit of Southeast Asia" is not a lifetime appointment. It rests on three
 **Supply Chain Resilience**: The capacity of a system to keep delivering through shipping disruptions, natural disasters and similar shocks, commonly measured by alternative supplier counts, inventory days and backup logistics routes.
 
 *Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Thai auto industry hunts Middle East trade deals to revive exports".*
+

@@ -134,6 +134,24 @@ COMPOUND_PROTECT = [
     # separately, so no standalone 东南亚 remains in that article. Seen in the
     # 2026-12-13 Vietnam–US G20 trade-deal article.
     "李光耀东南亚研究协会",
+    # Suffix containment: 东南亚 inside the nickname 东南亚底特律 ("Detroit of
+    # Southeast Asia"), an epithet for Thailand's auto industry. Glossing the
+    # region mid-nickname produces "东南亚（Southeast Asia）底特律", splitting
+    # the epithet. Seen in the 2026-12-15 Thai-auto Middle East FTA article.
+    "东南亚底特律",
+    # Prefix containment: 东盟 inside the full term 东盟与中日韩紧急大米储备
+    # (ASEAN Plus Three Emergency Rice Reserve), which already carries its own
+    # English gloss in further-reading. Glossing only the first component
+    # produces "东盟（ASEAN）与中日韩紧急大米储备（ASEAN Plus Three…）", a
+    # duplicate annotation. Skip so the whole term stays intact. Seen in the
+    # 2026-12-15 Philippines Noche Buena price article.
+    "东盟与中日韩紧急大米储备",
+    # Infix containment: 中印尼 inside the institution name 中印尼人文交流研究中心
+    # (China–Indonesia Humanistic Exchange Research Centre, CCNU). Glossing the
+    # country pair mid-name produces "中印尼（China–Indonesia）人文交流研究中心",
+    # fragmenting the institution. Seen in the 2026-12-15 Indonesia–US G20
+    # memoranda article.
+    "中印尼人文交流研究中心",
 ]
 
 
