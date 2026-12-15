@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scoring the Bond: A Monthly Index of China–ASEAN Relations (September 2026) | Southeast Asia Watch</title>
+<style>
+  :root{
+    --terracotta:#a8401f; --gold:#c98a2b; --green:#1d5b4e;
+    --cream:#faf7f2; --ink:#2a2622; --muted:#6b625a; --line:#e6ddd1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Noto Sans SC","Helvetica Neue",Arial,sans-serif;
+    line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:840px;margin:0 auto;padding:0 22px 80px}
+  header.kicker{background:var(--green);color:#fff;font-size:13px;letter-spacing:.14em;
+    padding:10px 22px;font-weight:600}
+  header.kicker a{color:#fff;opacity:.85;text-decoration:none}
+  h1{font-family:"Noto Serif SC",Georgia,serif;font-size:32px;line-height:1.3;
+    margin:34px 0 10px;color:var(--ink);font-weight:700}
+  .stand{font-size:18px;color:var(--muted);font-style:italic;margin:0 0 18px}
+  .byline{font-size:13.5px;color:var(--muted);border-bottom:1px solid var(--line);
+    padding-bottom:16px;margin-bottom:8px;letter-spacing:.02em}
+  .byline b{color:var(--terracotta)}
+  figure{margin:30px 0}
+  figure img{width:100%;display:block;border-radius:6px;background:#ddd}
+  figcaption{font-size:13.5px;color:var(--muted);margin-top:9px;line-height:1.65}
+  figure.chart img{box-shadow:0 2px 14px rgba(0,0,0,.08)}
+  h2{font-family:"Noto Serif SC",Georgia,serif;font-size:24px;color:var(--terracotta);
+    margin:46px 0 14px;border-left:5px solid var(--gold);padding-left:14px}
+  h3{font-size:18.5px;color:var(--green);margin:30px 0 8px}
+  p{margin:0 0 18px}
+  .lead{font-size:18.5px}
+  .lead b{color:var(--terracotta)}
+  table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:9px 10px;text-align:center}
+  th{background:var(--green);color:#fff;font-weight:600}
+  .macro-cat{text-align:left}
+  .tier-F{color:var(--green);font-weight:600}
+  .tier-C{color:var(--terracotta);font-weight:600}
+  .refs{font-size:14px;color:var(--muted);line-height:1.7}
+  .refs li{margin-bottom:8px}
+  .tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--green);
+    font-size:12px;padding:3px 10px;border-radius:20px;margin:3px 4px 0 0}
+  .rule{height:1px;background:var(--line);margin:40px 0}
+  .commentary{border-top:3px double var(--gold);margin-top:50px;padding-top:26px}
+  .commentary h2{color:var(--ink);border-left-color:var(--terracotta)}
+  @media(max-width:620px){.wrap{padding:0 16px}}
+  .lb-mask{position:fixed;inset:0;background:rgba(250,247,242,.96);z-index:1000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;cursor:zoom-out;padding:20px}
+  .lb-mask.show{opacity:1;visibility:visible}
+  .lb-img{max-width:96vw;max-height:92vh;object-fit:contain;box-shadow:0 12px 60px rgba(0,0,0,.18);border-radius:6px;transform:scale(.96);transition:transform .25s}
+  .lb-mask.show .lb-img{transform:scale(1)}
+  .lb-close{position:fixed;top:16px;right:22px;font-size:36px;line-height:1;color:var(--terracotta);cursor:pointer;z-index:1001;background:rgba(255,255,255,.8);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+  .lb-caption{position:fixed;bottom:18px;left:0;right:0;text-align:center;font-size:13.5px;color:var(--muted);padding:0 20px}
+  figure img{cursor:zoom-in}
+  .comments { margin-top:50px; padding-top:36px; border-top:1px solid var(--line); }
+  .comments__title { font-family:"Noto Serif SC",Georgia,serif; font-size:26px; margin:0 0 8px; color:var(--ink); }
+  .comments__note { font-size:14px; color:var(--muted); margin:0 0 22px; }
+  .comments__list { margin-bottom:32px; }
+  .comments__empty { font-size:14.5px; color:var(--muted); font-style:italic; }
+  .comments__count { font-size:17px; font-weight:600; margin:0 0 16px; color:var(--ink); }
+  .comment { padding:18px 0; border-bottom:1px solid var(--line); }
+  .comment__header { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-bottom:8px; font-size:13.5px; }
+  .comment__author { font-weight:600; color:var(--ink); }
+  .comment__site { color:var(--green); text-decoration:none; }
+  .comment__site:hover { text-decoration:underline; }
+  .comment__date { color:var(--muted); margin-left:auto; }
+  .comment__body { font-size:16px; line-height:1.7; color:var(--ink); }
+  .comments__form { display:grid; gap:18px; }
+  .comments__row { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .comments__field { display:flex; flex-direction:column; gap:6px; }
+  .comments__field label { font-size:13.5px; color:var(--muted); }
+  .comments__field input,
+  .comments__field textarea { padding:10px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--ink); font-family:inherit; font-size:15.5px; line-height:1.5; transition:border-color .15s ease; }
+  .comments__field input:focus,
+  .comments__field textarea:focus { outline:none; border-color:var(--green); }
+  .comments__field--checkbox label { display:flex; align-items:center; gap:8px; flex-direction:row; font-size:14px; cursor:pointer; }
+  .comments__field--checkbox input { width:auto; margin:0; }
+  .comments__submit { display:inline-block; padding:10px 18px; border:0; border-radius:6px; background:var(--green); color:#fff; font-family:inherit; font-size:15px; cursor:pointer; transition:opacity .15s ease; }
+  .comments__submit:hover { opacity:.9; }
+  .comments__status { font-size:14px; min-height:1.2em; margin:8px 0 0; }
+  .comments__status--error { color:#c0392b; }
+  .comments__status--success { color:var(--green); }
+  @media(max-width:620px){ .comments__row { grid-template-columns:1fr; } .comment__date { margin-left:0; width:100%; } }
+</style>
+</head>
+<body>
+<header class="kicker"><a href="../index.html">Southeast Asia Watch</a> · Data Features</header>
+<div class="wrap">
+
+  <h1>Scoring the Bond: A Monthly Index of China–ASEAN Relations, September 2026</h1>
+  <p class="stand">Ten countries sit firmly in the amicable band; the Philippines slid deeper into confrontation in September — a resupply blockade and a drone deployment widened the rift by another notch.</p>
+  <div class="byline">By <b>Xie Chang</b> · Southeast Asia Watch · October 26, 2026 · 12 min read</div>
+
+  <p class="lead"><b>According to the monthly index adapted from the Quantitative Measurement of China's Foreign Relations framework by Professor Yan Xuetong's team at Tsinghua University, as of September 2026 ten of China's eleven bilateral relationships with ASEAN members remain stable in the "Good" or "Friendly" tiers, while the Philippines alone fell further from −6.4 in August to −7.4 in September, sinking deeper into the "Confrontation" tier.</b> This is the September reading of Southeast Asia Watch's "Scoring the Bond" series.</p>
+
+  <p>Turning bilateral diplomacy into a single number from −9 to +9, updated every month — this index is not an official metric but a fully transparent, reproducible scoring of observable public behavior. Summit photos, joint statements, joint exercises, and diplomatic protest notes are all converted into comparable data points. September's story follows the same arc as the first eight months, but the Philippine line dropped another notch.</p>
+
+  <figure class="chart">
+    <img src="../images/charts/china-asean-relations-2026-09-en.jpg" alt="China–ASEAN bilateral relations quantitative index, January–September 2026">
+    <figcaption>Figure 1. China–ASEAN bilateral relations quantitative index (January–September 2026). Panel ① shows all eleven countries on one axis; Panel ② zooms into the ten amicable countries; Panel ③ isolates the Philippines. Sources: China's Ministry of Foreign Affairs, China's Mission to ASEAN, Xinhua, and official media of each country. September data as of September 30. <em>An academic assessment based on public information, not official data.</em></figcaption>
+  </figure>
+
+  <p>As we explained at the launch of the series, scoring starts from the previous month's figure and adds or subtracts according to events that month. The weighting looks at three dimensions. <b>First, nature</b> — positive events add, negative events subtract. <b>Second, level</b> — head-of-state or prime-ministerial interactions (±0.5 to ±0.9) outweigh ministerial dialogues (±0.2 to ±0.5), which in turn outweigh director-general contacts (±0.1 to ±0.3). <b>Third, domain</b> — political visits, security agreements, and landmark economic signings matter most (±0.3 to ±0.6); maritime standoffs or legal provocations deduct the hardest (−0.5 to −1.2).</p>
+
+  <p>Two hard rules keep the scores from "drifting." One is the <b>accumulation cap</b>: multiple events in a single month may be summed, but the net change cannot exceed ±2.0, so an unusually busy month does not overstate a structural shift. The other is <b>stability</b>: in months without significant events the score stays flat or adjusts only marginally — it does not mechanically slide month by month. What genuinely moves the score is a new, real event, not a preset "decay rate." Each country's baseline is set by its formal relationship positioning: those that have built a "community with a shared future" or a comprehensive strategic partnership are anchored high in the amicable band.</p>
+
+  <table>
+    <tr><th class="macro-cat">Macro-category</th><th>Tier</th><th>Range</th><th>Characteristic</th></tr>
+    <tr><td rowspan="2" class="macro-cat">Hostile</td><td>Confrontation</td><td>−9 to −6</td><td>Open confrontation, coercive pressure</td></tr>
+    <tr><td>Tension</td><td>−6 to −3</td><td>Frequent friction, mutual accusations</td></tr>
+    <tr><td rowspan="2" class="macro-cat">Non-aligned</td><td>Discord</td><td>−3 to 0</td><td>Net negative, below the confrontation line</td></tr>
+    <tr><td>Ordinary</td><td>0 to +3</td><td>Neutral, transactional</td></tr>
+    <tr><td rowspan="2" class="macro-cat">Amicable</td><td>Good</td><td>+3 to +6</td><td>Cooperation expanding</td></tr>
+    <tr><td>Friendly</td><td>+6 to +9</td><td>Close, institutionalized</td></tr>
+  </table>
+
+  <p>Read against this chart, September reveals three features.</p>
+
+  <p><b>First, the "fundamentals" of political trust did not loosen.</b> Among the ten, the five mainland Southeast Asian countries (Cambodia, Laos, Vietnam, Myanmar, Thailand) all stand in the "Friendly" tier (≥+6), while the four maritime ASEAN countries (Malaysia, Indonesia, Brunei, Singapore) hold steady in the upper-middle of the amicable band. The most visible fact on the chart is that, except for the Philippines, no line shows a meaningful retreat in September. The dividends of August's密集 high-level engagements were not consumed in September.</p>
+
+  <p><b>Second, high-running economic ties formed a buffer.</b> September was CAEXPO month — the 23rd China–ASEAN Expo ran in Nanning from September 17 to 21, and Vietnam, Laos, and Timor-Leste all signed MOUs on that platform. Malaysian Prime Minister Anwar's working visit to China over the same period brought back a potential 28.6 billion ringgit in investment and 8.2 billion ringgit in exports to China. These economic moves anchor political relations at a level that does not easily fall. Put simply, the economic line cushions diplomatic volatility.</p>
+
+  <p><b>Third, the local turbulence clustered at one end — the South China Sea.</b> Nearly all negative signals in September came from a single source: the Philippines. While ten countries ran smoothly inside the amicable band, Manila's line moved down again. This "ten turning inward, one leaning out" pattern showed no sign of loosening in September.</p>
+
+  <figure>
+    <img src="../images/articles/sea-index-2026-09-multilateral.jpg" alt="A multilateral conference banquet hall set with round tables and projection screens">
+    <figcaption>September brought a dense multilateral calendar: the 23rd China–ASEAN Expo in Nanning, high-level visits and trade consultations kept political trust anchored at a high level. A conference venue prepared for multilateral talks. <em>Source: Unsplash. Accessed November 21, 2026.</em></figcaption>
+  </figure>
+
+  <h2>II. Country Assessments</h2>
+
+  <p>September's country picture falls into three blocks.</p>
+
+  <h3>The five mainland countries: the relationship engine is still accelerating</h3>
+
+  <p><b>Cambodia</b> earned an institutional credit in September. On September 23, the China–Cambodia security dialogue mechanism was upgraded from "2+2" to "3+3" — adding the public-security dimension alongside foreign affairs and defense, and an international conference on combating online gambling and telecom fraud was held in Phnom Penh. Earlier, on September 22, Vice President Han Zheng met King Sihamoni and Queen Mother Monineath in Beijing, reaffirming the all-weather China–Cambodia community with a shared future for the new era. These moves are quiet but thicken the institutional base of the "iron-clad friendship"; the score rose from 8.3 to 8.5.</p>
+
+  <p><b>Laos</b> saw the Laos–China Investment and Trade Promotion session on the sidelines of CAEXPO sign an MOU on September 18, focused on development along the China–Laos Railway; on September 29, the China–Laos Joint Support Training Center and China–Laos Friendship Aviation Academy became operational in Vientiane province — a concrete step in defense cooperation. Laos rose from 7.7 to 7.9, a smooth upward drift fully consistent with its "Friendly" positioning.</p>
+
+  <p><b>Vietnam</b> had a two-sided September. On one hand, in early September Vietnam lodged a representation with China over Chinese construction activities on the Paracel (Xisha) Islands — a genuine maritime friction that deducted points. On the other, on September 16 Standing Deputy Prime Minister Phạm Gia Túc attended CAEXPO in Nanning and met Ding Xuexiang, with both sides agreeing to deepen cooperation in trade, agricultural exports, railway connectivity, and supply chains; on September 28 Deputy Foreign Minister Nguyễn Minh Vũ followed up in Beijing on implementing high-level consensus. The positives and negatives roughly offset, and Vietnam edged from 7.5 to 7.6 — evidence that institutionalized economic and dialogue mechanisms can absorb a routine maritime representation without breaking stride.</p>
+
+  <p><b>Myanmar</b> ran a dual track of defense and border affairs. From September 15 to 17, Defense Minister General Tun Aung attended the 13th Beijing Xiangshan Forum and met Chinese Defense Minister Dong Jun, discussing defense cooperation and border stability; on September 29, the 8th Myanmar–China (Yunnan) Cooperation Forum was held in Naypyidaw with a signed minutes, focusing on border stability, combating cross-border crime, and trade connectivity. Myanmar rose from 7.3 to 7.6, returning to its relative high for the year and extending the upward momentum since the June community-with-shared-future joint statement.</p>
+
+  <p><b>Thailand</b> saw Prime Minister Anutin attend the Chinese embassy's National Day reception in Bangkok on September 17 and state that the two sides are advancing toward a "Thai–Chinese community with a shared future"; the "Eagle Strike 2026" (鹰击-2026) air force joint training — the ninth iteration — also took place within the August–September window at Udon Thani and Don Mueang. Thailand rose from 7.0 to 7.2, sustaining the friendly inertia after the July prime-ministerial visit without an obvious pullback.</p>
+
+  <figure>
+    <img src="../images/articles/sea-index-2026-09-mainland-sea.jpg" alt="Long-tail boats resting on a karst bay in southern Thailand">
+    <figcaption>Long-tail boats in a southern Thai bay — the five mainland Southeast Asian states remain the friendly core of this index, with Cambodia, Laos, Vietnam, Myanmar and Thailand all edging up in September. <em>Source: Unsplash. Accessed November 21, 2026.</em></figcaption>
+  </figure>
+
+  <h3>The four maritime countries: amicable, but with a ceiling</h3>
+
+  <p><b>Malaysia</b> was among the largest positive movers of the month. Prime Minister Anwar's working visit to China from September 22 to 25 — meeting Li Qiang in Shanghai and Hangzhou, discussing the China–Malaysia community with a shared future and the East Coast Rail Link extension, and signing an MOU on transport cooperation — brought, per Malaysian accounts, meetings with 26 Chinese firms, 28.6 billion ringgit in potential investment, and 8.2 billion ringgit in exports to China. The score jumped from 7.2 to 7.7, one of the month's biggest positive moves but still well below the ±2.0 cap.</p>
+
+  <p><b>Indonesia</b> maintained a steady climb: on September 17 Wang Yi and Zheng Shanjie separately met Coordinating Economic Minister Luhut, exploring emerging-field cooperation in AI and biopharmaceuticals; on September 20 Zhao Leji met People's Consultative Assembly speaker Ahmad Muzani. Indonesia rose from 6.8 to 7.0, one step from the lower edge of "Friendly," though the business environment for Chinese firms and nickel policy remain hidden frictions slowing its ascent.</p>
+
+  <p><b>Brunei</b> was low-key but positive: from September 7 to 10 a prime-ministerial minister attended the Lianyungang Global Public Security Cooperation Forum and met Chinese counterparts on law enforcement, anti-narcotics, and cyber security; from September 22 to 24 a Chinese NPC delegation visited Brunei to mark the 35th anniversary of diplomatic ties. Brunei rose from 6.5 to 6.6, a classic low-volatility friendly profile.</p>
+
+  <p><b>Singapore</b> held three cooperation forums in September — the China–Singapore Green Development Forum in Xiong'an (seven outcomes), the 4th China–Singapore Green Finance Taskforce meeting, and the "2026 China–Singapore Cooperation Forum" in Singapore. Singapore rose from 6.3 to 6.5. The four share a common trait: large trade but simultaneous security ties with the US and Japan, keeping scores in the upper-middle amicable band yet hard to push higher — that is the invisible "ceiling."</p>
+
+  <h3>Timor-Leste: debuting as a full member</h3>
+
+  <p><b>Timor-Leste</b> reached a symbolic milestone in September: it appeared at CAEXPO for the first time as a full ASEAN member and signed several MOUs; its interior minister attended the Lianyungang public-security forum, and the minister of state administration visited Hunan for mining and higher-education cooperation. Timor-Leste rose from 5.5 to 5.8 — still at the lower edge of "Good," but as the youngest member its line is slowly lifting, consistent with the post-accession (October 2025) increase in interactions.</p>
+
+  <h3>The Philippines: the sole outlier</h3>
+
+  <p><b>The Philippines</b> produced the sharpest passage in the entire reading. Friction entered a high-frequency state from the start of the month: on September 18 Manila said a Chinese coast-guard vessel maneuvered dangerously and collided with a Philippine boat off Palawan; on September 24–25 China obstructed a Philippine rotation and resupply mission to the grounded BRP Sierra Madre at Second Thomas Shoal, prompting a condemnation from Manila's task force; on September 27 the PLA Southern Theater conducted joint air-and-sea exercises around Huangyan Dao (Scarborough Shoal) with coast-guard law-enforcement drills; on September 28 China extended its control radius beyond 24 nautical miles and deployed the WZ-7 "Soaring Dragon" drone at Huangyan Dao for the first time. Manila's own count put 101 Chinese coast-guard and naval vessels in the disputed waters in September, up from 56 in August — nearly double. The Philippines fell from −6.4 to −7.4, a net −1.0 move, the only negative and the largest single-country shift of the month.</p>
+
+  <p>Notably, the Philippines holds the ASEAN chairmanship this year. Presiding over the multilateral agenda while colliding head-on at sea with its largest trading partner erodes Manila's credibility as chair and renders the slogan of "ASEAN centrality" especially hollow on the South China Sea.</p>
+
+  <figure>
+    <img src="../images/articles/sea-index-2026-09-containers.jpg" alt="An aerial view of a container yard, with colourful stacks aligned along intersecting lanes">
+    <figcaption>A container yard seen from above — beneath the diplomatic scorecard lies a region bound together by cross-border trade, supply chains and everyday livelihoods, the very channels most of the September Expo memoranda addressed. <em>Source: Unsplash. Accessed November 21, 2026.</em></figcaption>
+  </figure>
+
+  <h2>III. Emerging Challenges</h2>
+
+  <p>Behind September's numbers, several variables deserve to be pulled out.</p>
+
+  <p><b>First, the normalization of maritime friction.</b> The Second Thomas Shoal resupply blockade, the Huangyan Dao exercises, and the drone deployment signal a shift from "occasional collision" to "institutionalized control." When the control radius extends to 24 nautical miles and drones patrol routinely, the physical space of friction is redefined, and any future brush is easier to amplify into an incident. This is not the aftershock of a single clash but the hardening of a control logic.</p>
+
+  <p><b>Second, the visibility of third-party factors.</b> On September 27 the US ambassador to the Philippines condemned China's "dangerous interception," and the Chinese embassy countered that Washington was supporting Manila's "provocative and illegal actions." The immediate backing of an extra-regional power emboldens Manila at every step and makes de-escalation harder. This line will remain an amplifier of the South China Sea situation for the foreseeable future, spilling a bilateral dispute into great-power competition.</p>
+
+  <p><b>Third, the Philippines' domestic political clock.</b> As ASEAN chair, Manila must balance a "tough-on-China" domestic sentiment against its chairmanship duty to "uphold ASEAN unity." The harder that balance, the more likely it is to adopt an offensive posture at sea to satisfy the domestic audience, creating a positive feedback between domestic politics and maritime posture.</p>
+
+  <p><b>The Philippines deserves a separate mention.</b> September's −7.4 was not a single-event plunge but the accumulation of month-long, high-frequency confrontation. Compared with August's −0.9 drop from the "four-track countermeasures," September's −1.0 came from more dispersed, more sustained friction — resupply blockade, exercise escalation, drone debut. This "slow-knife" decline is harder to treat than a one-month pulse because it reflects the hardening of a control mechanism rather than a passing mood.</p>
+
+  <figure>
+    <img src="../images/articles/sea-index-2026-09-coastline.jpg" alt="An aerial view of a coastline, white surf rolling across turquoise water">
+    <figcaption>Surf along a coastline — almost all of September’s negative signals came from the South China Sea, where confrontations shifted from sporadic collisions to institutionalised control, the variable most worth watching. <em>Source: Unsplash. Accessed November 21, 2026.</em></figcaption>
+  </figure>
+
+  <h2>IV. Outlook</h2>
+
+  <p><em>(The following is an extrapolation based on baseline logic, not a prediction of specific events.)</em> Following the established pattern, if nothing major happens in October the scores will most likely hold flat or adjust marginally. Routine diplomacy — the expected China–ASEAN leaders' meeting and various institutional dialogues — will bring mild positive credits, but their magnitude is limited and unlikely to break the existing "ceiling."</p>
+
+  <table>
+    <tr><th>Country</th><th>September (actual)</th><th>October (forecast)</th><th>Year-end tier</th></tr>
+    <tr><td>Cambodia</td><td>+8.5</td><td>+8.5</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Laos</td><td>+7.9</td><td>+7.9</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Vietnam</td><td>+7.6</td><td>+7.6</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Myanmar</td><td>+7.6</td><td>+7.6</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Malaysia</td><td>+7.7</td><td>+7.7</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Thailand</td><td>+7.2</td><td>+7.2</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Indonesia</td><td>+7.0</td><td>+7.0</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Brunei</td><td>+6.6</td><td>+6.6</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Singapore</td><td>+6.5</td><td>+6.5</td><td class="tier-F">Friendly</td></tr>
+    <tr><td>Timor-Leste</td><td>+5.8</td><td>+5.9</td><td>Good</td></tr>
+    <tr><td>Philippines</td><td>−7.4</td><td>−7.2</td><td class="tier-C">Confrontation</td></tr>
+  </table>
+
+  <p>The Philippines faces two October scenarios. Downside: another resupply collision or a new legal move (for instance submitting further maritime claims) could push it toward −8.0, closer to the bottom of the "Confrontation" tier. Upside: if both sides resume dialogue and establish rules for unplanned maritime encounters, it might bottom out near −6.8. But in either case the Philippines remains the only bilateral relationship in 2026 that cannot return to the amicable band.</p>
+
+  <div class="commentary">
+    <h2>One Line, Two Domains: Reading China–ASEAN in September</h2>
+    <p>September's index draws a sharper line across a region that is increasingly difficult to treat as a whole. Ten countries cluster in the amicable band; the Philippines alone falls deeper into confrontation. This is not an artifact of the measurement method but a substantive judgment about where the gravitational center of Southeast Asia tilts — and in September that line was drawn wider.</p>
+    <p>Manila's persistent wobble on the South China Sea reflects ASEAN's oldest dilemma: how to chair the association while squaring a US defense treaty with its relationship with China — while the other nine have turned the latter into a structural asset. Cambodia's upgrade of its security dialogue from "2+2" to "3+3," Anwar's visit to China, and Thailand's community-with-a-shared-future narrative are not one-off summits but institutional bindings that turn photo opportunities into time-tested relationship foundations.</p>
+    <p>An optimistic reading says the economy ultimately decides. Two-way China–ASEAN trade surpassed one trillion US dollars in 2025, and the FTA 3.0 upgrade protocol, signed in October 2025 and due to take effect on December 1, 2026, maps out a decade of integration. Yet the Philippines is the counter-example: its trade with China is far from small, yet its score keeps falling. What truly moves the needle is not the trade volume itself but the political architecture and control mechanisms.</p>
+    <p>For ASEAN the cost is cohesion. A chair whose relationship with its largest partner is in confrontation — and which in September pushed that confrontation toward "institutionalized control" — is in effect weakening the authority of the multilateral framework it is supposed to uphold. This index is therefore more than a scoreboard of eleven bilateral relationships; it is a mirror of ASEAN's asymmetric predicament — ten leaning inward, one leaning out — and the community's unity is precisely captured in the width of that drop.</p>
+  </div>
+
+  <h2>Further reading</h2>
+  <p><strong>China–ASEAN relations</strong>: The two sides established a comprehensive strategic partnership, marked in 2026 by its fifth anniversary; two-way trade surpassed one trillion US dollars in 2025, and the FTA 3.0 upgrade protocol, signed in October 2025 and due to take effect on December 1, 2026, maps out a decade of integration.</p>
+  <p><strong>Six-tier bilateral relations scoring</strong>: Built on Yan Xuetong's China and Great-Power Relations, 1950–2005: A Quantitative Measurement of China's Foreign Relations, it divides bilateral relations into six tiers from "Confrontation" to "Friendly" and weights them by event impact — the direct basis for this index's scoring.</p>
+  <p><strong>Community with a shared future / "2+2" dialogue / "3+3" mechanism</strong>: The institutional arrangements Cambodia, Laos, Vietnam, Myanmar, and Thailand use to bind their China relationships; in September the China–Cambodia security dialogue was upgraded from "2+2" to "3+3," a landmark step in mechanism deepening.</p>
+
+  <div class="rule"></div>
+  <h2>References</h2>
+  <ul class="refs">
+    <li>Ministry of Foreign Affairs of China (mfa.gov.cn) — readouts of meetings between Wang Yi, Li Qiang, Han Zheng, Zhao Leji and ASEAN counterparts, including Anwar's September 22–25 visit and Wang Yi's September 17 meeting with Indonesia's Luhut.</li>
+    <li>Xinhua / news.cn / People's Daily — reports on Malaysian Prime Minister Anwar's September working visit to China, Vice President Han Zheng's meeting with King Sihamoni, the China–Cambodia "3+3" security dialogue upgrade, and the China–Laos joint support training center becoming operational.</li>
+    <li>China Military Online / Ministry of National Defense — the 13th Beijing Xiangshan Forum (September 15–17) and China–Philippines South China Sea exercises and law-enforcement control drills (September 27).</li>
+    <li>CCTV / China–ASEAN Expo official — the 23rd CAEXPO (September 17–21, Nanning) and Timor-Leste's debut as a full ASEAN member.</li>
+    <li>Manila Times / USNI News — a September compilation of Philippines South China Sea confrontations: September 18 collision, September 24–25 Second Thomas Shoal resupply obstruction, September 28 24-nm control radius and WZ-7 drone deployment, and the 101-vessel count.</li>
+    <li>Yan Xuetong, Institute of International Studies, Tsinghua University — China and Great-Power Relations, 1950–2005: A Quantitative Measurement of China's Foreign Relations (methodological basis for the six-tier scale and event weighting).</li>
+  </ul>
+
+  <p style="margin-top:22px">
+    <span class="tag">Data Features</span><span class="tag">China–ASEAN</span>
+    <span class="tag">Quantitative Index</span><span class="tag">South China Sea</span>
+  </p>
+
+  <section class="comments" id="comments" aria-label="Comments">
+    <h2 class="comments__title">Leave a comment</h2>
+    <p class="comments__note">Your email address will not be published. Required fields are marked *.</p>
+    <div id="commentsList" class="comments__list"></div>
+    <form class="comments__form" id="commentsForm" novalidate>
+      <div class="comments__field">
+        <label for="commentBody">Comment *</label>
+        <textarea id="commentBody" name="comment" rows="6" required placeholder="Share your thoughts…"></textarea>
+      </div>
+      <div class="comments__row">
+        <div class="comments__field">
+          <label for="commentName">Name *</label>
+          <input type="text" id="commentName" name="name" required>
+        </div>
+        <div class="comments__field">
+          <label for="commentEmail">Email *</label>
+          <input type="email" id="commentEmail" name="email" required>
+        </div>
+      </div>
+      <div class="comments__field">
+        <label for="commentWebsite">Website</label>
+        <input type="url" id="commentWebsite" name="website" placeholder="https://">
+      </div>
+      <div class="comments__field comments__field--checkbox">
+        <label>
+          <input type="checkbox" id="commentSave" name="save">
+          <span>Save my name, email, and website in this browser for the next time I comment.</span>
+        </label>
+      </div>
+      <div>
+        <button type="submit" class="comments__submit">Post Comment</button>
+        <p class="comments__status" id="commentStatus" aria-live="polite"></p>
+      </div>
+    </form>
+  </section>
+</div>
+<div id="lbMask" class="lb-mask" aria-hidden="true">
+  <span id="lbClose" class="lb-close" aria-label="Close">&times;</span>
+  <img id="lbImg" class="lb-img" src="" alt="">
+  <div id="lbCaption" class="lb-caption"></div>
+</div>
+<script>
+(function(){
+  var mask=document.getElementById('lbMask');
+  var img=document.getElementById('lbImg');
+  var cap=document.getElementById('lbCaption');
+  var close=document.getElementById('lbClose');
+  function open(src, caption){
+    img.src=src; cap.textContent=caption||'';
+    mask.classList.add('show'); mask.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+  function closeFn(){
+    mask.classList.remove('show'); mask.setAttribute('aria-hidden','true');
+    document.body.style.overflow=''; setTimeout(function(){ img.src=''; cap.textContent=''; }, 250);
+  }
+  document.querySelectorAll('figure img').forEach(function(el){
+    el.addEventListener('click', function(){
+      var fig=el.closest('figure');
+      var caption=fig ? (fig.querySelector('figcaption')||{}).textContent || '' : '';
+      open(el.src, caption);
+    });
+  });
+  mask.addEventListener('click', closeFn);
+  close.addEventListener('click', closeFn);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeFn(); });
+})();
+(function(){
+  var slug = location.pathname.split('/').pop().replace(/\.html$/, '') || 'article';
+  function $(id){ return document.getElementById(id); }
+  function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function storageKey(){ return 'sea-comments-' + slug; }
+  function authorKey(){ return 'sea-comment-author'; }
+  function loadAuthor(){ try { return JSON.parse(localStorage.getItem(authorKey()) || '{}'); } catch(e){ return {}; } }
+  function saveAuthor(p){ try { localStorage.setItem(authorKey(), JSON.stringify(p)); } catch(e){} }
+  function getComments(){ try { return JSON.parse(localStorage.getItem(storageKey()) || '[]'); } catch(e){ return []; } }
+  function pushComment(c){ var list=getComments(); list.unshift(c); try { localStorage.setItem(storageKey(), JSON.stringify(list)); } catch(e){} }
+  function formatDate(iso){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if(!m) return iso || '';
+    return parseInt(m[1],10) + '-' + m[2] + '-' + m[3];
+  }
+  function renderList(){
+    var box = $('commentsList'); if(!box) return;
+    var list = getComments();
+    if(!list.length){ box.innerHTML = '<p class="comments__empty">No comments yet. Be the first to comment.</p>'; return; }
+    box.innerHTML = '<h3 class="comments__count">' + list.length + ' comments</h3>' +
+      list.map(function(c,i){
+        return '<article class="comment" id="comment-'+i+'"><div class="comment__header"><span class="comment__author">'+escapeHtml(c.name)+'</span>'+(c.website?'<a class="comment__site" href="'+escapeHtml(c.website)+'" target="_blank" rel="noopener">Website</a>':'')+'<span class="comment__date">'+formatDate(c.date)+'</span></div><div class="comment__body">'+escapeHtml(c.comment).replace(/\n/g,'<br>')+'</div></article>';
+      }).join('');
+  }
+  var saved = loadAuthor();
+  renderList();
+  if($('commentName') && saved.name) $('commentName').value = saved.name;
+  if($('commentEmail') && saved.email) $('commentEmail').value = saved.email;
+  if($('commentWebsite') && saved.website) $('commentWebsite').value = saved.website;
+  $('commentsForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var body = $('commentBody').value.trim(), name = $('commentName').value.trim(), email = $('commentEmail').value.trim(), website = $('commentWebsite').value.trim(), save = $('commentSave').checked, status = $('commentStatus');
+    if(!body || !name || !email){ status.textContent = 'Please fill in the required fields.'; status.className='comments__status comments__status--error'; return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ status.textContent = 'Please enter a valid email address.'; status.className='comments__status comments__status--error'; return; }
+    pushComment({comment:body, name:name, email:email, website:website, date:new Date().toISOString().slice(0,10)});
+ if(save) saveAuthor({name:name, email:email, website:website});
+    $('commentsForm').reset();
+    if(saved.name) $('commentName').value = saved.name;
+    if(saved.email) $('commentEmail').value = saved.email;
+    if(saved.website) $('commentWebsite').value = saved.website;
+    renderList();
+    status.textContent = 'Comment posted. Thank you!'; status.className='comments__status comments__status--success';
+    setTimeout(function(){ status.textContent=''; status.className='comments__status'; }, 4000);
+  });
+})();
+</script>
+</body>
+</html>
