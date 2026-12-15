@@ -1,5 +1,93 @@
 [
   {
+    "slug": "philippines-christmas-noche-buena-price-ledger-2026",
+    "title": "最长圣诞的账单：战争与干旱，把菲律宾的平安夜餐桌缩小了",
+    "subtitle": "250件圣诞商品中154件涨价，通胀落在最穷的三成家庭头上更重——源头在中东油价与田里的旱情。",
+    "category": "经济产业",
+    "tags": [
+      "菲律宾",
+      "东南亚",
+      "经济产业",
+      "通货膨胀",
+      "生活成本",
+      "粮食安全",
+      "厄尔尼诺",
+      "农业",
+      "消费",
+      "社会文化",
+      "中东"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-15",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据《南华早报》报道，菲律宾圣诞气氛推迟，超过150种平安夜商品涨价。整体通胀7.4%掩盖了最低收入家庭9.1%的压力；厄尔尼诺造成105.9亿比索农业损失，大米进口创485万吨新高，中东局势经燃油与汇率传导抬高成本。限价只守住基本商品，守不住圣诞餐桌。",
+    "image": "images/articles/philippines-christmas-noche-buena-price-ledger-2026.jpg",
+    "imageCredit": "Unsplash (photo-1556909114-f6e7ad7d3136)",
+    "imageAccessed": "2026-12-15",
+    "imageAlt": "两人站在节日装饰的厨房里共同准备餐食，桌上摆放食材与厨具",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Philippines' long Christmas scaled back as war and drought push up prices",
+        "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377788/philippines-long-christmas-scaled-back-war-and-drought-push-prices",
+        "date": "2026-12-12"
+      },
+      {
+        "source": "马尼拉公报 Manila Bulletin",
+        "title": "DTI: More than 60% of Noche Buena items cost more this Christmas",
+        "url": "https://mb.com.ph/2026/12/04/dti-more-than-60-of-noche-buena-items-cost-more-this-christmas",
+        "date": "2026-12-04"
+      },
+      {
+        "source": "菲律宾每日论坛报 Daily Tribune",
+        "title": "Rising prices squeeze Filipino families' Christmas budgets",
+        "url": "https://tribune.net.ph/2026/12/12/rising-prices-squeeze-filipino-families-christmas-budgets",
+        "date": "2026-12-12"
+      },
+      {
+        "source": "菲律宾每日论坛报 Daily Tribune",
+        "title": "Farms, fisheries suffer P10.59-B El Nino blow",
+        "url": "https://tribune.net.ph/2026/12/03/farms-fisheries-suffer-p1059-b-el-ni%C3%B1o-blow",
+        "date": "2026-12-03"
+      }
+    ],
+    "en": {
+      "title": "The Longest Christmas Gets a Bill: War, Drought and the Shrinking Filipino Noche Buena Table",
+      "subtitle": "Of 250 Christmas staples, 154 cost more. Inflation bites hardest for the poorest three in ten, with roots in Middle East oil and dry fields.",
+      "category": "Economy & Industry",
+      "country": "Philippines",
+      "summary": "According to the South China Morning Post, the Philippines' festive season is arriving late as more than 150 Noche Buena items cost more. Headline inflation of 7.4 per cent masks 9.1 per cent for the poorest three in ten households. El Niño has caused ₱10.59 billion in farm losses and rice imports hit a record 4.85 million tonnes, while Middle East tensions lift fuel, fertiliser and logistics costs. Price controls cover basic goods, not the holiday table; the real gap lies in supply chains and social protection.",
+      "imageAlt": "A couple preparing a meal together in a kitchen decorated for the holidays, with ingredients and cookware on the counter",
+      "references": [
+        {
+          "source": "South China Morning Post (scmp.com)",
+          "title": "Philippines' long Christmas scaled back as war and drought push up prices",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377788/philippines-long-christmas-scaled-back-war-and-drought-push-prices",
+          "date": "2026-12-12"
+        },
+        {
+          "source": "Manila Bulletin",
+          "title": "DTI: More than 60% of Noche Buena items cost more this Christmas",
+          "url": "https://mb.com.ph/2026/12/04/dti-more-than-60-of-noche-buena-items-cost-more-this-christmas",
+          "date": "2026-12-04"
+        },
+        {
+          "source": "Daily Tribune",
+          "title": "Rising prices squeeze Filipino families' Christmas budgets",
+          "url": "https://tribune.net.ph/2026/12/12/rising-prices-squeeze-filipino-families-christmas-budgets",
+          "date": "2026-12-12"
+        },
+        {
+          "source": "Daily Tribune",
+          "title": "Farms, fisheries suffer P10.59-B El Nino blow",
+          "url": "https://tribune.net.ph/2026/12/03/farms-fisheries-suffer-p1059-b-el-ni%C3%B1o-blow",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  {
     "slug": "hainan-certificate-of-origin-asean-facilitation-2026",
     "title": "几分钟拿证的“纸黄金”：海南原产地证书如何铺向南洋",
     "subtitle": "26763份证书、133亿元签证金额背后，一张纸的提速如何变成海南对接东盟的微观竞争力。",
