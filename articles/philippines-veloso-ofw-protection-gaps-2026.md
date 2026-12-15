@@ -42,9 +42,9 @@
 
 ## 延伸阅读
 
-- **海外菲律劳工（英文：Overseas Filipino Workers）**：每年约230万菲律宾人被派往海外工作，汇款是菲律宾经济的核心支柱。
-- **劳务输出政策（英文：Labour Export Policy）**：加布里埃拉与米格雷特国际提出的批评，指马尼拉把向外移民当成发展战略，而非解决国内就业短缺。
-- **非法招聘（英文：Illegal Recruitment）**：通过欺诈或拐卖招募移民工人——多数剥削就此开端，也是当前保护中最薄弱的一环。
+**海外菲律劳工（英文：Overseas Filipino Workers）**：每年约230万菲律宾人被派往海外工作，汇款是菲律宾经济的核心支柱。
+**劳务输出政策（英文：Labour Export Policy）**：加布里埃拉与米格雷特国际提出的批评，指马尼拉把向外移民当成发展战略，而非解决国内就业短缺。
+**非法招聘（英文：Illegal Recruitment）**：通过欺诈或拐卖招募移民工人——多数剥削就此开端，也是当前保护中最薄弱的一环。
 
 *话题参考："南华早报"（scmp.com）东南亚——《玛丽·简·贝洛索案暴露菲律宾海外劳工保护缺口》。*
 
@@ -94,8 +94,8 @@ Her case should also sharpen the government's resolve to protect the next Mary J
 
 ## Further reading
 
-- **Overseas Filipino Workers (OFW)**: The roughly 2.3 million Filipinos deployed abroad each year; remittances are a core pillar of the Philippine economy.
-- **Labour-export policy (劳务输出政策)**: A critique, advanced by Gabriela and Migrante International, that Manila treats emigration as a development strategy rather than fixing domestic job scarcity.
-- **Illegal recruitment (非法招聘)**: The recruitment of migrant workers through fraud or trafficking — the phase where most exploitation begins, and the weakest link in current protection.
+**Overseas Filipino Workers (OFW)**: The roughly 2.3 million Filipinos deployed abroad each year; remittances are a core pillar of the Philippine economy.
+**Labour-export policy (劳务输出政策)**: A critique, advanced by Gabriela and Migrante International, that Manila treats emigration as a development strategy rather than fixing domestic job scarcity.
+**Illegal recruitment (非法招聘)**: The recruitment of migrant workers through fraud or trafficking — the phase where most exploitation begins, and the weakest link in current protection.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Mary Jane Veloso case exposes gaps in Filipino migrant labour protection".*

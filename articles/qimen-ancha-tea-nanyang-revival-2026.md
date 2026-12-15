@@ -34,9 +34,9 @@
 
 ## 延伸阅读
 
-- **侨销茶（Qiaoxiao Tea）**：历史上专门销往海外侨胞聚居区的中国茶，安茶、六堡茶等均属此类，是离散经贸与乡愁记忆的双重载体。
-- **南洋（Nanyang）**：东南亚的旧称，特指中国东南沿海移民在南洋群岛与中南半岛形成的华人聚居网络，是理解华侨华人史的核心概念。
-- **夜露工艺（Night-Dew Process）**：安茶独有的核心工序，于白露前后露天摊茶借秋露与昼夜温差触发后期发酵，是其「越陈越香」风味的来源。
+**侨销茶（Qiaoxiao Tea）**：历史上专门销往海外侨胞聚居区的中国茶，安茶、六堡茶等均属此类，是离散经贸与乡愁记忆的双重载体。
+**南洋（Nanyang）**：东南亚的旧称，特指中国东南沿海移民在南洋群岛与中南半岛形成的华人聚居网络，是理解华侨华人史的核心概念。
+**夜露工艺（Night-Dew Process）**：安茶独有的核心工序，于白露前后露天摊茶借秋露与昼夜温差触发后期发酵，是其「越陈越香」风味的来源。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——「百年侨销安茶重走南洋路」。*
 
@@ -78,8 +78,8 @@ This is the intriguing part. Compared with the top-down cultural export of Confu
 
 ## Further reading
 
-- **Qiaoxiao Tea (Overseas-Sold Tea):** Historically, Chinese teas made specifically for overseas Chinese enclaves — Ancha and Liubao both qualify — serving as a dual carrier of diaspora trade and nostalgia memory.
-- **Nanyang:** The old Chinese term for Southeast Asia, referring specifically to the Chinese migrant networks across the Nanyang islands and Indochina peninsula; a core concept for understanding overseas Chinese history.
-- **Night-Dew Process (yelu):** Ancha's signature step, spreading leaves outdoors around White Dew to trigger post-fermentation via dew and temperature swings — the source of its "better with age" character.
+**Qiaoxiao Tea (Overseas-Sold Tea):** Historically, Chinese teas made specifically for overseas Chinese enclaves — Ancha and Liubao both qualify — serving as a dual carrier of diaspora trade and nostalgia memory.
+**Nanyang:** The old Chinese term for Southeast Asia, referring specifically to the Chinese migrant networks across the Nanyang islands and Indochina peninsula; a core concept for understanding overseas Chinese history.
+**Night-Dew Process (yelu):** Ancha's signature step, spreading leaves outdoors around White Dew to trigger post-fermentation via dew and temperature swings — the source of its "better with age" character.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "百年侨销安茶重走南洋路" (Century-old qiaoxiao tea re-walks the Nanyang route).*

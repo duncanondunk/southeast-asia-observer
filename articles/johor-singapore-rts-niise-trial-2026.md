@@ -50,7 +50,7 @@
 **国家综合移民系统（National Integrated Immigration System）**：马来西亚以二维码、自动闸门和手机应用处理出入境检查的数字化通关架构。
 **柔佛—新加坡经济特区（Johor–Singapore Special Economic Zone）**：两国围绕柔佛南部产业、投资与人员流动建立的跨境经济合作框架。
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "新柔地铁12月起试运行马国移民通关系统".*
+*话题参考：联合早报（zaobao.com.sg）东南亚新闻《新柔地铁12月起试运行马国移民通关系统》（2026-11-28）。*
 
 ===EN===
 

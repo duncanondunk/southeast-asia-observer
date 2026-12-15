@@ -32,7 +32,6 @@
 
 强厄尔尼诺正把林火季推向高峰，泥炭火燃起的烟霾历来有跨境传播的风险，邻国对此记忆犹新。当火山灰与烟霾可能在同一个窗口期叠加，单靠临时调机、外借航母显然不够。对印尼而言，提升减灾署的常态预算、补齐自有空中灭火力量、建立跨境烟霾联防，才是跳出“宿命论”的实在一步。否则，下一次火山灰封机场、泥炭火困住消防队的故事，恐怕还会重演。
 
-*话题参考：“联合早报”（zaobao.com）东南亚新闻——《火山大喷发恐再发生 印尼七座机场持续关闭》《装备水源不足陷苦战 印尼部署日本直升机与退役航母救灾》。*
 
 ## 延伸阅读
 
@@ -41,6 +40,8 @@
 **泥炭地火灾（Peatland fire）**：泥炭层在地下阴燃、可绵延数月的特殊林火，扑灭极度困难，是东南亚旱季跨境烟霾的主要源头，与厄尔尼诺干旱高度相关。
 
 **国家减灾署（BNPB）**：印度尼西亚负责灾害管理的国家机构，统筹预警、应急救援与重建，其预算规模直接决定全国救灾能力的上限。
+
+*话题参考：“联合早报”（zaobao.com）东南亚新闻——《火山大喷发恐再发生 印尼七座机场持续关闭》《装备水源不足陷苦战 印尼部署日本直升机与退役航母救灾》。*
 
 ---
 
@@ -80,7 +81,6 @@ Prabowo frames all this as destiny — "We are on the Pacific Ring of Fire, this
 
 A strong El Niño is pushing the fire season to its peak, and peat fires have long been the main source of transboundary haze that neighbouring countries remember all too well. When volcanic ash and haze can overlap in the same window, temporarily borrowing aircraft and a foreign carrier is plainly not enough. For Indonesia, the concrete steps out of "destiny" are raising the disaster agency's baseline budget, building organic aerial firefighting capacity, and establishing cross-border haze coordination. Otherwise, the next story of ash shutting airports and peat fires trapping firefighters will likely repeat.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Volcano eruption may strike again; seven Indonesian airports stay closed" and "Short of gear and water, Indonesia deploys Japanese helicopters and retired carrier for relief."*
 
 ## Further reading
 
@@ -89,3 +89,5 @@ A strong El Niño is pushing the fire season to its peak, and peat fires have lo
 **Peatland fire**: A distinctive kind of forest fire in which the peat layer smoulders underground for months, making it extremely hard to extinguish. It is the primary source of transboundary haze during the Southeast Asian dry season and is closely tied to El Niño droughts.
 
 **BNPB (National Disaster Management Agency)**: Indonesia's state agency responsible for disaster management, coordinating early warning, emergency response, and reconstruction. Its budget scale directly sets the ceiling on the nation's relief capacity.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Volcano eruption may strike again; seven Indonesian airports stay closed" and "Short of gear and water, Indonesia deploys Japanese helicopters and retired carrier for relief."*

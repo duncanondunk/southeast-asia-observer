@@ -36,9 +36,9 @@
 
 ## 延伸阅读
 
-- **下游化（hilirisasi）**：印尼自2020年全面禁止镍原矿出口后力推的产业政策，目标是把矿物留在国内加工、向高附加值成品升级。
-- **韦达湾（Weda Bay）**：全球最大镍矿，青山持股51.3%、法国埃赫曼（Eramet）37.8%、印尼国企安塔姆（Antam）10%，2026年配额被砍逾70%。
-- **中国印尼商会（CCCI）**：在印尼中资企业的联合商会，本次就镍政策向普拉博沃总统递交公开信表达关切。
+**下游化（hilirisasi）**：印尼自2020年全面禁止镍原矿出口后力推的产业政策，目标是把矿物留在国内加工、向高附加值成品升级。
+**韦达湾（Weda Bay）**：全球最大镍矿，青山持股51.3%、法国埃赫曼（Eramet）37.8%、印尼国企安塔姆（Antam）10%，2026年配额被砍逾70%。
+**中国印尼商会（CCCI）**：在印尼中资企业的联合商会，本次就镍政策向普拉博沃总统递交公开信表达关切。
 
 *话题参考："南华早报"（South China Morning Post）（scmp.com）东南亚——《中资承压，印尼权衡冻结镍冶炼厂》（"Chinese nickel investors brace for headwinds as Indonesia weighs smelter freeze"）。*
 
@@ -82,8 +82,8 @@ Indonesia wants a freeze to buy a "more valuable nickel," but industrial upgradi
 
 ## Further reading
 
-- **Downstreaming (hilirisasi)**: Indonesia's industrial policy, intensified since the 2020 nickel ore export ban, aimed at processing minerals at home and climbing to higher-value finished products.
-- **Weda Bay**: The world's largest nickel mine; Tsingshan holds 51.3 per cent, France's Eramet 37.8 per cent and state miner Antam 10 per cent. Its 2026 quota was cut by more than 70 per cent.
-- **China Chamber of Commerce in Indonesia (CCCI)**: The umbrella body for Chinese-invested firms in Indonesia, which this time sent an open letter to President Prabowo over nickel policy.
+**Downstreaming (hilirisasi)**: Indonesia's industrial policy, intensified since the 2020 nickel ore export ban, aimed at processing minerals at home and climbing to higher-value finished products.
+**Weda Bay**: The world's largest nickel mine; Tsingshan holds 51.3 per cent, France's Eramet 37.8 per cent and state miner Antam 10 per cent. Its 2026 quota was cut by more than 70 per cent.
+**China Chamber of Commerce in Indonesia (CCCI)**: The umbrella body for Chinese-invested firms in Indonesia, which this time sent an open letter to President Prabowo over nickel policy.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Chinese nickel investors brace for headwinds as Indonesia weighs smelter freeze".*

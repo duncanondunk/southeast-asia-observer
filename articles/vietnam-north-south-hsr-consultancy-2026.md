@@ -64,7 +64,7 @@
 
 **政府与社会资本合作（Public-Private Partnership）**：政府与企业共担投资与运营风险的融资模式，在客流收入不足覆盖成本的基础设施项目中尤为常见。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Vietnam awards $400 million high-speed rail research contract to French-led consortium".*
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Vietnam awards $400 million high-speed rail research contract to French-led consortium"（2026-11-24）。*
 ===EN===
 
 # Vietnam Hands the Blueprint of Its North–South Railway to a French-Led Consortium

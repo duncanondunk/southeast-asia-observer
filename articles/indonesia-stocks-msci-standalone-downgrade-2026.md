@@ -52,9 +52,9 @@
 
 ## 延伸阅读
 
-- **明晟（MSCI）**：全球指数编制机构，其新兴市场指数锚定数以万亿计的被动与主动投资组合；其市场分类决定直接左右一国股票能否进入全球投资基准。
-- **独立市场（Standalone Market）**：明晟为连前沿市场标准都达不到的市场设立的类别；目前名单包括阿根廷、黎巴嫩、巴勒斯坦，亚洲尚无先例。
-- **自由流通股（Free Float）**：一家公司实际可在市场公开交易的股份比例；印尼拟设的15%最低自由流通要求，意在医治长期「筹码过薄、价格失真」的顽疾。
+**明晟（MSCI）**：全球指数编制机构，其新兴市场指数锚定数以万亿计的被动与主动投资组合；其市场分类决定直接左右一国股票能否进入全球投资基准。
+**独立市场（Standalone Market）**：明晟为连前沿市场标准都达不到的市场设立的类别；目前名单包括阿根廷、黎巴嫩、巴勒斯坦，亚洲尚无先例。
+**自由流通股（Free Float）**：一家公司实际可在市场公开交易的股份比例；印尼拟设的15%最低自由流通要求，意在医治长期「筹码过薄、价格失真」的顽疾。
 
 *话题参考：日经亚洲（Nikkei Asia, asia.nikkei.com）东南亚板块——《Indonesia stocks post largest drop in 28 years after MSCI warns of downgrade》。*
 
@@ -114,8 +114,8 @@ For the region, the episode is a warning. Indonesia is Southeast Asia's largest 
 
 ## Further reading
 
-- **MSCI (Morgan Stanley Capital International)**: the index provider whose emerging-market benchmarks anchor trillions of dollars in passive and active portfolios; its market-classification decisions directly determine whether a country's equities sit inside global investment benchmarks.
-- **Standalone Market**: MSCI's category for markets that fail to meet even frontier-market criteria; the current list includes Argentina, Lebanon and Palestine, and no Asian market has previously held the status.
-- **Free Float**: the share of a company's stock actually available for public trading; Indonesia's planned 15 per cent minimum free-float requirement is aimed at curing chronically thin, distortion-prone trading.
+**MSCI (Morgan Stanley Capital International)**: the index provider whose emerging-market benchmarks anchor trillions of dollars in passive and active portfolios; its market-classification decisions directly determine whether a country's equities sit inside global investment benchmarks.
+**Standalone Market**: MSCI's category for markets that fail to meet even frontier-market criteria; the current list includes Argentina, Lebanon and Palestine, and no Asian market has previously held the status.
+**Free Float**: the share of a company's stock actually available for public trading; Indonesia's planned 15 per cent minimum free-float requirement is aimed at curing chronically thin, distortion-prone trading.
 
 *Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Indonesia stocks post largest drop in 28 years after MSCI warns of downgrade".*

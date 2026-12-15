@@ -28,7 +28,6 @@ SF-260是意大利在1960年代设计的轻型螺旋桨教练机，主要用途�
 
 说到底，这起相撞事故，表面是训练意外，根子却是一道结构性难题：菲律宾空军的硬件更新、维护体系与训练安全文化，远远跑不过它正在背负的地缘政治野心。没有扎实的底子，再响亮的口号也托不起真正的空中力量。四名年轻飞行员的牺牲，应当成为倒逼体系革新的警钟，而不只是又一条「暂停机型、成立调查」的新闻通稿。
 
-*话题参考：「联合早报」（zaobao.com）东南亚新闻——《菲两军机训练时空中相撞 四名飞行员殉职》。*
 
 ## 延伸阅读
 
@@ -37,6 +36,8 @@ SF-260是意大利在1960年代设计的轻型螺旋桨教练机，主要用途�
 **国防现代化（Defense Modernization）**：菲律宾自2013年起推行的武装部队现代化计划，意在更新老旧装备、提升海空侦巡与威慑能力，但受预算、维护与体系能力制约，落地进度不均。
 
 **飞行安全（Aviation Safety）**：军事飞行训练中的人员、装备与流程保障体系；在高强度训练与老旧机队并存时，安全余量往往最易被挤压。
+
+*话题参考：「联合早报」（zaobao.com）东南亚新闻——《菲两军机训练时空中相撞 四名飞行员殉职》。*
 
 ===EN===
 
@@ -70,7 +71,6 @@ The Philippines' 2026 defense budget stands at around 336 billion pesos (about U
 
 In the end, this mid-air collision looks like a training mishap on the surface, but its roots are structural: the Air Force's hardware renewal, sustainment system and safety culture lag far behind the geopolitical ambitions now weighing on it. Without solid foundations, no slogan, however loud, can lift a real air force. The sacrifice of four young pilots should be a reckoning that forces systemic reform — not just another press release that reads "suspend the type, convene a board of inquiry."
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "菲两军机训练时空中相撞 四名飞行员殉职".*
 
 ## Further reading
 
@@ -79,3 +79,5 @@ In the end, this mid-air collision looks like a training mishap on the surface, 
 **Defense Modernization**: The Philippines' armed-forces modernization programme, launched in 2013, intended to replace aging equipment and strengthen maritime and air patrol and deterrence; progress has been uneven, constrained by budget, sustainment and institutional capacity.
 
 **Aviation Safety**: The personnel, equipment and procedural system that underwrites military flight training; where intense training coexists with an aging fleet, the safety margin is often the first thing squeezed.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "菲两军机训练时空中相撞 四名飞行员殉职".*

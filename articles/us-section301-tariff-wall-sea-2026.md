@@ -80,7 +80,7 @@
 
 **结构性产能过剩（Structural Excess Capacity）**：美方此次调查的核心概念，指政府产业扶持被认为造成超出需求的制造能力，但其界定与举证长期存在争议。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Trump rebuilds tariff wall with new duties on China, Japan and others".*
+*话题参考：日经亚洲（cn.nikkei.com）东南亚板块《特朗普政府提出追加关税方案》（2026-11-26）。*
 
 ===EN===
 

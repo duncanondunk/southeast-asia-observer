@@ -54,7 +54,7 @@
 
 **搁浅资产（Stranded Assets）**：因政策、技术或市场变化而提前失去价值的基础设施投资，数据中心在算力周期与监管变动中面临此类风险。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Malaysia stays open to US and Chinese AI despite tech rivalry". Angle: 以「战略选择权」的政策表述为切口，追踪其转运监管成本、两只时钟的时间差与华商合规负担，评估中立作为可定价服务的可持续性。*
+*话题参考：日经亚洲（asia.nikkei.com）Southeast Asia"Malaysia stays open to US and Chinese AI despite tech rivalry"（2026-12-07）。*
 
 ===EN===
 

@@ -42,9 +42,9 @@
 
 ## 延伸阅读
 
-- **电信诈骗（Telecom fraud）**：以电话、网络社交及虚假投资平台实施远程欺诈的犯罪形态，近年在东南亚（Southeast Asia）形成产业化、跨境化的园区经济。
-- **人口贩运（Human trafficking）**：以欺骗、胁迫手段招募并剥削劳动者的犯罪。东南亚诈骗园区大量涉案者实为被拐劳工，甄别受害者与加害者成为执法关键。
-- **跨境治理（Cross-border governance）**：主权国家就跨境犯罪、人员流动等议题开展的多边协调机制，涵盖情报共享、联合执法与遣返合作。
+**电信诈骗（Telecom fraud）**：以电话、网络社交及虚假投资平台实施远程欺诈的犯罪形态，近年在东南亚（Southeast Asia）形成产业化、跨境化的园区经济。
+**人口贩运（Human trafficking）**：以欺骗、胁迫手段招募并剥削劳动者的犯罪。东南亚诈骗园区大量涉案者实为被拐劳工，甄别受害者与加害者成为执法关键。
+**跨境治理（Cross-border governance）**：主权国家就跨境犯罪、人员流动等议题开展的多边协调机制，涵盖情报共享、联合执法与遣返合作。
 
 *话题参考：联合早报 Lianhe Zaobao (zaobao.com) 东南亚新闻 — “1462名外国人涉商业及诈骗在马国落网 近70%是中国人”。*
 
@@ -94,8 +94,8 @@ A real remedy needs at least three ingredients: real-time regional sharing of in
 
 ## Further reading
 
-- **Telecom fraud**: Remote fraud via phone calls, social platforms and fake investment schemes, which has evolved into an industrialized, cross-border compound economy in Southeast Asia.
-- **Human trafficking**: Recruiting and exploiting workers through deception and coercion. Many caught in Southeast Asian scam compounds are trafficked laborers; distinguishing victims from perpetrators is a key enforcement challenge.
-- **Cross-border governance**: Multilateral coordination among sovereign states on transnational crime and migration, covering intelligence sharing, joint enforcement and repatriation cooperation.
+**Telecom fraud**: Remote fraud via phone calls, social platforms and fake investment schemes, which has evolved into an industrialized, cross-border compound economy in Southeast Asia.
+**Human trafficking**: Recruiting and exploiting workers through deception and coercion. Many caught in Southeast Asian scam compounds are trafficked laborers; distinguishing victims from perpetrators is a key enforcement challenge.
+**Cross-border governance**: Multilateral coordination among sovereign states on transnational crime and migration, covering intelligence sharing, joint enforcement and repatriation cooperation.
 
 *Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "1462名外国人涉商业及诈骗在马国落网 近70%是中国人".*

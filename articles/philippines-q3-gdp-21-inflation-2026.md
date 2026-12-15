@@ -44,7 +44,7 @@
 
 **海外务工者（OFW）**：菲律宾赴海外就业的劳动力，其汇回的侨汇长期占经济总量近一成，是家庭消费与宏观稳定的关键变量。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Philippine GDP grows 2.1% in third quarter as inflation weighs".*
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Philippine GDP grows 2.1% in third quarter as inflation weighs"（2026-11-09）。*
 
 ===EN===
 

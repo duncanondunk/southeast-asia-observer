@@ -18,12 +18,13 @@
 
 把视野拉远，榴莲是观察中国与东南亚农业耦合的微观标本。中国不断壮大的中等收入群体与进口胃口，驱动了越南的农业专业化：河内（Hanoi）利用气候、地缘临近与中国检疫规程的可及性迅速放量。对北京而言，这是热带水果进口的多元化；对河内而言，对单一邻国出口依赖的加深则暗含集中度风险。能否把上半年的势头延续为长期红利，关键仍在于持续满足中国的食品安全与检疫标准——一颗榴莲的甜蜜，最终要靠标准与信任来保鲜。
 
-*话题参考：联合早报《越南今年上半年对华榴莲出口额逾12亿新元》（2026-08-13）。*
 
 ## 延伸阅读
 **西原地区（Central Highlands）**：越南中南部高原，气候适宜，是全国最大的榴莲、咖啡等经济作物种植区。
 **区域全面经济伙伴关系协定（RCEP）**：涵盖中国与东盟等15国的大型自贸安排，降低了区域内农产品贸易壁垒。
 **农产品出口集中度（Export concentration）**：一国对某单一市场或品类依赖度过高的结构性风险，易受需求与检疫政策波动冲击。
+
+*话题参考：联合早报《越南今年上半年对华榴莲出口额逾12亿新元》（2026-08-13）。*
 
 ===EN===
 
@@ -47,9 +48,10 @@ Vietnamese durian is also expanding beyond China. At the end of last month India
 
 Seen from a distance, the durian is a micro-specimen of China–Southeast Asia agricultural coupling. China's growing middle-class demand and import appetite have driven Vietnam's agricultural specialisation: Hanoi (河内) leverages climate, proximity and access to China's quarantine protocols to scale up fast. For Beijing it means diversified tropical-fruit imports; for Hanoi, deepening export reliance on a single neighbour carries concentration risk. Whether the first-half momentum becomes a durable dividend hinges on consistently meeting China's food-safety and quarantine standards — the sweetness of a durian, in the end, is preserved by standards and trust.
 
-*Topic reference: Lianhe Zaobao — "Vietnam's durian exports to China top S$1.27 billion in first half of 2026" (2026-08-13).*
 
 ## Further reading
 **Central Highlands**: The plateau of south-central Vietnam, climatically suited to the country's largest durian and coffee plantations.
 **Regional Comprehensive Economic Partnership (RCEP)**: A 15-economy free-trade arrangement covering China and ASEAN that lowers intra-regional agricultural trade barriers.
 **Export concentration**: The structural risk of over-reliance on a single market or product, exposing a country to demand and quarantine-policy shocks.
+
+*Topic reference: Lianhe Zaobao — "Vietnam's durian exports to China top S$1.27 billion in first half of 2026" (2026-08-13).*

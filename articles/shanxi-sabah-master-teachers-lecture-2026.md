@@ -35,7 +35,7 @@
 **中华文化大乐园（Chinese Culture Grand Paradise）**：中国侨务部门面向海外华裔青少年举办的文化体验品牌活动，内容涵盖书画、歌舞、武术等，自2009年起在各国巡回。
 **华文教育（Chinese-language Education / Huawen Education）**：指居住国面向华侨华人子弟的母语与中华文化教育，在东南亚以马来西亚、新加坡、印尼等地最为兴盛，兼具语言传承与身份认同功能。
 
-*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "2026年名师巡讲活动走进马来西亚沙巴".*
+*话题参考：中国侨网（chinaqw.com）一周热点《2026年名师巡讲活动走进马来西亚沙巴》（2026-11-07）。*
 
 ===EN===
 

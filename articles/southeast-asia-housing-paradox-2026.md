@@ -2,7 +2,7 @@
 
 南华早报（South China Morning Post）一篇报道，揭开了区域性的错配——空置的公寓与买不起房的年轻一代并存。
 
-从河内、胡志明市、大马尼拉、吉隆坡（Kuala Lumpur）到曼谷，过去十年的天际线都在重复同一个画面：起重机不断竖起新的公寓楼。然而，本应入住的年轻上班族却拿不到房贷，而那些卖出去的单元，往往空置在投资客手中。南华早报在2026年10月27日的一篇报道中，将这一现象称为本地区的"住房悖论"：未售出的房子越堆越多，首次置业者却依旧找不到买得起的家。
+从河内、胡志明市、大马尼拉、吉隆坡（Kuala Lumpur）到曼谷，过去十年的天际线都在重复同一个画面：起重机不断竖起新的公寓楼。然而，本应入住的年轻上班族却拿不到房贷，而那些卖出去的单元，往往空置在投资客手中。南华早报在2026年10月27日的一篇报道中，将这一现象称为本地区的“住房悖论”：未售出的房子越堆越多，首次置业者却依旧找不到买得起的家。
 
 本能的反应是归咎于供给不足。数据却指向相反的方向。问题不在于房子太少，而在于盖出来的，是错的房子、错的地点、错的买家——而本该弥合这道缺口的融资安排，反而把缺口拉得更大。
 
@@ -18,19 +18,19 @@
 
 结果直接反映在价格结构上。2026年第三季度，每平方米7000万至1亿越南盾（约合2万至2.9万元人民币）的公寓占了新增供应的约48%，1亿至2亿越南盾的又占23%。在这个价位，一套普通公寓的价格是年轻工厂或写字楼雇员年收入的若干倍。如果房价本身远超工资所能负担，单纯放松信贷毫无用处。
 
-## 菲律宾：一杯"星巴克月供"背后的杠杆
+## 菲律宾：一杯“星巴克月供”背后的杠杆
 
-菲律宾把同样的错配，包装成了"慷慨"。高力国际菲律宾研究总监乔伊·罗伊·邦多克（Joey Roi Bondoc）指出，开发商如今推销的预缴方案，月供"相当于一杯星巴克咖啡"——一套价值700万比索（约79万元人民币）的公寓，一成首付可以摊到交屋前的60个月。陷阱在交屋那一刻：一旦收房，月摊还额可能变为原来的三到四倍，买家还须向银行贷出余款。高力估计，360万至700万比索这一档的买家，月薪至少需达7万比索（约7900元人民币），约为2024年大马尼拉平均月薪2.93万比索（约3300元人民币）的2.4倍。
+菲律宾把同样的错配，包装成了“慷慨”。高力国际菲律宾研究总监乔伊·罗伊·邦多克（Joey Roi Bondoc）指出，开发商如今推销的预缴方案，月供“相当于一杯星巴克咖啡”——一套价值700万比索（约79万元人民币）的公寓，一成首付可以摊到交屋前的60个月。陷阱在交屋那一刻：一旦收房，月摊还额可能变为原来的三到四倍，买家还须向银行贷出余款。高力估计，360万至700万比索这一档的买家，月薪至少需达7万比索（约7900元人民币），约为2024年大马尼拉平均月薪2.93万比索（约3300元人民币）的2.4倍。
 
 投机性需求在2017至2019年见顶（当时开发商每年竣工近1.4万套公寓），如今已崩塌；2027至2029年的年竣工量预计降至约6000套。曾帮业主以租金养贷的缓冲——菲律宾离岸及网络博彩（POGO）从业者带来的租赁需求——也随着该行业反复整顿而消失。空置的塔楼，遇上了空空的钱包。
 
 ## 马来西亚与泰国：平价房也空置
 
-马来西亚的过剩值得注意，因为它蔓延到了低价端。2026年上半年3.3094万套已完工却未售出的住宅中，包含本该由本地人接盘的平价单元——它们仍因收入疲弱、放贷收紧以及过往过剩的遗留问题而无人问津。泰国的情况因家庭债务逼近国内生产总值88%而更棘手，房贷拒贷率升至历史高位；即便是300万泰铢（约63万元人民币）以下、中产"甜区"的单元，拒贷率据报也高达七成。曾占外国公寓过户大头的中国买家，随着中国自身房地产危机与资本管制而退场。
+马来西亚的过剩值得注意，因为它蔓延到了低价端。2026年上半年3.3094万套已完工却未售出的住宅中，包含本该由本地人接盘的平价单元——它们仍因收入疲弱、放贷收紧以及过往过剩的遗留问题而无人问津。泰国的情况因家庭债务逼近国内生产总值88%而更棘手，房贷拒贷率升至历史高位；即便是300万泰铢（约63万元人民币）以下、中产“甜区”的单元，拒贷率据报也高达七成。曾占外国公寓过户大头的中国买家，随着中国自身房地产危机与资本管制而退场。
 
 ## 中国因素：退潮之后谁在裸泳
 
-中国买家的退潮值得细看，因为它暴露出本地区此轮繁荣有多少是一场"离岸故事"。多年来，东南亚房产被卖给中国内地买家，既作"避风港"，对某些人而言更是逃离中国金融体系的出口。柬埔寨的自由持所有权规则、泰国的精英签证、马来西亚的"第二家园"计划（My Second Home），都把公寓变成了资本流动的工具，而不只是居所。当中国的财富效应崩塌，买家不再到来——二级市场被甩卖房源淹没，进一步压低价格。曼谷的空置、清迈停滞的"北部生活方式"项目、老挝入住率偏低的中资楼，都是同一本书的章节：建起塔楼的资金走了，债务与空房却留了下来。
+中国买家的退潮值得细看，因为它暴露出本地区此轮繁荣有多少是一场“离岸故事”。多年来，东南亚房产被卖给中国内地买家，既作“避风港”，对某些人而言更是逃离中国金融体系的出口。柬埔寨的自由持所有权规则、泰国的精英签证、马来西亚的“第二家园”计划（My Second Home），都把公寓变成了资本流动的工具，而不只是居所。当中国的财富效应崩塌，买家不再到来——二级市场被甩卖房源淹没，进一步压低价格。曼谷的空置、清迈停滞的“北部生活方式”项目、老挝入住率偏低的中资楼，都是同一本书的章节：建起塔楼的资金走了，债务与空房却留了下来。
 
 ## 缺的不是房子，是买得起的房子
 
@@ -39,9 +39,9 @@
 解法是朴素的：重整土地与审批激励，让价格回到工资可负担的范围；在人们真正工作与通勤的地方建房；并停止把住房当作资本外逃的载体。在此之前，悖论将持续——一个不缺屋顶、年轻人却仍难安身的区域。
 
 ## 延伸阅读
-- **土地财政（Land finance）**：越南对土地相关收入的依赖，决定了市场盖什么——是高价值项目，而非可负担住房。
-- **菲律宾离岸及网络博彩（POGO）**：这一行业的兴起与整顿，重塑了大马尼拉的租赁需求与公寓吸纳率。
-- **马来西亚第二家园计划（Malaysia My Second Home）**：马来西亚的长期居留签证，把房产变成了外国买家的资本流动工具。
+**土地财政（Land finance）**：越南对土地相关收入的依赖，决定了市场盖什么——是高价值项目，而非可负担住房。
+**菲律宾离岸及网络博彩（POGO）**：这一行业的兴起与整顿，重塑了大马尼拉的租赁需求与公寓吸纳率。
+**马来西亚第二家园计划（Malaysia My Second Home）**：马来西亚的长期居留签证，把房产变成了外国买家的资本流动工具。
 
 *话题参考：南华早报（scmp.com）东南亚——「Southeast Asia's housing paradox: too many homes, too few buyers」。*
 
@@ -88,8 +88,8 @@ The comfortable narrative is that Southeast Asia simply overbuilt. The sharper r
 The fix is unglamorous: restructure land and approval incentives so prices return within reach of wages, build where people actually work and commute, and stop treating housing as a vehicle for capital flight. Until then, the paradox will persist — a region with no shortage of roofs, and a generation that still cannot get under one of them.
 
 ## Further reading
-- **Land finance (土地财政)**: Vietnam's dependence on land-related revenue shapes what gets built — high-value projects over affordable housing.
-- **Philippine Offshore Gaming Operators / POGO (菲律宾离岸及网络博彩)**: The rise and crackdown of POGOs reshaped Manila's rental demand and condo absorption.
-- **Malaysia My Second Home (马来西亚第二家园计划)**: Malaysia's long-stay visa scheme turned property into a capital-movement instrument for foreign buyers.
+**Land finance (土地财政)**: Vietnam's dependence on land-related revenue shapes what gets built — high-value projects over affordable housing.
+**Philippine Offshore Gaming Operators / POGO (菲律宾离岸及网络博彩)**: The rise and crackdown of POGOs reshaped Manila's rental demand and condo absorption.
+**Malaysia My Second Home (马来西亚第二家园计划)**: Malaysia's long-stay visa scheme turned property into a capital-movement instrument for foreign buyers.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Southeast Asia's housing paradox: too many homes, too few buyers".*

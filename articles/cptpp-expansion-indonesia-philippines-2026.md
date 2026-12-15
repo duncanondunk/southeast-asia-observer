@@ -84,7 +84,7 @@
 
 **经济胁迫协调平台（Coordination Platform on Economic Coercion）**：成员就利用贸易依赖施压的做法建立的集体沟通与预警机制，反映多边贸易体制对地缘经济风险的制度化回应。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Indonesia, Philippines and UAE to begin talks on joining CPTPP trade pact".*
+*话题参考：日经亚洲（s.nikkei.com）东南亚板块"Indonesia, Philippines and UAE to begin talks on joining CPTPP trade pact"（2026-11-28）。*
 
 ===EN===
 

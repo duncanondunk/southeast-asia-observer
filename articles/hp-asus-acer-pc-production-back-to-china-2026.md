@@ -46,6 +46,8 @@
 
 **原始设计制造商（ODM）**：承接品牌商整机设计与代工的企业；台系广达、仁宝长期主导，近年立讯、华勤、龙旗等中国大陆厂商崛起并接走回流订单。
 
+*话题参考：日经亚洲（s.nikkei.com）东南亚板块"HP and Asus shift some PC making back to China due to AI-driven cost hikes"（2026-10-28）。*
+
 ===EN===
 
 # When 'China+1' reverses: HP, Asus and Acer move PC production back to China — and Southeast Asia's assembly illusion is exposed

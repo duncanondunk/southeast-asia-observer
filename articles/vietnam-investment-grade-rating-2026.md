@@ -52,7 +52,7 @@ BBB- 看似只比此前的 BB+ 高了一级，却是投机级与投资级之间�
 
 **富时罗素（FTSE Russell）**：指数公司，其市场分类（前沿/新兴/发达）影响被动资金流向，越南2026年9月获纳「次级新兴」类别。
 
-*Topic reference: “Nikkei Asia” (asia.nikkei.com) Southeast Asia — “Vietnam earns first investment-grade rating from Japan's R&I”.*
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Vietnam earns first investment-grade rating from Japan's R&I"（2026-10-08）。*
 
 ===EN===
 

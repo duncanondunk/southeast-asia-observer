@@ -38,9 +38,9 @@
 
 ## 延伸阅读
 
-- **马来西亚第二家园（MM2H）**：马来西亚长期居留计划，2024年改革为银、金、白金三档，每档均须购房。
-- **居外（Juwai IQI）**：覆盖约111国、700万套房源的房产平台，其咨询榜常被引作中国出海置业需求的晴雨表。
-- **森林城市（Forest City）**：柔佛面向中国买家的巨型第二家园项目，因中国资本管制停滞，警示需求跑在执行前面。
+**马来西亚第二家园（MM2H）**：马来西亚长期居留计划，2024年改革为银、金、白金三档，每档均须购房。
+**居外（Juwai IQI）**：覆盖约111国、700万套房源的房产平台，其咨询榜常被引作中国出海置业需求的晴雨表。
+**森林城市（Forest City）**：柔佛面向中国买家的巨型第二家园项目，因中国资本管制停滞，警示需求跑在执行前面。
 
 *话题参考：“南华早报”（scmp.com）东南亚——《马来西亚如何为中国投资者提供新加坡的舒适、泰国的价格》。*
 
@@ -86,8 +86,8 @@ Two cautions are worth stating. First, oversupply is a real risk in parts of the
 
 ## Further reading
 
-- **Malaysia My Second Home (MM2H)**: Malaysia's long-stay residency scheme, revamped in 2024 into Silver, Gold and Platinum tiers, each now requiring a property purchase.
-- **Juwai IQI**: A property portal tracking roughly 7 million listings across 111 countries; its inquiry rankings are a widely cited proxy for Chinese outbound property demand.
-- **Forest City**: A Johor mega-development pitched as a second-home hub for Chinese buyers, later stalled by China's capital controls — a warning about demand outrunning execution.
+**Malaysia My Second Home (MM2H)**: Malaysia's long-stay residency scheme, revamped in 2024 into Silver, Gold and Platinum tiers, each now requiring a property purchase.
+**Juwai IQI**: A property portal tracking roughly 7 million listings across 111 countries; its inquiry rankings are a widely cited proxy for Chinese outbound property demand.
+**Forest City**: A Johor mega-development pitched as a second-home hub for Chinese buyers, later stalled by China's capital controls — a warning about demand outrunning execution.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "How Malaysia offers Chinese investors Singapore's comfort at prices lower than Thailand".*

@@ -42,7 +42,7 @@
 
 **液化天然气（LNG）**：海上运输的冷却气态燃料，越南首座进口液化天然气电厂于2026年1月投运，却因中东局势暴露了气源脆弱性。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Vietnam offshore oil and gas draw Japan, US, Russia to South China Sea".*
+*话题参考：日经亚洲（s.nikkei.com）东南亚板块"Vietnam offshore oil and gas draw Japan, US, Russia to South China Sea"（2026-10-09）。*
 
 ===EN===
 

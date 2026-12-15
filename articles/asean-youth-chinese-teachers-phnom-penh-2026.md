@@ -24,9 +24,9 @@
 
 ## 延伸阅读
 
-- **HSK（Hanyu Shuiping Kaoshi）**：汉语水平考试，中文作为第二语言的标准化能力测评体系；HSK3.0为2021年后逐步推行的等级标准修订框架，更强调实际语言运用。
-- **国际中文教育（International Chinese Language Education）**：面向非母语者的中文教学事业，近年从「对外汉语」转向强调本土化、职业化与数字化。
-- **本土化师资（Localised Teaching Force）**：指在对象国就地培养、长期使用的中文教师群体，被视为破解外派依赖与师资短缺的关键路径。
+**HSK（Hanyu Shuiping Kaoshi）**：汉语水平考试，中文作为第二语言的标准化能力测评体系；HSK3.0为2021年后逐步推行的等级标准修订框架，更强调实际语言运用。
+**国际中文教育（International Chinese Language Education）**：面向非母语者的中文教学事业，近年从「对外汉语」转向强调本土化、职业化与数字化。
+**本土化师资（Localised Teaching Force）**：指在对象国就地培养、长期使用的中文教师群体，被视为破解外派依赖与师资短缺的关键路径。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——"2026年东盟本土青年中文教师能力提升训练营在金边开营"。*
 
@@ -58,8 +58,8 @@ Wang Hui, first secretary at the Chinese Embassy in Cambodia, called the camp "a
 
 ## Further reading
 
-- **HSK (Hanyu Shuiping Kaoshi)**: the standardised proficiency test for Chinese as a second language; HSK 3.0 is the revised grading framework rolled out after 2021, stressing practical language use.
-- **International Chinese Language Education**: the enterprise of teaching Chinese to non-native speakers, recently shifting from "teaching Chinese to foreigners" toward localization, professionalization and digitalisation.
-- **Localised Teaching Force**: the cohort of Chinese-language teachers cultivated and retained within the host country, seen as the key to overcoming expatriate dependence and teacher shortages.
+**HSK (Hanyu Shuiping Kaoshi)**: the standardised proficiency test for Chinese as a second language; HSK 3.0 is the revised grading framework rolled out after 2021, stressing practical language use.
+**International Chinese Language Education**: the enterprise of teaching Chinese to non-native speakers, recently shifting from "teaching Chinese to foreigners" toward localization, professionalization and digitalisation.
+**Localised Teaching Force**: the cohort of Chinese-language teachers cultivated and retained within the host country, seen as the key to overcoming expatriate dependence and teacher shortages.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "2026年东盟本土青年中文教师能力提升训练营在金边开营".*

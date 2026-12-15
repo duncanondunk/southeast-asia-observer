@@ -58,7 +58,7 @@ KSSK把全年目标压到5.4%—5.5%，意味着四季度只要大体持平即�
 
 **独立市场重分类（Standalone Market）**：MSCI将某国从新兴市场移出、单列处理的机制，意味可投资性被全球指数机构否定，往往触发被动与主动资金外流，印尼正面临此咨询风险。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Indonesia reports GDP for July–September quarter" (Your Week in Asia, s.nikkei.com/4klHxha).*
+*话题参考：日经亚洲（s.nikkei.com）东南亚板块"Indonesia reports GDP for July–September quarter (Your Week in Asia)"（2026-11-05）。*
 
 ===EN===
 

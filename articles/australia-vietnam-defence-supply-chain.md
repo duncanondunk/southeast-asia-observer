@@ -26,7 +26,6 @@
 
 这些看似细碎的经贸与人文安排，恰恰是关系韧性的真正底座。当安全合作仍受战略疑虑约束时，教育、贸易与援助构成了日常而稳定的黏合层，使政治风向转变时关系不至于脱钩。对东南亚研究者来说，澳越案例提示了一个被忽视的维度：中等国家之间的“战略靠近”，往往不是靠一纸军事协议，而是靠长年累月的教育、贸易与人员往来织成的网。
 
-*话题参考：联合早报（zaobao.com）东南亚新闻《澳洲与越南深化军事合作 承诺力保供应链韧性》，2026-08-11。*
 
 ## 延伸阅读
 
@@ -35,6 +34,8 @@
 **关键矿产（critical minerals）**：稀土、锂、镍等对国家安全和清洁能源至关重要的资源，近年成为大国博弈与供应链“韧性”建设的核心对象。
 
 **印太战略（Indo-Pacific strategy）**：美国及其盟友以“自由开放的印太”为框架、强化海上安全与伙伴网络的地缘布局，澳洲与越南均在不同层面参与。
+
+*话题参考：联合早报（zaobao.com）东南亚新闻《澳洲与越南深化军事合作 承诺力保供应链韧性》，2026-08-11。*
 
 ===EN===
 
@@ -66,7 +67,6 @@ Reading only the security angle understates the relationship's depth. The statem
 
 These seemingly minor economic and people-to-people arrangements are the true base of resilience. When security cooperation remains constrained by strategic suspicion, education, trade and aid form a daily, stable adhesive layer that keeps the relationship from decoupling when political winds shift. For Southeast Asia watchers, the Australia–Vietnam case highlights a neglected dimension: the "strategic proximity" of middle powers rests less on a military pact than on a web woven year after year through education, trade and human exchange.
 
-*Topic reference: Lianhe Zaobao (zaobao.com), Southeast Asia news — "Australia and Vietnam deepen military cooperation, pledge supply-chain resilience," 11 August 2026.*
 
 ## Further reading
 
@@ -75,3 +75,5 @@ These seemingly minor economic and people-to-people arrangements are the true ba
 **Critical minerals**: Resources such as rare earths, lithium and nickel vital to national security and clean energy, central to great-power rivalry and "resilient" supply-chain building.
 
 **Indo-Pacific strategy**: The US-led framework of a "free and open Indo-Pacific" that reinforces maritime security and partner networks; both Australia and Vietnam engage it at different levels.
+
+*Topic reference: Lianhe Zaobao (zaobao.com), Southeast Asia news — "Australia and Vietnam deepen military cooperation, pledge supply-chain resilience," 11 August 2026.*

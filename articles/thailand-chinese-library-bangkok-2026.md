@@ -38,9 +38,9 @@
 
 ## 延伸阅读
 
-- **华侨图书馆（Overseas Chinese Library）**：总部位于江苏南通、由志愿者运营的民间华侨主题图书馆，发起人为镇翔，以「全球图书漂流」项目在海外设立漂流站、输送中文读物。
-- **图书漂流（Book Drifting）**：一种非正式的阅读共享机制，书籍在读者间依次流转、读完即传给下一位，不依赖正式借还系统，常用于海外华文教育与文化推广。
-- **华文教育（Chinese-Medium Education）**：面向华侨华人及外国学习者的中文教学体系；在泰国等地近年需求上升，被纳入主流教育提质增效议程。
+**华侨图书馆（Overseas Chinese Library）**：总部位于江苏南通、由志愿者运营的民间华侨主题图书馆，发起人为镇翔，以「全球图书漂流」项目在海外设立漂流站、输送中文读物。
+**图书漂流（Book Drifting）**：一种非正式的阅读共享机制，书籍在读者间依次流转、读完即传给下一位，不依赖正式借还系统，常用于海外华文教育与文化推广。
+**华文教育（Chinese-Medium Education）**：面向华侨华人及外国学习者的中文教学体系；在泰国等地近年需求上升，被纳入主流教育提质增效议程。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——「泰国中华图书馆在曼谷揭牌」。*
 
@@ -86,8 +86,8 @@ In the end, a book drifting from Nantong to Bangkok costs little but means a goo
 
 ## Further reading
 
-- **Overseas Chinese Library**: a volunteer-run, civil-society library based in Nantong, Jiangsu, founded by Zhen Xiang, which sends Chinese reading materials overseas through its global "book drifting" project and station network.
-- **Book Drifting**: an informal reading-share mechanism in which books pass from reader to reader, each passing the volume on after finishing, without a formal lending system; commonly used in overseas Chinese-language education and cultural promotion.
-- **Chinese-Medium Education**: the system of Chinese teaching for overseas Chinese and foreign learners; demand has risen in Thailand and elsewhere, entering the quality-and-efficiency agenda of mainstream education.
+**Overseas Chinese Library**: a volunteer-run, civil-society library based in Nantong, Jiangsu, founded by Zhen Xiang, which sends Chinese reading materials overseas through its global "book drifting" project and station network.
+**Book Drifting**: an informal reading-share mechanism in which books pass from reader to reader, each passing the volume on after finishing, without a formal lending system; commonly used in overseas Chinese-language education and cultural promotion.
+**Chinese-Medium Education**: the system of Chinese teaching for overseas Chinese and foreign learners; demand has risen in Thailand and elsewhere, entering the quality-and-efficiency agenda of mainstream education.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "泰国中华图书馆在曼谷揭牌".*

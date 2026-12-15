@@ -36,7 +36,6 @@
 
 首届研讨会落幕，真正的工作才刚开始。57所华校、5万名学生，是柬埔寨华人社会用三十五年攒下的家底；而管理人才、师资、经费这三道坎，能不能跨过去，决定这份家底是传下去，还是再次随风飘散。华文教育在柬埔寨的命，从来不在风口上，而在每一间教室、每一本教材、每一位留下来的老师手里。把它当成一场需要久久为功的“行业建设”，柬埔寨的华文教育才真正立得住。
 
-*话题参考：中国侨网（chinaqw.com）一周热点——“柬埔寨首届华文教育研讨会在金边举行 直面华校办学痛点”。*
 
 ## 延伸阅读
 
@@ -45,6 +44,8 @@
 **中柬双语教育（Sino-Khmer bilingual education）**：将华文教学嵌入柬埔寨国民教育体系的转型路径，意在把族裔语言需求升级为国家发展需求。
 
 **本土师资培养（local teacher cultivation）**：由柬埔寨本地培养、长期留任的华文教师梯队，被视为华文教育可持续的根基，用以替代对外派教师的高度依赖。
+
+*话题参考：中国侨网（chinaqw.com）一周热点——“柬埔寨首届华文教育研讨会在金边举行 直面华校办学痛点”。*
 
 ===EN===
 
@@ -86,7 +87,6 @@ This hits a long-neglected soft spot: Cambodian Chinese schools lean heavily on 
 
 The inaugural seminar has closed; the real work is just beginning. Fifty-seven schools and 50,000 students are the patrimony Cambodian Chinese society spent 35 years building. Whether the three hurdles — management talent, teachers, funding — can be crossed will decide if that patrimony is passed on or scatters again. The fate of Chinese education in Cambodia was never in the wind; it rests in every classroom, every textbook, every teacher who stays. Treating it as an "industry build-out" that demands sustained effort is what will make Cambodian Chinese education truly stand on its own.
 
-*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "柬埔寨首届华文教育研讨会在金边举行 直面华校办学痛点".*
 
 ## Further reading
 
@@ -95,3 +95,5 @@ The inaugural seminar has closed; the real work is just beginning. Fifty-seven s
 **Sino-Khmer bilingual education**: A transition path embedding Chinese teaching into Cambodia's national system, upgrading ethnic-language demand into national-development demand.
 
 **Local teacher cultivation**: A Cambodia-based, long-serving cohort of Chinese teachers seen as the durable foundation of Chinese education, replacing heavy reliance on dispatched teachers.
+
+*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "柬埔寨首届华文教育研讨会在金边举行 直面华校办学痛点".*

@@ -52,7 +52,6 @@
 
 配套的是法律框架搭建。柬方称本轮行动系统建立了网络安全法律体系，并对涉案人员、网络与涉事官员采取严格法律行动。执法思路也从追查基层“键盘手”转向瓦解全链条、追捕主谋。柬国家通讯社披露，太子控股创始人陈志、金边集团创始人刘任、汇旺集团前董事长李雄等高级嫌疑人已被捕并引渡中国受审——把“老板”而非仅“马仔”送上法庭，才是切断命脉的关键。
 
-*话题参考：“联合早报” (zaobao.com) 东南亚新闻 — “柬扫荡逾700网诈窝点 逮捕近3万嫌犯包括15高官”。*
 
 ## 延伸阅读
 
@@ -61,6 +60,8 @@
 **跨境治理（Cross-Border Governance）**：指单一国家无力单独应对、必须依靠多国执法与司法协作的犯罪形态，电诈与贩运是其典型代表。
 
 **人口贩运（Human Trafficking）**：诈骗园区常以高薪招聘为饵，诱骗他国公民入境后限制人身自由，强迫其从事诈骗，属典型贩运犯罪。
+
+*话题参考：“联合早报” (zaobao.com) 东南亚新闻 — “柬扫荡逾700网诈窝点 逮捕近3万嫌犯包括15高官”。*
 
 ===EN===
 
@@ -118,7 +119,6 @@ What determines whether the cleanup sticks is regional coordination and institut
 
 Alongside it comes a legal framework. Phnom Penh says the campaign systematically built a cybersecurity legal system and pursued strict legal action against perpetrators, networks and complicit officials. Enforcement thinking has also shifted — from rounding up front-line "keyboard workers" to dismantling the whole chain and chasing kingpins. Cambodia's state news agency reports that senior suspects including Chen Zhi of Prince Holding Group, Liu Ren of Phnom Penh Group and former Huione chairman Li Xiong have been arrested and extradited to China — putting the "bosses," not just the foot soldiers, on trial is what severs the industry's lifeline.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Cambodia raids over 700 scam dens, arrests nearly 30,000 including 15 officials".*
 
 ## Further reading
 
@@ -127,3 +127,5 @@ Alongside it comes a legal framework. Phnom Penh says the campaign systematicall
 **Cross-Border Governance**: The class of crimes — online scams, trafficking — that no single state can contain alone and that require multinational law-enforcement and judicial cooperation.
 
 **Human Trafficking**: Scam compounds routinely lure foreign nationals with fake job offers, then detain them and force them to defraud others — a textbook trafficking offence.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Cambodia raids over 700 scam dens, arrests nearly 30,000 including 15 officials".*

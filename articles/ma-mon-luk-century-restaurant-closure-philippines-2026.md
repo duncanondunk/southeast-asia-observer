@@ -36,7 +36,7 @@
 
 **代际传承（generational succession）**：家族企业由一代交棒下一代的过程，离散华商企业普遍面临后代择业多元化、经营意愿弱化与合规能力落差等挑战。
 
-*Topic reference: “China Qiao Wang” (chinaqw.com) weekly hotspot — “菲律宾百年中餐厅关店，民众不舍告别”.*
+*话题参考：中国侨网（chinaqw.com）一周热点《菲律宾百年中餐厅关店，民众不舍告别》（2026-10-05）。*
 
 ===EN===
 

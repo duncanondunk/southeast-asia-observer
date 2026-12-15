@@ -36,9 +36,9 @@
 
 ## 延伸阅读
 
-- **中老铁路（China–Laos Railway）**：连接中国昆明与老挝万象的电气化铁路，二〇二一年十二月全线通车，是泛亚铁路中线关键段，极大缩短了中国西南与中南半岛的陆运时间。
-- **磨憨—磨丁经济合作区（Mohan–Boten Economic Cooperation Zone）**：中老两国边境跨境合作区，中方一侧为云南磨憨、老方一侧为琅南塔省磨丁，是“一带一路（Belt and Road Initiative）”标志性跨境合作平台之一。
-- **归国华侨联合会（Returned Overseas Chinese Federation）**：中国联系海外侨胞与归侨的群众团体，在引资引智、为侨服务与跨境投资对接中扮演桥梁角色。
+**中老铁路（China–Laos Railway）**：连接中国昆明与老挝万象的电气化铁路，二〇二一年十二月全线通车，是泛亚铁路中线关键段，极大缩短了中国西南与中南半岛的陆运时间。
+**磨憨—磨丁经济合作区（Mohan–Boten Economic Cooperation Zone）**：中老两国边境跨境合作区，中方一侧为云南磨憨、老方一侧为琅南塔省磨丁，是“一带一路（Belt and Road Initiative）”标志性跨境合作平台之一。
+**归国华侨联合会（Returned Overseas Chinese Federation）**：中国联系海外侨胞与归侨的群众团体，在引资引智、为侨服务与跨境投资对接中扮演桥梁角色。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——"侨企代表走进中国老挝磨憨—磨丁经济合作区觅商机"。*
 
@@ -82,8 +82,8 @@ Mohan–Boten is, at heart, a microscopic sample of the China–Laos community w
 
 ## Further reading
 
-- **China–Laos Railway**: An electrified railway linking Kunming with Vientiane, opened in full in December 2021; a key segment of the central Pan-Asian rail line that has sharply cut overland travel time between southwest China and the Indochinese Peninsula.
-- **Mohan–Boten Economic Cooperation Zone**: A China–Laos cross-border cooperation zone straddling the border — Mohan on the Chinese side in Yunnan, Boten in Laos's Luang Namtha Province — and a flagship platform of the Belt and Road Initiative.
-- **Returned Overseas Chinese Federation**: A mass organisation connecting China with overseas compatriots and returned emigrants, acting as a bridge in investment and talent attraction, overseas Chinese services and cross-border investment matchmaking.
+**China–Laos Railway**: An electrified railway linking Kunming with Vientiane, opened in full in December 2021; a key segment of the central Pan-Asian rail line that has sharply cut overland travel time between southwest China and the Indochinese Peninsula.
+**Mohan–Boten Economic Cooperation Zone**: A China–Laos cross-border cooperation zone straddling the border — Mohan on the Chinese side in Yunnan, Boten in Laos's Luang Namtha Province — and a flagship platform of the Belt and Road Initiative.
+**Returned Overseas Chinese Federation**: A mass organisation connecting China with overseas compatriots and returned emigrants, acting as a bridge in investment and talent attraction, overseas Chinese services and cross-border investment matchmaking.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "侨企代表走进中国老挝磨憨—磨丁经济合作区觅商机"。*

@@ -52,7 +52,6 @@
 
 *话题参考：中国侨网（chinaqw.com）一周热点——《中国—东盟自贸区原产地证书助海南企业深耕东南亚市场》。*
 
-
 ===EN===
 
 # “Paper Gold” in Minutes: How Hainan's Certificates of Origin Reach Southeast Asia
@@ -108,4 +107,3 @@ The certificate of origin is never the main character — the goods and the indu
 **Tariff reduction**: An arrangement under which FTA members lower or eliminate import duties at agreed rates; its actual payoff depends on whether firms can obtain and submit origin documentation in compliance and on time.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "中国—东盟自贸区原产地证书助海南企业深耕东南亚市场".*
-

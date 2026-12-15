@@ -22,13 +22,14 @@
 
 曼谷想借河畔讲述一个“世界级城市”的故事，方向不无道理：新加坡滨海湾、上海外滩、伦敦南岸都证明，一条被善待的河能放大一整座城的吸引力。但河畔从来不止是土地与客流，它也是市民晨练的步道、摊贩的生计与水上的信仰。当资本把河岸一寸寸点亮，如何为普通人留下一扇看得见水的窗，才是第二春能否持久的关键。
 
-*话题参考：联合早报（zaobao.com）微博《巩固泰国旅游经济 曼谷湄南河畔再迎开发热潮》（2026年8月4日）；星暹日报《曼谷湄南河两岸进入新一轮开发周期》（2026年8月3日）。*
 
 ## 延伸阅读
 
 **湄南河（Chao Phraya River）**：贯穿曼谷的母亲河，近年成为城市滨水更新与旅游开发的核心载体。
 **暹罗天地（ICONSIAM）**：正大等联合投资、约600亿泰铢的滨河综合商业地标，带动两岸地价与商业跃升。
 **资产世界公司（Asset World Corp / AWC）**：泰国大型地产开发商，沿湄南河布局酒店、夜市与综合体，主推“AWC 河畔之旅”。
+
+*话题参考：联合早报（zaobao.com）微博《巩固泰国旅游经济 曼谷湄南河畔再迎开发热潮》（2026年8月4日）；星暹日报《曼谷湄南河两岸进入新一轮开发周期》（2026年8月3日）。*
 
 ===EN===
 
@@ -56,10 +57,11 @@ Analysts argue the riverfront has almost no large undeveloped plots left; future
 
 Bangkok wants the river to tell a "world-class city" story, and the instinct is sound: Singapore's Marina Bay, Shanghai's Bund and London's South Bank all show a well-kept river amplifies a whole city's pull. But a riverfront is never only land and footfall; it is also citizens' morning jog, vendors' livelihoods and riverside faith. As capital lights up the banks inch by inch, leaving ordinary people a window with a view of water may decide whether this second spring lasts.
 
-*Topic reference: Lianhe Zaobao (zaobao.com), "Bangkok's Chao Phraya Riverfront Sees New Development Boom" (4 Aug 2026); Sing Sian Yit Pao, "Bangkok's Chao Phraya Enters a New Development Cycle" (3 Aug 2026).*
 
 ## Further reading
 
 **Chao Phraya River (湄南河)**: Bangkok's mother river, now the core stage for waterfront renewal and tourism development.
 **ICONSIAM (暹罗天地)**: A ~60-billion-baht riverfront mixed-use landmark by CP and partners that lifted land prices and commerce along both banks.
 **Asset World Corp / AWC (资产世界公司)**: A major Thai developer along the Chao Phraya, with hotels, night markets and the "AWC River Journey."
+
+*Topic reference: Lianhe Zaobao (zaobao.com), "Bangkok's Chao Phraya Riverfront Sees New Development Boom" (4 Aug 2026); Sing Sian Yit Pao, "Bangkok's Chao Phraya Enters a New Development Cycle" (3 Aug 2026).*

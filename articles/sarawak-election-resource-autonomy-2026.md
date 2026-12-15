@@ -50,7 +50,7 @@
 
 **布城（Putrajaya）**：马来西亚的联邦行政中心，常用来代指联邦政府；砂拉越方面口中的「向布城争取让步」，指的就是与联邦中枢谈判资源与财政权限。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Malaysia's Sarawak locks election date amid autonomy, resource control push".*
+*话题参考：南华早报（scmp.com）东南亚版"Malaysia's Sarawak locks election date amid autonomy, resource control push"（2026-11-06）。*
 
 ===EN===
 

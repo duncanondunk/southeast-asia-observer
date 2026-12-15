@@ -28,7 +28,6 @@
 
 这番话点出了海外侨团演变的一条主线：新老侨团是创新与传承、开拓与扎根的关系，正如新式中餐脱胎于传统中餐却始终以中餐风味为本，青年侨团也要在活动形式创新的同时固守本心。从一家里昂小餐厅到跨行业的青年协会，徐𬱖的尝试或许规模不大，却提供了一个可观察的微观案例：当新侨不再满足于“老乡抱团”，而是以专业与兴趣为纽带、以文化为媒介主动嵌入当地社会，“侨”的意义正在被重新书写。
 
-*话题参考：中国侨网（chinaqw.com）《华人故事》栏目《徐𬱖的“新”尝试：从新中式餐厅到新一代侨团》，2026-08-11。*
 
 ## 延伸阅读
 
@@ -37,6 +36,8 @@
 **法国奥罗阿大区（Auvergne-Rhône-Alpes）**：法国东南部大区，里昂为其首府，是法国重要的经济、教育与华人聚居中心之一。
 
 **华人社团代际更替（generational succession of Chinese associations）**：指海外传统侨团由早期以同乡、同业为纽带的“老侨领”模式，逐步向以专业、兴趣、青年为主体的新侨组织演进的过程。
+
+*话题参考：中国侨网（chinaqw.com）《华人故事》栏目《徐𬱖的“新”尝试：从新中式餐厅到新一代侨团》，2026-08-11。*
 
 ===EN===
 
@@ -70,7 +71,6 @@ Xu sums up new-migrant work in one word — "new." New-format activities enrich 
 
 That sentence names the main thread of diaspora-organisation evolution: old and new associations relate as innovation to inheritance, as pioneering to rootedness — much as new-style Chinese food grows from tradition yet keeps Chinese flavour at its core, so youth associations must innovate in form while holding to their essence. From a small Lyon restaurant to a cross-sector youth group, Xu's experiment may be modest in scale, but it is an observable micro-case: when new migrants stop settling for "fellow provincials huddling together" and instead organise by profession and interest, using culture as a medium to embed themselves in local society, the very meaning of "qiao" — overseas Chinese — is being rewritten.
 
-*Topic reference: China Qiao Wang (chinaqw.com), "Chinese Stories" — "Xu Di's 'New' Attempt: From a New-Chinese Restaurant to a New Generation of Diaspora Associations," 11 August 2026.*
 
 ## Further reading
 
@@ -79,3 +79,5 @@ That sentence names the main thread of diaspora-organisation evolution: old and 
 **Auvergne-Rhône-Alpes**: A southeastern French region whose capital is Lyon, a major centre of economy, education and Chinese settlement in France.
 
 **Generational succession of Chinese associations**: The shift of overseas Chinese organisations from hometown- or trade-based "old leader" models toward youth- and profession-oriented new migrant groups.
+
+*Topic reference: China Qiao Wang (chinaqw.com), "Chinese Stories" — "Xu Di's 'New' Attempt: From a New-Chinese Restaurant to a New Generation of Diaspora Associations," 11 August 2026.*

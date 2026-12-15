@@ -26,7 +26,6 @@
 
 但风险在于节奏。若全球不确定性延续、外资与汇款波动，借来的资金能否转化为真实生产率，仍存在疑问。66%的债务率虽未到危机阈值，却已压缩了政策缓冲。对东南亚（Southeast Asia）观察者而言，菲律宾的案例提示了一个更普遍的命题：当增长引擎熄火，财政扩张常是唯一可选项，而真正的考验，从来不在借钱的那一刻，而在偿债与增长能否形成正向循环。
 
-*话题参考：联合早报（zaobao.com）东南亚新闻《菲律宾明年举债近700亿新元 以振兴经济》，2026-08-11。*
 
 ## 延伸阅读
 
@@ -35,6 +34,8 @@
 **债务率（debt-to-GDP ratio）**：未偿债务占国内生产总值的比例，菲律宾截至2026年6月约为66%，是衡量财政可持续性的核心指标。
 
 **财政整顿（fiscal consolidation）**：政府通过增收、控支等手段降低赤字与债务率的政策组合，需在刺激经济与守住红线之间取得平衡。
+
+*话题参考：联合早报（zaobao.com）东南亚新闻《菲律宾明年举债近700亿新元 以振兴经济》，2026-08-11。*
 
 ===EN===
 
@@ -66,7 +67,6 @@ Manila faces a classic developing-economy predicament: without stimulus, growth 
 
 The risk lies in timing. If global uncertainty persists and remittances or foreign capital wobble, whether borrowed funds translate into real productivity remains an open question. A 66% debt ratio is not yet at a crisis threshold, but it has already compressed the policy buffer. For observers of Southeast Asia, the Philippine case poses a broader proposition: when the growth engine stalls, fiscal expansion is often the only option — and the real test never arrives at the moment of borrowing, but in whether debt service and growth can form a virtuous cycle.
 
-*Topic reference: Lianhe Zaobao (zaobao.com), Southeast Asia news — "Philippines to borrow nearly S$69 billion next year to revive economy," 11 August 2026.*
 
 ## Further reading
 
@@ -75,3 +75,5 @@ The risk lies in timing. If global uncertainty persists and remittances or forei
 **Debt-to-GDP ratio**: Outstanding debt as a share of gross domestic product; the Philippines stood at roughly 66% as of June 2026, a core gauge of fiscal sustainability.
 
 **Fiscal consolidation**: A policy mix of revenue raising and expenditure control to lower deficits and debt, balancing stimulus against red lines.
+
+*Topic reference: Lianhe Zaobao (zaobao.com), Southeast Asia news — "Philippines to borrow nearly S$69 billion next year to revive economy," 11 August 2026.*

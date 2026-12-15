@@ -28,12 +28,13 @@
 
 这20年持续刺激马来人的焦虑，也累积非马来人的沮丧。人们有理由担忧：若两极矛盾无法化解，这一格局或在族群人口增幅悬殊下定型相当一段时间。对研究华侨华人的学者而言，马来西亚的案例提醒我们——海外华人的政治前途，往往不取决于自身努力，而嵌于居住国的族群权力结构之中。
 
-*话题参考：联合早报（zaobao.com）“民行党若退出团结政府牵连广 恐现'马来人在朝华人在野'格局”（2026-08-12）。*
 
 ## 延伸阅读
 **民主行动党（DAP）**：马来西亚历史最久的多族群政党之一，长期代表华人政治诉求，但在马来选民中支持有限，处于族裔化政治的结构性困境。
 **团结政府（Unity Government）**：2022年大选后由安华牵头、跨族群多党联合的联邦政府，旨在避免政治僵局，但内部族群利益分歧显著。
 **马来人在朝、华人在野**：描述马来西亚族群政治可能的定型格局——马来右翼政党执政、多元势力在野，反映族裔权力结构的极化趋势。
+
+*话题参考：联合早报（zaobao.com）“民行党若退出团结政府牵连广 恐现'马来人在朝华人在野'格局”（2026-08-12）。*
 
 ===EN===
 
@@ -67,9 +68,10 @@ Looking around, if the Johor–Negeri Sembilan trends hold, Malaysia may see "Ma
 
 These two decades kept stoking Malay anxiety and non-Malay frustration alike. There is reason to fear that, if the polarisation is not resolved, the pattern may settle for a stretch, given the lopsided demographic growth. For scholars of the overseas Chinese, Malaysia's case is a reminder: the political fortune of a diaspora often hinges less on its own efforts than on the ethnic power structure of the country it inhabits.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "DAP exit from Unity Government may hasten 'Malays in government, Chinese in opposition' pattern" (2026-08-12).*
 
 ## Further reading
 **Democratic Action Party (DAP)**: One of Malaysia's oldest multi-ethnic parties, long representing Chinese political claims, yet structurally constrained by limited Malay support.
 **Unity Government**: The cross-ethnic, multi-party federal administration led by Anwar after the 2022 election, born to avoid deadlock but riven by ethnic-interest divides.
 **Malays in government, Chinese in opposition**: A possible settled pattern of Malaysian ethnic politics — Malay-right parties ruling, pluralist forces in opposition — reflecting polarisation of the ethnic power structure.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "DAP exit from Unity Government may hasten 'Malays in government, Chinese in opposition' pattern" (2026-08-12).*

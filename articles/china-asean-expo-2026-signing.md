@@ -34,7 +34,6 @@ AI应用与创新被单列强调，对应的是一个清晰的区域趋势：东
 
 第23届东博会的签约活动，表面是约300人、几场专场、一份场景清单，内里却是中国—东盟关系在逆风中的一次“打卡式确认”：双方都还需要彼此。对广西，这是从边陲走向枢纽的关键一跃；对东盟，这是在不确定的世界里锁定确定需求的一道保险；对华商，这是资本暗河汇入主渠的又一弯。签约落笔只需一天，但真正的文章，写在签约之后的落地、联通与共生里。东博会这台老设备，今年转的，依旧是区域命运的新齿轮。
 
-*话题参考：中国侨网（chinaqw.com）/ 南宁日报——《第23届东博会签约活动将于9月18日在南宁举行》。*
 
 ## 延伸阅读
 
@@ -43,6 +42,8 @@ AI应用与创新被单列强调，对应的是一个清晰的区域趋势：东
 **向海经济（marine economy）**：以北部湾等沿海区域为依托，统筹港口、临港产业、海洋资源与跨境物流的经济发展思路，是广西从内陆边陲转向陆海枢纽的核心抓手。
 
 **软联通（soft connectivity）**：相对于港口、铁路等“硬联通”，指规则、标准、认证、通关等制度层面的对接，被视为中国—东盟深度一体化的关键瓶颈与突破口。
+
+*话题参考：中国侨网（chinaqw.com）/ 南宁日报——《第23届东博会签约活动将于9月18日在南宁举行》。*
 
 ===EN===
 
@@ -82,7 +83,6 @@ More chewy than signing amounts is the "soft connectivity" behind the signatures
 
 The 23rd CAEXPO signing, on its surface about 300 people, a few sessions, and one scenario list, is inwardly a "check-in" confirmation of China-ASEAN relations against headwinds: both sides still need each other. For Guangxi, it is a key leap from frontier to hub. For ASEAN, insurance locking in certain demand in an uncertain world. For ethnic-Chinese capital, another bend where the underground river meets the main channel. The pen lifts in a day, but the real story is written in the implementation, connectivity, and symbiosis after the signing. CAEXPO's old machine, this year, still turns the new gears of regional destiny.
 
-*Topic reference: Chinaqw.com / Nanning Daily — "The 23rd China-ASEAN Expo signing event to be held in Nanning on Sept 18."*
 
 ## Further reading
 
@@ -91,3 +91,5 @@ The 23rd CAEXPO signing, on its surface about 300 people, a few sessions, and on
 **Marine economy**: A development approach anchored on coastal zones such as Beibu Gulf that integrates ports, port-adjacent industry, marine resources, and cross-border logistics—Guangxi's core lever to shift from inland frontier to land-sea hub.
 
 **Soft connectivity**: Relative to "hard connectivity" (ports, railways), it refers to alignment of rules, standards, certification, and customs—viewed as the key bottleneck and breakthrough for deep China-ASEAN integration.
+
+*Topic reference: Chinaqw.com / Nanning Daily — "The 23rd China-ASEAN Expo signing event to be held in Nanning on Sept 18."*

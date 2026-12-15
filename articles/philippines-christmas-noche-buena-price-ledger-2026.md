@@ -76,7 +76,6 @@
 
 *话题参考：《南华早报》(scmp.com)东南亚版 — "Philippines' long Christmas scaled back as war and drought push up prices"（2026年12月12日）。*
 
-
 ===EN===
 
 # The Longest Christmas Gets a Bill: War, Drought and the Shrinking Filipino Noche Buena Table
@@ -152,4 +151,3 @@ Late lanterns are a soft signal. The hard signal is the 9.1 per cent inflation r
 **ASEAN Plus Three Emergency Rice Reserve**: A regional mechanism to coordinate emergency rice transfers when members face severe shortages, testing the transparency of stock data and the speed of cross-border delivery.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Philippines' long Christmas scaled back as war and drought push up prices" (12 December 2026).*
-

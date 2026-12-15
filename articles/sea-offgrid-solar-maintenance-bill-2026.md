@@ -50,7 +50,7 @@
 
 **能源生产性使用（Productive use of energy）**：把电力用于加工、冷链、灌溉等创收活动，使社区有能力自行负担电费与维护费。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Southeast Asia's green push brings solar power, but who pays to keep it on?".*
+*话题参考：南华早报（scmp.com）东南亚版"Southeast Asia’s green push brings solar power, but who pays to keep it on?"（2026-11-08）。*
 
 ===EN===
 

@@ -26,7 +26,6 @@
 
 这桩纠纷给东南亚上了一课：把国家安全寄托于远方的防务供应商，随时可能因对方的国内法规或地缘取舍而落空。挪威的退出让“西方可靠”叙事出现裂缝，而美国顺势补位，又让依赖从一端转向另一端。对吉隆坡来说，真正的出路或许不在于换一个卖家，而在于借区域合作与国产能力，逐步把安全主动权握回自己手里。马六甲的风浪不会等人，采购清单上的每一行，写下的都是中等国家的安全焦虑。
 
-*话题参考："联合早报（Lianhe Zaobao）"（zaobao.com）东南亚新闻——《马国拟斥资逾3.1亿新元重新采购舰载反导系统》。*
 
 ## 延伸阅读
 
@@ -35,6 +34,8 @@
 **濒海战斗舰（Littoral Combat Ship）**：马来西亚皇家海军主力水面舰艇建造计划，本应集成舰载反舰导弹系统，因供应中断陷入“有舰无弹”。
 
 **马六甲海峡（Strait of Malacca）**：扼守印度洋与太平洋航运要冲，是全球最繁忙水道之一，其安全态势直接关系马来西亚与区域国家的经济命脉。
+
+*话题参考："联合早报（Lianhe Zaobao）"（zaobao.com）东南亚新闻——《马国拟斥资逾3.1亿新元重新采购舰载反导系统》。*
 ===EN===
 
 # Malaysia Reopens Naval Missile Procurement After Norway's Cancellation: The Security Calculus of the Malacca Strait
@@ -65,7 +66,6 @@ Zoom out to geography. Malaysia guards the Strait of Malacca, a global shipping 
 
 The dispute is a lesson for Southeast Asia: entrusting national security to distant defence suppliers can fail at any time over the supplier's own domestic law or geopolitical calculus. Norway's withdrawal opened a crack in the "the West is reliable" narrative, while America's swift fill-in merely shifts the dependency from one end to the other. For Kuala Lumpur, the real way out may lie not in swapping one seller for another but in gradually reclaiming the initiative through regional cooperation and indigenous capability. The strait's waters will not wait; every line on the procurement list is, in the end, a mid-sized state's written-down security anxiety.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Malaysia plans to spend over S$310 million to re-procure a shipborne anti-missile system".*
 
 ## Further reading
 
@@ -74,3 +74,5 @@ The dispute is a lesson for Southeast Asia: entrusting national security to dist
 **Littoral Combat Ship (LCS)**: The Royal Malaysian Navy's principal surface-combatant build programme, intended to integrate the shipborne anti-ship missile system but left "hulls without missiles" by the supply interruption.
 
 **Strait of Malacca**: The maritime chokepoint between the Indian and Pacific oceans and one of the world's busiest waterways; its security situation bears directly on the economic lifelines of Malaysia and the wider region.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Malaysia plans to spend over S$310 million to re-procure a shipborne anti-missile system".*

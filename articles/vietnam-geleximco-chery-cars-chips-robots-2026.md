@@ -86,7 +86,7 @@
 
 **技术转移（Technology Transfer）**：技术从一方转移到另一方的过程，既包括设备和图纸，也包括工艺诀窍与人才培养。对外资项目而言，是否形成可持续的本地研发能力，比一次性交付设备更能体现转移成效。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Vietnam's Geleximco pushes into cars, chips and robots with Chery".*
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Vietnam's Geleximco pushes into cars, chips and robots with Chery"（2026-12-01）。*
 ===EN===
 
 # Beyond 80,000: Chery and its Vietnamese partner draw cars, chips and robots on one blueprint

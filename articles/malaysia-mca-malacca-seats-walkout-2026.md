@@ -40,7 +40,7 @@
 
 **马来选票整合（Malay Vote Consolidation）**：巫统、伊斯兰党与土团党近年来在马来裔选民中加速合流，挤压代表少数族裔政党的议席空间。
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "不满议席遭大砍及国阵临时宣布候选人 马华魏家祥怒斥：不要玩我".*
+*话题参考：联合早报（zaobao.com.sg）东南亚新闻《不满议席遭大砍及国阵临时宣布候选人 马华魏家祥怒斥：不要玩我》（2026-10-25）。*
 
 ===EN===
 

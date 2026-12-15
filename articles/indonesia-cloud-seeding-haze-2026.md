@@ -22,13 +22,14 @@
 
 林火烟霾常年外溢至新加坡（Singapore）、马来西亚（Malaysia）等邻国，触及《东盟跨境烟霾污染协定》（ASEAN Agreement on Transboundary Haze Pollution）。短期靠催雨治标，长期仍须泥炭地修复、土地执法与区域协作——天空的盐，填不满土地的沟。
 
-*话题参考：联合早报《印尼扩大人工增雨规模抗林火 专家称治标不治本》（2026年8月18日）。*
 
 ## 延伸阅读
 
 **人工增雨（Cloud Seeding）**：向云中播撒碘化银、干冰、盐粉等催化剂以提高降水效率的技术，印尼用于缓解林火旱情。
 **泥炭地（Peatland）**：富含碳的湿地土壤，一旦排干焚烧会释放巨量温室气体，是东南亚跨境烟霾的主要来源。
 **东盟跨境烟霾污染协定（ASEAN Agreement on Transboundary Haze Pollution）**：2002年签署的区域协定，旨在遏制林火烟霾越境，但执行长期受诟病。
+
+*话题参考：联合早报《印尼扩大人工增雨规模抗林火 专家称治标不治本》（2026年8月18日）。*
 
 ===EN===
 
@@ -56,10 +57,11 @@ Persistent fires and rainless weather have worsened air quality in Jakarta, with
 
 Fire haze routinely spills into Singapore, Malaysia and other neighbours, implicating the ASEAN Agreement on Transboundary Haze Pollution. Short-term relief comes from salting the skies; the long-term cure still demands peatland restoration, land enforcement and regional cooperation — the salt in the sky cannot fill the trenches in the soil.
 
-*Topic reference: Lianhe Zaobao, "Indonesia Expands Cloud-Seeding Against Fires, Experts Say It Treats Symptoms Not Cause" (18 Aug 2026).*
 
 ## Further reading
 
 **Cloud Seeding**: A technique that scatters silver iodide, dry ice or salt powder into clouds to raise precipitation efficiency; Indonesia uses it to ease fire-driven drought.
 **Peatland**: Carbon-rich wetland soil that, once drained and burned, releases vast greenhouse-gas emissions and is the main source of transboundary haze in Southeast Asia.
 **ASEAN Agreement on Transboundary Haze Pollution**: A 2002 regional pact aimed at curbing cross-border fire haze, whose enforcement has long been criticised as weak.
+
+*Topic reference: Lianhe Zaobao, "Indonesia Expands Cloud-Seeding Against Fires, Experts Say It Treats Symptoms Not Cause" (18 Aug 2026).*

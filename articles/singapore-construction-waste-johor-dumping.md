@@ -54,12 +54,13 @@
 
 区域一体化的成熟度，往往不体现在最顺畅的那条货运通道上，而体现在最不体面的那条上。
 
-*话题参考：联合早报（zaobao.com）“疑新加坡建筑废料非法运入柔佛倾倒 九家马国公司受查”（2026-08-13）。*
 
 ## 延伸阅读
 **建筑与拆除废料（C&D waste）**：建筑、翻新与拆除工程产生的混凝土、砖石、金属与木材等废弃物，体量大、可回收比例高，但需分拣与合法处置，跨境运输通常受管制。
 **固体废料管理机构（SWCorp）**：马来西亚依《固体废料与公共清洁管理法令》设立的联邦机构，负责固体废料处置的审批、监管与执法，本案调查主体之一。
 **环境套利（Environmental arbitrage）**：利用不同辖区环境标准、处置成本与执法强度的落差转移污染负担的行为，常见于经济一体化程度提高而监管协调滞后的地区。
+
+*话题参考：联合早报（zaobao.com）“疑新加坡建筑废料非法运入柔佛倾倒 九家马国公司受查”（2026-08-13）。*
 
 ===EN===
 
@@ -119,9 +120,10 @@ The cost lands, finally, on those with the least bargaining power. Kampung resid
 
 The maturity of regional integration tends to show up not in its smoothest freight corridor, but in its least presentable one.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Singapore construction waste suspected of being illegally trucked into Johor for dumping; nine Malaysian companies under investigation" (2026-08-13).*
 
 ## Further reading
 **C&D waste**: Construction and demolition waste — concrete, masonry, metal and timber from building, renovation and demolition works; high in volume and largely recyclable, but requiring sorting and lawful disposal, with cross-border movement typically regulated.
 **SWCorp**: Malaysia's federal solid waste management corporation, established under the Solid Waste and Public Cleansing Management Act, responsible for approving, supervising and enforcing solid waste disposal; one of the investigating bodies in this case.
 **Environmental arbitrage**: Shifting pollution burdens by exploiting gaps in environmental standards, disposal costs and enforcement intensity between jurisdictions — common where economic integration outpaces regulatory coordination.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Singapore construction waste suspected of being illegally trucked into Johor for dumping; nine Malaysian companies under investigation" (2026-08-13).*

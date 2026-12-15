@@ -48,7 +48,7 @@
 
 **侨民污名化（Diaspora stigmatisation）**：把少数成员的犯罪行为归因于整个族群的话语过程；它会使正当移民和侨社承受不信任，并削弱打击真正犯罪网络的公众支持。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "US crackdown on scam networks connected to Chinese-born tycoon Chen Zhi ramps up".*
+*话题参考：南华早报（scmp.com）东南亚版"US crackdown on scam networks connected to Chinese-born tycoon Chen Zhi ramps up"（2026-11-20）。*
 
 ===EN===
 

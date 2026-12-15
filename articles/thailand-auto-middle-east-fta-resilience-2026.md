@@ -64,7 +64,6 @@
 
 *话题参考：《日经亚洲》(asia.nikkei.com)东南亚版 — "Thai auto industry hunts Middle East trade deals to revive exports"。*
 
-
 ===EN===
 
 # 993 Units: Thailand's Middle East Auto Ledger — and the Shipping Hole a Free Trade Deal Cannot Fill
@@ -132,4 +131,3 @@ The "Detroit of Southeast Asia" is not a lifetime appointment. It rests on three
 **Supply Chain Resilience**: The capacity of a system to keep delivering through shipping disruptions, natural disasters and similar shocks, commonly measured by alternative supplier counts, inventory days and backup logistics routes.
 
 *Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Thai auto industry hunts Middle East trade deals to revive exports".*
-

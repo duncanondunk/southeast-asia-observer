@@ -64,7 +64,7 @@
 
 **燃油稳定基金（Fuel Stabilisation Fund）**：泰国用于平滑国内成品油零售价的财政机制，通过缴费与补贴调节价格；持续净赤字意味着政府需用预算或借贷填补差额。
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "泰国政府出台新措施推广使用生物燃料" (6 December 2026).*
+*话题参考：联合早报（zaobao.com.sg）东南亚新闻《泰国政府出台新措施推广使用生物燃料》（2026-12-06）。*
 
 ===EN===
 

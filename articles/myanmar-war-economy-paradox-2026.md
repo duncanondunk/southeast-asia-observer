@@ -50,7 +50,6 @@
 
 缅甸真正的难题，从来不是某一年增长几个百分点，而是当统计在缩水、资产在膨胀、贫困在加深三者并存时，这个国家还有没有一套能把财富重新导向生产与民生的机制。如果没有，那么仰光那些年年上涨的房价，终将成为战争最沉默、也最昂贵的纪念碑。
 
-*话题参考：《日经亚洲》（asia.nikkei.com）东南亚 — "Myanmar's economy shrinks 2% as civil war drags on business"。*
 
 ## 延伸阅读
 
@@ -59,6 +58,8 @@
 **三重汇率（Multiple Exchange Rates）**：一国同时存在官方、银行间与黑市等多种汇率，往往是外汇管制与资本错配的产物，会系统性补贴特权群体、侵蚀普通储户，并扭曲贸易与投资的真实成本。
 
 **离散资本（Diaspora Capital）**：指侨居海外的族群将积蓄、侨汇或投资回流原籍国的资本，在动荡经济体中常表现为“避险型回流”，即不进入实业生产，而沉淀为房产、黄金等硬资产。
+
+*话题参考：《日经亚洲》（asia.nikkei.com）东南亚 — "Myanmar's economy shrinks 2% as civil war drags on business"。*
 
 ===EN===
 
@@ -114,7 +115,6 @@ So, back to the opening contradiction: a 2 per cent GDP shrink alongside 40 to 6
 
 Myanmar's real difficulty was never a few percentage points of annual growth; it is whether, with statistics shrinking, assets inflating and poverty deepening all at once, the country still has a mechanism to redirect wealth back toward production and livelihoods. If not, then those ever-rising Yangon prices will stand as the war's most silent — and most expensive — monument.
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Myanmar's economy shrinks 2% as civil war drags on business".*
 
 ## Further reading
 
@@ -123,3 +123,5 @@ Myanmar's real difficulty was never a few percentage points of annual growth; it
 **Multiple Exchange Rates**: When a country simultaneously runs official, interbank and black-market rates, usually a product of exchange controls and capital misallocation; it systematically subsidises privileged groups, erodes ordinary savers and distorts the true cost of trade and investment.
 
 **Diaspora Capital**: Capital that overseas communities send back as savings, remittances or investment to their country of origin; in unstable economies it often appears as "hedging repatriation" — not entering real production but settling into hard assets such as property and gold.
+
+*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Myanmar's economy shrinks 2% as civil war drags on business".*

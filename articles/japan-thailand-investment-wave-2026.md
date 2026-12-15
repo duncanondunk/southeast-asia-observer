@@ -34,7 +34,6 @@
 
 日本对泰的新一轮投资是真实的、庞大的，也颇具战略眼光。但它是一场重新定价，而非一次救援。“第二故乡”正围绕自动化、电动化与少数高端利基重建，过程中也正在甩掉支撑日泰关系一代人的低技能、高人头模式。曼谷理应欢迎这笔资本，也该为新模式抛下的工人与供应商早做打算。
 
-*Topic reference: “Nikkei Asia” (asia.nikkei.com) Southeast Asia — “Japan's firms redouble Thailand bets as automation and EV drive a new wave” (reporting Thailand Board of Investment data, 2026-09-07)。*
 
 ## 延伸阅读
 
@@ -43,6 +42,8 @@
 **K型经济（K-shaped economy）**：少数高技术与大企业向上、多数家庭与小微向下分化的增长形态，泰国央行与 SCB EIC 多次警示。
 
 **混合动力（Hybrid / Plug-in Hybrid）**：油电并进的过渡技术，日系车厂押注其比纯电更契合东南亚充电与路况现实。
+
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Japan's firms redouble Thailand bets as automation and EV drive a new wave"（2026-09-07）。*
 
 ===EN===
 
@@ -82,7 +83,6 @@ The rosy aggregate figure hides a hard edge. Capital tilted toward automation an
 
 Japan's new wave of investment in Thailand is real, large and strategically smart. But it is a repricing, not a rescue. The "second home" is being rebuilt around automation, electrification and a few high-end niches — and in the process it is shedding the low-skill, high-headcount model that anchored Japanese-Thai ties for a generation. Bangkok should welcome the capital. It should also plan for the workers and suppliers the new model leaves behind.
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Japan's firms redouble Thailand bets as automation and EV drive a new wave" (reporting Thailand Board of Investment data, 2026-09-07).*
 
 ## Further reading
 
@@ -91,3 +91,5 @@ Japan's new wave of investment in Thailand is real, large and strategically smar
 **K-shaped economy**: A growth shape where a few high-tech firms and large companies pull ahead while most households and micro-enterprises fall behind — a warning repeatedly issued by the Bank of Thailand and SCB EIC.
 
 **Hybrid / Plug-in Hybrid**: A transitional technology blending combustion and electric power; Japanese carmakers bet it fits Southeast Asia's charging and road realities better than pure battery EVs.
+
+*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Japan's firms redouble Thailand bets as automation and EV drive a new wave" (reporting Thailand Board of Investment data, 2026-09-07).*

@@ -22,12 +22,13 @@
 
 换言之，马澳此番合作是供应链“多元化”的有益尝试，却难在短期内动摇格局。对东南亚（Southeast Asia）观察者而言，它的意义在于揭示一个趋势：资源国正从被动供应者，转向主动谋求价值链升级，而外部资本与技术的竞合，将成为未来区域产业政治的主线之一。
 
-*话题参考：联合早报（zaobao.com）“马澳加强稀土领域合作 探讨在马生产钕磁铁”（2026-08-12）。*
 
 ## 延伸阅读
 **钕磁铁（Neodymium magnet）**：以钕为主成分的高性能永久磁铁，是电动车、风电与电子设备的核心材料，其制造依赖稀土分离提纯工艺。
 **莱纳斯（Lynas）**：澳大利亚稀土企业，2012年在马来西亚关丹设厂，是全球唯一中国以外可同时产轻、重稀土的厂商。
 **关键矿产去风险（Critical minerals de-risking）**：欧美近年推动的供应链战略，旨在降低对中国稀土加工单点依赖，通过多元产地与伙伴分散风险。
+
+*话题参考：联合早报（zaobao.com）“马澳加强稀土领域合作 探讨在马生产钕磁铁”（2026-08-12）。*
 
 ===EN===
 
@@ -55,9 +56,10 @@ Placed in the larger picture, the cooperation fits the critical-minerals "de-ris
 
 In other words, the Malaysia–Australia move is a useful experiment in supply-chain diversification, but unlikely to shift the structure soon. For Southeast Asia watchers, its significance is the signal: resource states are moving from passive suppliers to actors actively seeking value-chain upgrades, and the contest and cooperation of external capital and technology will become a main thread of the region's industrial politics.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Malaysia, Australia deepen rare-earth cooperation, eye neodymium magnet production" (2026-08-12).*
 
 ## Further reading
 **Neodymium magnet**: A high-performance permanent magnet based on neodymium, core to EVs, wind power and electronics, whose making depends on rare-earth separation and refining.
 **Lynas**: An Australian rare-earth firm operating in Malaysia's Gebeng since 2012; the only producer outside China supplying both light and heavy rare earths.
 **Critical minerals de-risking**: A supply-chain strategy promoted by the US and EU to cut single-point dependence on Chinese rare-earth processing via diversified sources and partners.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Malaysia, Australia deepen rare-earth cooperation, eye neodymium magnet production" (2026-08-12).*

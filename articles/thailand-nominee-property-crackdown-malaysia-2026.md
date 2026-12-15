@@ -56,7 +56,7 @@
 
 **监管套利（Regulatory arbitrage）**：利用不同司法辖区或法律解释之间的差异降低合规成本的行为，其收益往往建立在执法的不确定性之上。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "As foreigners in Thailand lose homes, Malaysia courts wealthy buyers".*
+*话题参考：南华早报（scmp.com）东南亚版"As foreigners in Thailand lose homes, Malaysia courts wealthy buyers"（2026-11-19）。*
 ===EN===
 # Thailand Purges Nominee Homes, Malaysia Opens the Gate: A Regional Contest for Wealthy Migrants
 

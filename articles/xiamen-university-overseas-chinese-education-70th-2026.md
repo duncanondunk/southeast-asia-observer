@@ -34,9 +34,9 @@
 
 ## 延伸阅读
 
-- **陈嘉庚（Tan Kah Kee）**：南洋华侨领袖，1910年代起在新马兴办教育，1921年倾资创办厦门大学与集美学校，被毛泽东誉为“华侨旗帜、民族光辉”，是东南亚华侨与中国近代教育纽带的核心人物。
-- **孔子学院（Confucius Institute）**：由中国与海外高校合作设立的语言文化推广机构，自2004年起全球铺开；其“借船出海”的合作模式常被当作国际中文教育“走出去”的代名词。
-- **南方基地（Southern Base）**：教育部依托厦大等高校在福建设立的国际中文教育与侨务人才培养平台，侧重服务东南亚及港澳台侨，是“因侨而生”办学传统的制度性延续。
+**陈嘉庚（Tan Kah Kee）**：南洋华侨领袖，1910年代起在新马兴办教育，1921年倾资创办厦门大学与集美学校，被毛泽东誉为“华侨旗帜、民族光辉”，是东南亚华侨与中国近代教育纽带的核心人物。
+**孔子学院（Confucius Institute）**：由中国与海外高校合作设立的语言文化推广机构，自2004年起全球铺开；其“借船出海”的合作模式常被当作国际中文教育“走出去”的代名词。
+**南方基地（Southern Base）**：教育部依托厦大等高校在福建设立的国际中文教育与侨务人才培养平台，侧重服务东南亚及港澳台侨，是“因侨而生”办学传统的制度性延续。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——“厦门大学海外教育暨国际中文教育70周年：真正的教育是双向奔赴”。*
 
@@ -78,8 +78,8 @@ Seen against the larger picture, this is exactly how China–ASEAN "people-to-pe
 
 ## Further reading
 
-- **Tan Kah Kee (陈嘉庚)**: A Nanyang overseas Chinese leader who built schools across Singapore and Malaysia from the 1910s and founded Xiamen University and the Jimei schools in 1921 with his personal fortune; praised by Mao as the "banner of overseas Chinese and glory of the nation," he is the central figure linking Southeast Asian Chinese to modern Chinese education.
-- **Confucius Institute**: A language-and-culture promotion body jointly run by China and overseas universities since 2004; its "borrowing a boat to go to sea" partnership model is often treated as the shorthand for international Chinese education "going global."
-- **Southern Base (南方基地)**: A platform for international Chinese education and diaspora talent training established by the Ministry of Education in Fujian with universities such as XMU, focused on serving Southeast Asia and the Hong Kong–Macao–Taiwan communities; the institutional continuation of the "born for the diaspora" tradition.
+**Tan Kah Kee (陈嘉庚)**: A Nanyang overseas Chinese leader who built schools across Singapore and Malaysia from the 1910s and founded Xiamen University and the Jimei schools in 1921 with his personal fortune; praised by Mao as the "banner of overseas Chinese and glory of the nation," he is the central figure linking Southeast Asian Chinese to modern Chinese education.
+**Confucius Institute**: A language-and-culture promotion body jointly run by China and overseas universities since 2004; its "borrowing a boat to go to sea" partnership model is often treated as the shorthand for international Chinese education "going global."
+**Southern Base (南方基地)**: A platform for international Chinese education and diaspora talent training established by the Ministry of Education in Fujian with universities such as XMU, focused on serving Southeast Asia and the Hong Kong–Macao–Taiwan communities; the institutional continuation of the "born for the diaspora" tradition.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "厦门大学海外教育暨国际中文教育70周年：真正的教育是双向奔赴"。*

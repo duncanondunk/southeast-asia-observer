@@ -26,9 +26,9 @@
 
 ## 延伸阅读
 
-- **中泰互免签证（China–Thailand mutual visa exemption）**：2024年3月起生效，中国游客赴泰从“办签出行”变为“说走就走”，是此轮客流回升的制度前提。
-- **旅游外交（Tourism diplomacy）**：人员往来被视为国家间信任的社会基础，游客既是消费者，也是民间相互认知的传播者。
-- **客源集中度（Source-market concentration）**：当单一客源国占比过高，其节假日、汇率与安全事件都会直接传导为东道国旅游业的波动。
+**中泰互免签证（China–Thailand mutual visa exemption）**：2024年3月起生效，中国游客赴泰从“办签出行”变为“说走就走”，是此轮客流回升的制度前提。
+**旅游外交（Tourism diplomacy）**：人员往来被视为国家间信任的社会基础，游客既是消费者，也是民间相互认知的传播者。
+**客源集中度（Source-market concentration）**：当单一客源国占比过高，其节假日、汇率与安全事件都会直接传导为东道国旅游业的波动。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——“中国国庆假期带动泰国旅游市场”。*
 
@@ -62,8 +62,8 @@ For Thailand, arrivals are the easiest metric to count and not the most importan
 
 ## Further reading
 
-- **China–Thailand mutual visa exemption**: In force since March 2024, it turned a Thai trip from a visa application into a spontaneous decision — the institutional precondition for this wave of arrivals.
-- **Tourism diplomacy**: People-to-people flows are treated as the social foundation of trust between states; tourists are both consumers and carriers of mutual perception.
-- **Source-market concentration**: When one source country dominates arrivals, its holidays, exchange rates and safety incidents transmit directly into the host country's tourism cycle.
+**China–Thailand mutual visa exemption**: In force since March 2024, it turned a Thai trip from a visa application into a spontaneous decision — the institutional precondition for this wave of arrivals.
+**Tourism diplomacy**: People-to-people flows are treated as the social foundation of trust between states; tourists are both consumers and carriers of mutual perception.
+**Source-market concentration**: When one source country dominates arrivals, its holidays, exchange rates and safety incidents transmit directly into the host country's tourism cycle.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "中国国庆假期带动泰国旅游市场"。*

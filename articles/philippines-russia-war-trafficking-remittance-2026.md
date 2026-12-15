@@ -66,7 +66,7 @@
 
 **领事保护（Consular protection）**：本国公民在境外被限制自由或身份文件被扣时，使领馆探视与交涉的权利，不应以其是否自愿签约或是否违法为前提。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Bound: the Southeast Asians fighting and dying for Russia".* Angle: second piece in this event cluster, focused on the peso-denominated recruitment ledger, the seven-Asean-state scale data and the regional consular gap, rather than the September Indonesia-only deception case.
+*话题参考：南华早报（scmp.com）东南亚版"Bound: the Southeast Asians fighting and dying for Russia"（2026-12-11）。*
 
 ===EN===
 

@@ -18,13 +18,14 @@
 
 马国把这项投资与出口目标绑定：力争2030年实现1.2万亿令吉（约1.9万亿元人民币）的半导体出口。在美中科技脱钩、产能分散化的背景下，马来西亚凭借既有封测基础、英语人才与中立地缘位置，正成为供应链“中国+1”与“友岸外包”的受惠者。但若要从授权走向自主，仍须跨过生态薄弱、人才缺口与“客户黏性”等门槛。2030能否如期点亮第一颗“马来西亚设计、马来西亚制造”的晶片，将检验这场野心成色。
 
-*话题参考：联合早报（zaobao.com）东南亚新闻“马国放眼2030年生产本土晶片”。*
 
 ## 延伸阅读
 
 **安谋（Arm Holdings）**：英国晶片设计巨头，以指令集架构授权模式著称；马国借其授权切入高阶晶片设计，绕开自主架构的漫长积累。
 **半导体（Semiconductor）**：现代电子产业的核心；马国长期主导封测环节，正试图向设计与制造两端上移。
 **友岸外包（Friend-shoring）**：美中脱钩下产能分散化趋势，马来西亚凭中立位置与封测基础成为受惠节点。
+
+*话题参考：联合早报（zaobao.com）东南亚新闻“马国放眼2030年生产本土晶片”。*
 
 ===EN===
 
@@ -48,10 +49,11 @@ To acquire this capability, Malaysia will pay Arm US$250 million over ten years 
 
 Malaysia ties the investment to an export goal: reaching 1.2 trillion ringgit (about US$264 billion) in semiconductor exports by 2030. Amid U.S.–China tech decoupling and capacity dispersion, Malaysia — with its existing packaging base, English-speaking talent and neutral geography — is a beneficiary of "China+1" and friend-shoring. But moving from licensing to autonomy still requires crossing thin ecosystems, talent gaps and client lock-in. Whether 2030 lights up the first "Malaysia-designed, Malaysia-made" chip will test the mettle of this ambition.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Malaysia Aims to Produce Homegrown Chips by 2030."*
 
 ## Further reading
 
 **Arm Holdings**: a British chip-design giant known for its instruction-set licensing model; Malaysia uses its license to enter high-end design, bypassing the long haul of building its own architecture.
 **Semiconductor**: the core of modern electronics; Malaysia has long dominated packaging and is now pushing upstream into design and fabrication.
 **Friend-shoring**: the capacity-dispersion trend under U.S.–China decoupling; Malaysia's neutral position and packaging base make it a beneficiary node.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Malaysia Aims to Produce Homegrown Chips by 2030."*

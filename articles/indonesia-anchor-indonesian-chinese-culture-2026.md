@@ -24,9 +24,9 @@
 
 ## 延伸阅读
 
-- **软实力（Soft power）**：约瑟夫·奈提出的概念，指一国依靠文化与价值观的吸引力、而非强制力实现目标的能力。
-- **印尼语（Bahasa Indonesia）**：印度尼西亚以马来语为基础确立的统一国语，也是当地华人社会与主流社会沟通的最重要媒介。
-- **华人离散社群（Chinese diaspora）**：定居中国之外的华人及其后裔；印尼拥有全球规模最大的华人社群之一。
+**软实力（Soft power）**：约瑟夫·奈提出的概念，指一国依靠文化与价值观的吸引力、而非强制力实现目标的能力。
+**印尼语（Bahasa Indonesia）**：印度尼西亚以马来语为基础确立的统一国语，也是当地华人社会与主流社会沟通的最重要媒介。
+**华人离散社群（Chinese diaspora）**：定居中国之外的华人及其后裔；印尼拥有全球规模最大的华人社群之一。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——“以语为桥，读懂中国 华人主播用印尼语科普中华文化”。*
 
@@ -58,8 +58,8 @@ The honest caveat is that one account cannot offset structural headwinds: geopol
 
 ## Further reading
 
-- **Soft power**: Joseph Nye's term for a country's ability to obtain outcomes through attraction — culture and values — rather than coercion.
-- **Bahasa Indonesia**: Indonesia's Malay-based national language and unifying lingua franca; the main medium through which the country's ethnic Chinese communities reach wider society.
-- **Chinese diaspora**: Ethnic Chinese communities living outside China and their descendants; Indonesia hosts one of the largest such populations in the world.
+**Soft power**: Joseph Nye's term for a country's ability to obtain outcomes through attraction — culture and values — rather than coercion.
+**Bahasa Indonesia**: Indonesia's Malay-based national language and unifying lingua franca; the main medium through which the country's ethnic Chinese communities reach wider society.
+**Chinese diaspora**: Ethnic Chinese communities living outside China and their descendants; Indonesia hosts one of the largest such populations in the world.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — “以语为桥，读懂中国 华人主播用印尼语科普中华文化”。*

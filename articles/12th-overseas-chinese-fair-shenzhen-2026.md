@@ -18,13 +18,14 @@
 
 深圳市侨商智库研究院理事长郑汉明表示，侨交会海外展矩阵将持续发力，9月走进哈萨克斯坦阿拉木图与越南，10月在印度尼西亚办展，着力推动国内优质制造企业出海深耕亚太。历经十二年，侨交会已举办23届境外展，服务海内外企业超7500家。企业代表闫科的感受很有代表性：借助平台，企业从“卖一单算一单”的单次交易，升级为“扎根当地、融入本地”的长期生态布局。
 
-*话题参考：中国侨网（来源：中新网）“第十二届侨交会启幕 以侨为桥搭建亚太经贸合作桥梁”。*
 
 ## 延伸阅读
 
 **侨交会（Overseas Chinese Entrepreneurs Fair）**：由深圳市侨商智库研究院创办的民间侨界经贸展会，十二年举办23届境外展，定位为链接亚太产业的“超级链接器”。
 **侨助千企万品出海（Thousands of Firms, Ten Thousand Products Going Global）**：2026年广东发起的助企出海行动，以侨商网络打通亚太供需对接与合规落地。
 **APEC（Asia-Pacific Economic Cooperation）**：亚太经合组织；本届侨交会以APEC区域经贸合作为契机，成员经济体采购商占比超七成。
+
+*话题参考：中国侨网（来源：中新网）“第十二届侨交会启幕 以侨为桥搭建亚太经贸合作桥梁”。*
 
 ===EN===
 
@@ -48,10 +49,11 @@ The event ran alongside the 2026 "Thousands of Firms, Ten Thousand Products Goin
 
 Zheng Hanming, chairman of the Shenzhen Qiaoshang Think Tank, said the fair's overseas matrix will keep expanding — to Almaty and Vietnam in September, and Indonesia in October — to deepen Asia-Pacific roots for Chinese manufacturers. Over 12 years the fair has held 23 overseas editions serving more than 7,500 enterprises. A company representative's experience is telling: with the platform, firms move from one-off transactions to a long-term ecosystem of "taking root locally, integrating locally."
 
-*Topic reference: "China Qiaowang" (chinaqw.com), sourced from China News Service — "12th Overseas Chinese Entrepreneurs Fair Opens, Bridging with the Diaspora to Build an Asia-Pacific Economic and Trade Cooperation Bridge."*
 
 ## Further reading
 
 **Overseas Chinese Entrepreneurs Fair**: a privately run diaspora economic fair founded by the Shenzhen Qiaoshang Think Tank; over 12 years it has held 23 overseas editions, positioning itself as a super-connector for Asia-Pacific industry.
 **Thousands of Firms, Ten Thousand Products Going Global**: a 2026 Guangdong campaign using the diaspora network to open Asia-Pacific supply-demand channels and local compliance.
 **APEC (Asia-Pacific Economic Cooperation)**: the fair leveraged APEC regional trade cooperation; buyers from APEC economies made up over 70% of overseas purchasers.
+
+*Topic reference: "China Qiaowang" (chinaqw.com), sourced from China News Service — "12th Overseas Chinese Entrepreneurs Fair Opens, Bridging with the Diaspora to Build an Asia-Pacific Economic and Trade Cooperation Bridge."*

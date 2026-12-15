@@ -18,12 +18,13 @@
 
 泰国是美国在东南亚仅有的两个条约盟友之一，另一个是菲律宾（美菲条约盟友）。此次风波显示出一个中等国家如何抵御安全议题与贸易胁迫的捆绑，同时维系自身自主权。把“金眼镜蛇”与关税谈判切割，既保护了军演制度的连续性，也向华盛顿与北京同时传递出审慎而独立的信号——在倚仗美国安全庇护、又无法脱离中国经济引力之间，曼谷选择的，是一条不愿被单方面绑定的中间道路。
 
-*话题参考：联合早报《泰国否认把军事关系作为泰美贸易谈判筹码》（2026-08-13）。*
 
 ## 延伸阅读
 **金眼镜蛇军演（Cobra Gold）**：自1982年起每年在泰国举行的多边联合军演，由泰国皇家武装部队与美军印太司令部联合主办，是东南亚规模最大的军事演习。
 **条约盟友（Treaty ally）**：通过正式防务条约绑定军事互助义务的国家伙伴；泰国与菲律宾是美国在东南亚仅有的两个条约盟友。
 **贸易顺差（Trade surplus）**：一国出口额大于进口额的部分；泰国对美长年顺差，是其对美谈判中的结构性筹码与压力来源。
+
+*话题参考：联合早报《泰国否认把军事关系作为泰美贸易谈判筹码》（2026-08-13）。*
 
 ===EN===
 
@@ -47,9 +48,10 @@ The US has imposed a 12.5% tariff on most exports from dozens of countries inclu
 
 Thailand is one of only two US treaty allies in Southeast Asia, the other being the Philippines. The episode shows a middle power resisting the merger of security and trade coercion while preserving autonomy. By keeping Cobra Gold separate from tariff talks, Bangkok protects the exercise's institutional continuity and sends a measured, independent signal to both Washington and Beijing — navigating US security cover against China's economic gravity, it chooses a middle path reluctant to be bound by any single party.
 
-*Topic reference: Lianhe Zaobao — "Thailand denies using military ties as US trade negotiating leverage" (2026-08-13).*
 
 ## Further reading
 **Cobra Gold**: The largest annual multilateral military exercise in Southeast Asia, held in Thailand since 1982 and co-hosted by the Royal Thai Armed Forces and US Indo-Pacific Command.
 **Treaty ally**: A partner bound by a formal defence treaty to mutual military assistance; Thailand and the Philippines are America's only two treaty allies in Southeast Asia.
 **Trade surplus**: The excess of a country's exports over imports; Thailand's persistent surplus with the US is both structural leverage and a source of pressure in negotiations.
+
+*Topic reference: Lianhe Zaobao — "Thailand denies using military ties as US trade negotiating leverage" (2026-08-13).*

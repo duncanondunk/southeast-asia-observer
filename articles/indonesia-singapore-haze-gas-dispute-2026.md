@@ -64,7 +64,7 @@
 
 **东盟电网（ASEAN Power Grid）**：东盟自2000年代推动的区域能源互联倡议，旨在通过跨国输电线路实现成员国电力互济，被视为提升能源安全与消纳可再生能源的关键基础设施，但其推进一直受主权与商业顾虑掣肘。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Indonesia reduces piped gas to Singapore by about 8% as haze strains ties".*
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Indonesia reduces piped gas to Singapore by about 8% as haze strains ties"（2026-10-27）。*
 
 ===EN===
 

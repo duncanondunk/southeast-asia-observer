@@ -40,7 +40,6 @@
 
 对于一个志在边界之外的国家，这并不稀奇。令人惊讶的是它的精确：一座博物馆、一部电影、一座书信档案馆、一段吉隆坡的课堂证词，全被编排进一个午后关于“家国情怀”的演出。“桥”的隐喻确当——但桥，总是由那些决定两岸应在何处相接的人筑成。
 
-*话题参考："中国侨网（China Qiao Wang）"（chinaqw.com）一周热点——"青少年走进下南洋历史 感悟华侨家国情怀"。*
 
 ## 延伸阅读
 
@@ -49,6 +48,8 @@
 **侨批（Qiaopi）**：华侨寄回国内、银信合一的汇兑家书，2013年入选联合国教科文组织《世界记忆名录》。
 
 **南侨机工（Nanqiao Jigong）**：抗战时期回国的南洋华侨机工，在滇缅公路抢运物资、维系抗战生命线。
+
+*话题参考："中国侨网（China Qiao Wang）"（chinaqw.com）一周热点——"青少年走进下南洋历史 感悟华侨家国情怀"。*
 
 ===EN===
 
@@ -94,7 +95,6 @@ Read together, the activity reveals a coherent project: take a dispersed, partly
 
 None of this is unusual for a state with ambitions beyond its borders. What is striking is the precision: a museum, a film, a letter archive, a classroom testimony from Kuala Lumpur, all choreographed into a single afternoon of "homeland affection." The bridge metaphor is apt — but bridges are built by those who decide where the two shores ought to meet.
 
-*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "青少年走进下南洋历史 感悟华侨家国情怀".*
 
 ## Further reading
 
@@ -103,3 +103,5 @@ None of this is unusual for a state with ambitions beyond its borders. What is s
 **Qiaopi (侨批)**: Remittance-cum-letter packages sent by overseas Chinese to families in China, inscribed on UNESCO's Memory of the World register in 2013.
 
 **Nanqiao Jigong (南侨机工)**: The Nanyang Volunteer Drivers and Mechanics who returned to China during the War of Resistance to keep the Burma Road supplied.
+
+*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "青少年走进下南洋历史 感悟华侨家国情怀".*

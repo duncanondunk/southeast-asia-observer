@@ -50,9 +50,9 @@
 
 ## 延伸阅读
 
-- **电力系统灵活性（Power system flexibility）**：电网应对供需波动的能力，来源包括可调度电源、储能、需求响应与区域互联，是消化高比例风电光伏的关键。
-- **东盟能源合作行动计划（ASEAN Plan of Action for Energy Cooperation）**：东盟在能源领域的区域性合作框架，涵盖电网互联、石油安全与能效等议程，是国际能源署本轮建议的落地载体。
-- **战略石油储备（Strategic petroleum reserve）**：国家层面储备原油或成品油以应对供应中断的制度安排，东盟内部各国建设进度差异悬殊。
+**电力系统灵活性（Power system flexibility）**：电网应对供需波动的能力，来源包括可调度电源、储能、需求响应与区域互联，是消化高比例风电光伏的关键。
+**东盟能源合作行动计划（ASEAN Plan of Action for Energy Cooperation）**：东盟在能源领域的区域性合作框架，涵盖电网互联、石油安全与能效等议程，是国际能源署本轮建议的落地载体。
+**战略石油储备（Strategic petroleum reserve）**：国家层面储备原油或成品油以应对供应中断的制度安排，东盟内部各国建设进度差异悬殊。
 
 *话题参考：南华早报（South China Morning Post, scmp.com）东南亚板块——"Rising electricity needs put Southeast Asia's energy security at risk: report"。*
 
@@ -110,8 +110,8 @@ Second, it is a mirror. The combination Southeast Asia now faces — import depe
 
 ## Further reading
 
-- **Power system flexibility**: a grid's ability to absorb swings in supply and demand through dispatchable plants, storage, demand response and interconnection — the key to integrating high shares of wind and solar.
-- **ASEAN Plan of Action for Energy Cooperation**: ASEAN's regional energy framework covering grid interconnection, petroleum security and efficiency; the vehicle meant to carry the IEA's recommendations.
-- **Strategic petroleum reserve**: state-held stocks of crude or refined products to cushion supply disruptions; build-out across ASEAN remains highly uneven.
+**Power system flexibility**: a grid's ability to absorb swings in supply and demand through dispatchable plants, storage, demand response and interconnection — the key to integrating high shares of wind and solar.
+**ASEAN Plan of Action for Energy Cooperation**: ASEAN's regional energy framework covering grid interconnection, petroleum security and efficiency; the vehicle meant to carry the IEA's recommendations.
+**Strategic petroleum reserve**: state-held stocks of crude or refined products to cushion supply disruptions; build-out across ASEAN remains highly uneven.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Rising electricity needs put Southeast Asia's energy security at risk: report".*

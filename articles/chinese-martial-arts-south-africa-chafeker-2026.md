@@ -26,13 +26,14 @@
 
 对华侨华人研究者而言，这一课尤为尖锐。我们习惯用“量”来衡量文化出海——开了多少中心、播了多少节目。查飞葛的三十年却指向另一种尺度：本地扎根的深度。一门由非洲人教非洲人、送出八国150名运动员的技艺，胜过十数次剪彩。中国文化的非洲未来，或许较少取决于北京“送”出什么，而更多取决于它无意间“造”出了多少个查飞葛。
 
-*话题参考：“中国侨网”（chinaqw.com）一周热点——“中国功夫的魅力，何以跨越山海扎根南非？”。*
 
 ## 延伸阅读
 
 **精武（Jingwu, Chin Woo）**：1910年创立于上海的武术团体，后走向海外，成为全球华人身体文化的重要载体。
 **民心相通（People-to-people bond）**：中国“一带一路（Belt and Road Initiative）”框架中除设施联通外的文明交流支柱，强调人与人的纽带。
 **中医（Traditional Chinese Medicine）**：以“气”与平衡为核心的传统医学体系，正随华侨网络在海外被研习与实践。
+
+*话题参考：“中国侨网”（chinaqw.com）一周热点——“中国功夫的魅力，何以跨越山海扎根南非？”。*
 
 ===EN===
 
@@ -64,10 +65,11 @@ Chafeker has also done the reverse — bringing South Africans to China. His gro
 
 For observers of the Chinese diaspora, the lesson is pointed. We tend to measure "cultural going-out" by volume — how many centres opened, how many broadcasts aired. Chafeker's three decades argue for a different metric: depth of local rootedness. A practice that produces 150 athletes from eight countries, taught by Africans to Africans, is worth more than a dozen ribbon-cuttings. The future of China's cultural presence in Africa may depend less on what Beijing sends than on how many Chafekers it unwittingly creates.
 
-*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "中国功夫的魅力，何以跨越山海扎根南非？".*
 
 ## Further reading
 
 **Jingwu (精武, Chin Woo)**: A martial arts association founded in Shanghai in 1910, later spread overseas and became a global vehicle for Chinese physical culture.
 **People-to-people bond (民心相通)**: A stated pillar of China's Belt and Road framework, emphasising cultural and civilizational exchange over infrastructure alone.
 **Traditional Chinese Medicine (中医)**: A system of medicine rooted in qi and balance, increasingly studied and practised abroad through diaspora networks.
+
+*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "中国功夫的魅力，何以跨越山海扎根南非？".*

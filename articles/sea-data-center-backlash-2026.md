@@ -26,7 +26,6 @@
 
 这场反弹提醒人们一个被忽视的真相：承接算力，不等于掌握人工智能经济。机房带来土建、工程就业、能源投资与税收，但人工智能的高价值环节——软件、模型、研发、专业服务——大多不在这栋楼里。若东盟只做“算力房东”，便可能重演电子组装大国“有产能、无设计”的老剧本。更棘手的是治理仍各自为政：一家企业把服务器铺满多国，却要在每个市场分别应付数据治理、网络安全、牌照与跨境数字服务的不同规则，碎片化可能跑赢协调。社区反弹、资源红线与监管碎片化三股力叠加，正在把东南亚的人工智能基建从“抢跑”逼向“算账”。谁能把社会许可证、电网与本地价值链一起补齐，谁才真正握得住这张人工智能牌。
 
-*话题参考：日经亚洲《"Red-hot data center boom fuels public backlash across Asia"》（asia.nikkei.com，2026-09-02）。*
 
 ## 延伸阅读
 
@@ -35,6 +34,8 @@
 **记分卡评估（Scorecard Assessment）**：马来西亚评估外资数据中心的新的方法，从单纯看投资金额转向综合衡量经济外溢与能源、水资源压力，取代“空白支票”式招商。
 
 **东盟电网（ASEAN Power Grid）**：旨在实现跨国电力交易的区域互联计划，老挝—泰国—马来西亚—新加坡电力集成项目是其早期样板，可缓解但无法消除数据中心的本地缺电。
+
+*话题参考：日经亚洲《"Red-hot data center boom fuels public backlash across Asia"》（asia.nikkei.com，2026-09-02）。*
 
 ===EN===
 
@@ -66,7 +67,6 @@ Malaysia has begun changing its playbook. The treasury secretary-general concede
 
 The backlash exposes an overlooked truth: hosting compute is not the same as capturing the AI economy. Server halls bring construction, engineering jobs, energy investment and tax revenue, but the high-value layers — software, models, research, specialised services — mostly sit elsewhere. If ASEAN merely becomes "compute landlord," it risks replaying the old script of electronics assemblers: capacity without design. Governance compounds the problem: a firm spreading servers across countries still faces differing rules on data governance, cybersecurity, licensing and cross-border digital services in each market, and fragmentation can outrun coordination. Community pushback, resource red lines and regulatory fragmentation are together dragging Southeast Asia's AI buildout from a sprint into an audit. Whoever replenishes the social licence, the grid and the local value chain at once is the one who truly holds the AI card.
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Red-hot data center boom fuels public backlash across Asia".*
 
 ## Further reading
 
@@ -75,3 +75,5 @@ The backlash exposes an overlooked truth: hosting compute is not the same as cap
 **Scorecard Assessment**: Malaysia's revised method for vetting foreign data centers, shifting from raw investment size to a balanced measure of economic spillover against energy and water stress, replacing the blank-cheque approach to investment promotion.
 
 **ASEAN Power Grid**: A regional interconnection plan enabling cross-border electricity trade; the Laos–Thailand–Malaysia–Singapore Power Integration Project is an early model that eases but cannot erase local data-center power shortages.
+
+*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Red-hot data center boom fuels public backlash across Asia".*

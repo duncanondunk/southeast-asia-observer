@@ -22,13 +22,14 @@
 
 28人、七天，看似微小，却折射出区域合作的宏大命题。中老铁路（China–Laos Railway）的通道效能、区域全面经济伙伴关系协定（RCEP）的红利、云南作为面向南亚东南亚辐射中心的定位，正在重塑西南边疆的经济地理。当侨领既是投资者、也是文化使者，他们在双向开放中的“超级联系人”价值，愈发清晰。
 
-*话题参考：中国侨网《“侨”见中国商机 28名东南亚侨领赴滇交流》；中国新闻网（云南）《2026年海外侨领相约彩云南研习活动启动》（2026年7月15日）。*
 
 ## 延伸阅读
 
 **海外侨领相约彩云南研习活动（Overseas Chinese Leaders' Yunnan Study Tour）**：由云南省人民政府侨务办公室主办的年度研习，组织东南亚侨领考察云南产业与营商环境。
 **东盟华商会（ASEAN Chinese Business Conference）**：在云南昆明举办的涉侨经贸平台，促进侨资与云南及中国—东盟市场对接。
 **面向南亚东南亚辐射中心（Pivot for South and Southeast Asia）**：云南在国家开放格局中的战略定位，强调联通南亚与东南亚的通道与枢纽功能。
+
+*话题参考：中国侨网《“侨”见中国商机 28名东南亚侨领赴滇交流》；中国新闻网（云南）《2026年海外侨领相约彩云南研习活动启动》（2026年7月15日）。*
 
 ===EN===
 
@@ -56,10 +57,11 @@ Several leaders stressed the need to energise ethnic-Chinese youth with good pro
 
 Twenty-eight people, seven days — modest in scale, yet revealing of a grand regional story. The China–Laos Railway's corridor effect, the dividends of the Regional Comprehensive Economic Partnership (RCEP), and Yunnan's positioning as a pivot for South and Southeast Asia are redrawing the economic geography of the southwestern frontier. As leaders act simultaneously as investors and cultural envoys, their value as "super-connectors" in two-way opening grows ever clearer.
 
-*Topic reference: China Qiaowang, "'Seeing China's Opportunities': 28 Southeast Asian Overseas Chinese Leaders Tour Yunnan"; China News Service (Yunnan), "2026 Overseas Chinese Leaders' Yunnan Study Tour Launched" (15 July 2026).*
 
 ## Further reading
 
 **Overseas Chinese Leaders' Yunnan Study Tour**: An annual programme by the Yunnan Overseas Chinese Affairs Office bringing Southeast Asian diaspora leaders to inspect Yunnan's industries and business environment.
 **ASEAN Chinese Business Conference (东盟华商会)**: A diaspora economic platform held in Kunming that links diaspora capital with Yunnan and the broader China–ASEAN market.
 **Pivot for South and Southeast Asia (面向南亚东南亚辐射中心)**: Yunnan's strategic positioning in China's opening-up architecture, emphasising its role as a corridor and hub linking South and Southeast Asia.
+
+*Topic reference: China Qiaowang, "'Seeing China's Opportunities': 28 Southeast Asian Overseas Chinese Leaders Tour Yunnan"; China News Service (Yunnan), "2026 Overseas Chinese Leaders' Yunnan Study Tour Launched" (15 July 2026).*

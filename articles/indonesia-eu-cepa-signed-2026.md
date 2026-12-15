@@ -54,13 +54,14 @@
 
 但对东南亚来说，协定签下来只是开始。98.5%的关税取消能写进新闻标题，小农能不能卖出更多棕榈油、矿企能不能达到环境标准、本地工人能不能分到下游化的收益，才是十年谈判最终要回答的问题。签字仪式上的掌声，从来不等于工厂里的订单。
 
-*话题参考：「联合早报」（zaobao.com）东南亚新闻——《谈判近10年后 印尼与欧盟正式签署自贸协定》。*
 
 ## 延伸阅读
 
-- **棕榈油议定书（Palm Oil Protocol）**：欧盟—印尼协定中处理棕榈油可持续性与监管合作的专门文件，是谈判多年最棘手的议题之一。
-- **地理标志（Geographical Indications）**：受法律保护的产品名称，只有来自特定产地的商品才能使用；本次协定保护欧盟221个此类名称。
-- **投资保护协定（Investment Protection Agreement）**：与自贸协定配套的独立条约，约束签约国对投资者的待遇，并常设投资者—国家争端解决机制。
+*话题参考：「联合早报」（zaobao.com）东南亚新闻——《谈判近10年后 印尼与欧盟正式签署自贸协定》。*
+
+**棕榈油议定书（Palm Oil Protocol）**：欧盟—印尼协定中处理棕榈油可持续性与监管合作的专门文件，是谈判多年最棘手的议题之一。
+**地理标志（Geographical Indications）**：受法律保护的产品名称，只有来自特定产地的商品才能使用；本次协定保护欧盟221个此类名称。
+**投资保护协定（Investment Protection Agreement）**：与自贸协定配套的独立条约，约束签约国对投资者的待遇，并常设投资者—国家争端解决机制。
 
 ===EN===
 
@@ -120,10 +121,11 @@ Prabowo's 11 December visit to Brussels, followed by the G20 in Miami with von d
 
 For Southeast Asia, though, signing is only the beginning. The removal of 98.5% of tariffs fits in a headline. Whether smallholders can sell more palm oil, whether mines can meet environmental standards, and whether local workers share in the gains of downstreaming are the questions that a decade of negotiations was supposed to answer. Applause at a signing ceremony has never been the same thing as orders on a factory floor.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "谈判近10年后 印尼与欧盟正式签署自贸协定".*
 
 ## Further reading
 
-- **Palm Oil Protocol**: the dedicated instrument in the EU–Indonesia deal covering sustainable palm-oil trade and regulatory cooperation; one of the most contentious issues in the negotiations.
-- **Geographical Indications**: legally protected product names reserved for goods from a specific origin; the agreement protects 221 such EU names.
-- **Investment Protection Agreement**: a separate treaty accompanying the FTA, governing the treatment of investors and typically providing for investor–state dispute settlement.
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "谈判近10年后 印尼与欧盟正式签署自贸协定".*
+
+**Palm Oil Protocol**: the dedicated instrument in the EU–Indonesia deal covering sustainable palm-oil trade and regulatory cooperation; one of the most contentious issues in the negotiations.
+**Geographical Indications**: legally protected product names reserved for goods from a specific origin; the agreement protects 221 such EU names.
+**Investment Protection Agreement**: a separate treaty accompanying the FTA, governing the treatment of investors and typically providing for investor–state dispute settlement.

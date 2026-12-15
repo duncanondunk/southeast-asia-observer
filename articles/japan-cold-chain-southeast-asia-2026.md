@@ -42,7 +42,6 @@
 
 日系冷链初创企业在马来西亚与越南的扩张，很容易被读成一个不起眼的小生意。但它更宜被视作一个信号。当日旧工业优势褪色，其企业正把旗子插进区域的冰箱——出售的不再是货物，而是「到手的一定新鲜、安全、可追查」的那份安静的自信。东南亚得到了更好的食物物流，日本得到了一个成本本身难以撼动的据点。双方各有所得；只是其中一方，正在以规模铸造未来。
 
-*话题参考：Nikkei Asia（asia.nikkei.com）Southeast Asia — "Japan logistics startups expand cold food networks in Malaysia, Vietnam"。*
 
 ## 延伸阅读
 
@@ -51,6 +50,8 @@
 **产地直送（Farm-to-table）**：跳过中间批发层级、由平台直接对接农户与餐饮零售端的供应模式；日系初创以数字化与需求预测提高其履约效率。
 
 **综合商社（Sogo shosha）**：日本特有的大型贸易投资集团（如三菱商事、伊藤忠），正把物流与农业科技当作下一轮东南亚布局的切入点。
+
+*话题参考：Nikkei Asia（asia.nikkei.com）Southeast Asia — "Japan logistics startups expand cold food networks in Malaysia, Vietnam"。*
 
 ===EN===
 
@@ -98,7 +99,6 @@ This is a hedge, not a resurgence. The region gains undeniably better cold chain
 
 The expansion of Japan-linked cold-chain startups across Malaysia and Vietnam is easy to read as a small business story. It is better read as a tell. As Japan's old industrial advantages fade, its firms are planting flags in the region's refrigerators — selling not goods but the quiet confidence that what arrives will be fresh, safe and accounted for. Southeast Asia gets better food logistics. Japan gets a foothold that cost alone cannot dislodge. Both sides get something; only one of them is building the future at scale.
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Japan logistics startups expand cold food networks in Malaysia, Vietnam".*
 
 ## Further reading
 
@@ -107,3 +107,5 @@ The expansion of Japan-linked cold-chain startups across Malaysia and Vietnam is
 **Farm-to-table**: A supply model that bypasses wholesale tiers by linking producers directly with restaurants and retailers; Japan-linked startups raise its efficiency with digital platforms and demand forecasting.
 
 **Sogo shosha**: Japan's distinctive general trading houses (such as Mitsubishi and Itochu) now treating logistics and agri-tech as a front line for their next Southeast Asia push.
+
+*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Japan logistics startups expand cold food networks in Malaysia, Vietnam".*

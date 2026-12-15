@@ -38,9 +38,9 @@
 
 ## 延伸阅读
 
-- **海南自贸港（Hainan Free Trade Port）**：中国在海南岛试点的零关税独立关税区，2025年起实施封关运作。
-- **海归（Returned Overseas Chinese）**：出国留学或工作后归国的中国人，近年被日益纳入侨务与人才政策。
-- **侨乡（Qiaoxiang）**：中国南方拥有深厚移民网络的故乡，是传统侨务工作的根基。
+**海南自贸港（Hainan Free Trade Port）**：中国在海南岛试点的零关税独立关税区，2025年起实施封关运作。
+**海归（Returned Overseas Chinese）**：出国留学或工作后归国的中国人，近年被日益纳入侨务与人才政策。
+**侨乡（Qiaoxiang）**：中国南方拥有深厚移民网络的故乡，是传统侨务工作的根基。
 
 *话题参考：「中国侨网」(chinaqw.com) 一周热点 ——「2026年第二届海南-东盟海归交流大会举行」。*
 
@@ -86,8 +86,8 @@ But the signal should not be dismissed. By institutionalising the diaspora as a 
 
 ## Further reading
 
-- **Hainan Free Trade Port**: China's zero-tariff customs-territory pilot on Hainan island, with independent customs operations launched in 2025.
-- **Haigui (Returned Overseas Chinese)**: Chinese who studied or worked abroad and returned home, increasingly mobilised for diaspora and talent policy.
-- **Qiaoxiang**: Hometowns in southern China with deep emigrant networks, the traditional base of diaspora engagement.
+**Hainan Free Trade Port**: China's zero-tariff customs-territory pilot on Hainan island, with independent customs operations launched in 2025.
+**Haigui (Returned Overseas Chinese)**: Chinese who studied or worked abroad and returned home, increasingly mobilised for diaspora and talent policy.
+**Qiaoxiang**: Hometowns in southern China with deep emigrant networks, the traditional base of diaspora engagement.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "2026年第二届海南-东盟海归交流大会举行".*

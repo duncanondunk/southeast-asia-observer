@@ -137,3 +137,5 @@ All of this points to one thing: letting young people recognise their roots thro
 **Living heritage (活态遗产)**: Heritage still inhabited and used by a community, with skills and memory transmitted in daily life; preservation focuses on continuity rather than freezing buildings as static exhibits.
 
 **Penang Hokkien (庇能福建话)**: The Minnan variety spoken by Penang's Chinese, enriched over a century with Malay and English loanwords; "five-foot base", combining Minnan and Malay, is a characteristic example.
+
+*Topic reference: "Source" (chinaqw.com)  — "马来西亚槟城有一处姓氏桥——叫桥不是桥 桥上住着侨".*

@@ -22,9 +22,9 @@
 
 ## 延伸阅读
 
-- **孔子学院（Confucius Institute）**：由中外高校合作设立的汉语教学与文化中心网络，既被视作学术交流，也常被讨论为软实力工具。
-- **汉语桥（Chinese Bridge）**：面向外国学生的国际中文能力赛事，是全球展示中文学习成果的标志性平台。
-- **汉语水平考试（HSK）**：全球通用的标准化中文能力测试，是衡量中文教育覆盖面的关键指标。
+**孔子学院（Confucius Institute）**：由中外高校合作设立的汉语教学与文化中心网络，既被视作学术交流，也常被讨论为软实力工具。
+**汉语桥（Chinese Bridge）**：面向外国学生的国际中文能力赛事，是全球展示中文学习成果的标志性平台。
+**汉语水平考试（HSK）**：全球通用的标准化中文能力测试，是衡量中文教育覆盖面的关键指标。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——「清迈大学孔子学院：湄公河畔二十载 中文花开泰北香」。*
 
@@ -54,8 +54,8 @@ Pull back, and the weight of the story exceeds any single metric. Northern Thail
 
 ## Further reading
 
-- **Confucius Institute**: A global network of Chinese-language and cultural centres established jointly by Chinese and foreign universities, read both as academic outreach and as a soft-power instrument.
-- **Chinese Bridge**: An international Chinese-language proficiency competition for foreign students, a flagship global platform for showcasing Chinese-learning talent.
-- **HSK (Hanyu Shuiping Kaoshi)**: The standardised Chinese proficiency test administered worldwide, a key metric for the reach of Chinese-language education.
+**Confucius Institute**: A global network of Chinese-language and cultural centres established jointly by Chinese and foreign universities, read both as academic outreach and as a soft-power instrument.
+**Chinese Bridge**: An international Chinese-language proficiency competition for foreign students, a flagship global platform for showcasing Chinese-learning talent.
+**HSK (Hanyu Shuiping Kaoshi)**: The standardised Chinese proficiency test administered worldwide, a key metric for the reach of Chinese-language education.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "清迈大学孔子学院：湄公河畔二十载 中文花开泰北香".*

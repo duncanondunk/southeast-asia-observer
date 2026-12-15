@@ -34,7 +34,6 @@ EVN本身已长期亏损。作为价格受政府管制的国有买家与卖家�
 
 对观察者而言，越南这2%的降价，恰是一扇窗：它让我们看见，在「世界工厂」光鲜的出口数据背后，那张脆弱、昂贵且高度外部化的能源之网，正如何悄悄定义这个国家的增长天花板。
 
-*话题参考：联合早报（zaobao.com）东南亚新闻——《越南11月1日起下调零售电价2% 减轻民生与企业负担》。*
 
 ## 延伸阅读
 
@@ -43,6 +42,8 @@ EVN本身已长期亏损。作为价格受政府管制的国有买家与卖家�
 **零售电价（retail electricity tariff）**：终端用户（居民与工商业）支付的电价，与批发或上网电价相对；在越南由EVN依成本法报请政府核定，并非市场浮动。
 
 **能源自主（energy sovereignty）**：一国对能源供应来源与价格的掌控能力；越南从中国与老挝购电、依赖煤炭进口，显示其区域互联下的相对脆弱性。
+
+*话题参考：联合早报（zaobao.com）东南亚新闻——《越南11月1日起下调零售电价2% 减轻民生与企业负担》。*
 
 ===EN===
 
@@ -82,7 +83,6 @@ The real way out requires grid investment, diversified generation and tariff ref
 
 For observers, Vietnam's 2% cut is a window. It reveals that behind the glossy export figures of a "factory of the world," a fragile, expensive and highly externalised energy web is quietly defining the country's growth ceiling.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "越南11月1日起下调零售电价2% 减轻民生与企业负担".*
 
 ## Further reading
 
@@ -91,3 +91,5 @@ For observers, Vietnam's 2% cut is a window. It reveals that behind the glossy e
 **Retail electricity tariff**: the price paid by end users (households and industry), as distinct from wholesale or feed-in tariffs; in Vietnam it is filed by EVN on a cost basis for government approval rather than floating on the market.
 
 **Energy sovereignty**: a state's control over the sources and prices of its energy supply; Vietnam's purchases of power from China and Laos and its reliance on coal imports reveal its relative vulnerability under regional interconnection.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "越南11月1日起下调零售电价2% 减轻民生与企业负担".*

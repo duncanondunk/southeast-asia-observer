@@ -37,11 +37,11 @@ DTEC 入局，理论上能稀释这种依赖。两座厂总好过一座。然而
 还有一则更安静的启示留给区域里的小国：在两个大国之间，保持「不可或缺」的奖赏，往往是被两股力量同时拉扯。
 
 ## 延伸阅读
-- **离子吸附型黏土稀土（ionic clay）**：一种吸附于黏土之上的稀土矿类型，开采成本低于硬岩矿，且常富含制造高性能磁铁与先进装备所需的中重稀土。
-- **莱纳斯公司（Lynas）**：澳大利亚企业，在彭亨州关丹运营中国境外唯一大型稀土精炼厂，是马来西亚长期依赖的单一海外精炼节点，也是 DTEC 入局意欲补足或竞争的标杆。
-- **关键矿产协定（美马）**：特朗普与安华签署的协议，DTEC 名列其中，将双边供应链「去中国化」合作制度化。
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "美企拟在马国兴建两座提炼厂 降低对中国稀土供应的依赖".*
+*话题参考：联合早报（zaobao.com.sg）东南亚新闻《美企拟在马国兴建两座提炼厂 降低对中国稀土供应的依赖》（2026-10-30）。*
+**离子吸附型黏土稀土（ionic clay）**：一种吸附于黏土之上的稀土矿类型，开采成本低于硬岩矿，且常富含制造高性能磁铁与先进装备所需的中重稀土。
+**莱纳斯公司（Lynas）**：澳大利亚企业，在彭亨州关丹运营中国境外唯一大型稀土精炼厂，是马来西亚长期依赖的单一海外精炼节点，也是 DTEC 入局意欲补足或竞争的标杆。
+**关键矿产协定（美马）**：特朗普与安华签署的协议，DTEC 名列其中，将双边供应链「去中国化」合作制度化。
 
 ===EN===
 
@@ -91,8 +91,8 @@ There is also a quieter lesson for the region's smaller states: between two supe
 
 ## Further reading
 
-- **Ionic-clay rare earths**: A clay-adsorbed deposit type, cheaper to extract than hard-rock ore and often richer in the heavy rare earths critical for high-performance magnets and advanced defence technology.
-- **Lynas Corporation**: The Australian firm operating the only major rare earth refinery outside China, in Kuantan, Malaysia — the benchmark DTEC's entry is meant to complement or compete with.
-- **US–Malaysia Critical Minerals Agreement**: The Trump–Anwar accord under which DTEC is listed, formalising bilateral cooperation to diversify supply chains away from China.
-
 *Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "美企拟在马国兴建两座提炼厂 降低对中国稀土供应的依赖".*
+
+**Ionic-clay rare earths**: A clay-adsorbed deposit type, cheaper to extract than hard-rock ore and often richer in the heavy rare earths critical for high-performance magnets and advanced defence technology.
+**Lynas Corporation**: The Australian firm operating the only major rare earth refinery outside China, in Kuantan, Malaysia — the benchmark DTEC's entry is meant to complement or compete with.
+**US–Malaysia Critical Minerals Agreement**: The Trump–Anwar accord under which DTEC is listed, formalising bilateral cooperation to diversify supply chains away from China.

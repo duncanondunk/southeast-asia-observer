@@ -46,7 +46,6 @@
 
 *话题参考：联合早报（zaobao.com）东南亚新闻——《美国印尼G20峰会前 达成七项总额34亿美元战略合作协议》。*
 
-
 ===EN===
 
 # Two Figures of US$3.4 Billion: Indonesia's Seven Memoranda in Miami
@@ -96,4 +95,3 @@ The Miami forum was a warm-up for the G20 summit. ANTARA reports that on the day
 **Downstreaming**: An industrial policy of processing raw materials at home into higher-value goods, intended to replace raw commodity exports with manufactured ones and to shorten the timeline for doing so.
 
 *Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "美国印尼G20峰会前 达成七项总额34亿美元战略合作协议"。*
-

@@ -48,7 +48,7 @@
 
 **东盟方式（ASEAN way）**：以协商、不干涉与共识为基础的区域决策习惯；其优势是降低对抗，代价是执行松散、容易被双边安排稀释。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Are economic ties with Beijing reshaping Indonesia's South China Sea playbook?".*
+*话题参考：南华早报（scmp.com）东南亚版"Are economic ties with Beijing reshaping Indonesia’s South China Sea playbook?"（2026-11-22）。*
 
 ===EN===
 

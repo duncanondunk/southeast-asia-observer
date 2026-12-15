@@ -46,9 +46,9 @@
 
 ## 延伸阅读
 
-- **汉语（Mandarin）**：现代标准汉语，是马来西亚华文教育的教学语言，也是本次马中大学生辩论赛的竞赛语言。
-- **孔子学院（Confucius Institute）**：由中外高校合作设立的语言文化推广机构；在马来西亚依托既有华文教育生态运作，与西方语境下的争议形象有所不同。
-- **马来西亚华文教育（Chinese education in Malaysia）**：从华文小学、独立中学到大专院校的中文教育体系，是东南亚（Southeast Asia）保存最完整的华语教育链条之一。
+**汉语（Mandarin）**：现代标准汉语，是马来西亚华文教育的教学语言，也是本次马中大学生辩论赛的竞赛语言。
+**孔子学院（Confucius Institute）**：由中外高校合作设立的语言文化推广机构；在马来西亚依托既有华文教育生态运作，与西方语境下的争议形象有所不同。
+**马来西亚华文教育（Chinese education in Malaysia）**：从华文小学、独立中学到大专院校的中文教育体系，是东南亚（Southeast Asia）保存最完整的华语教育链条之一。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——「第四届马中大学生汉语辩论赛落幕」。*
 
@@ -102,8 +102,8 @@ Language was never a one-way output pipe. When the youth of two countries clash 
 
 ## Further reading
 
-- **Mandarin (Hanyu)**: Modern Standard Chinese, the language of instruction in Malaysia's Chinese-medium education and the competitive language of this Malaysia–China student debate.
-- **Confucius Institute**: A language-and-culture promotion body jointly run by Chinese and foreign universities; in Malaysia it operates atop an existing Chinese-education ecosystem, differing from its contested image in the West.
-- **Chinese education in Malaysia**: A Chinese-medium education chain — from vernacular primary schools and independent secondary schools to tertiary programmes — among the most complete in Southeast Asia.
+**Mandarin (Hanyu)**: Modern Standard Chinese, the language of instruction in Malaysia's Chinese-medium education and the competitive language of this Malaysia–China student debate.
+**Confucius Institute**: A language-and-culture promotion body jointly run by Chinese and foreign universities; in Malaysia it operates atop an existing Chinese-education ecosystem, differing from its contested image in the West.
+**Chinese education in Malaysia**: A Chinese-medium education chain — from vernacular primary schools and independent secondary schools to tertiary programmes — among the most complete in Southeast Asia.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "第四届马中大学生汉语辩论赛落幕".*

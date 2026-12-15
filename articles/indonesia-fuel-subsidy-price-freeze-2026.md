@@ -78,7 +78,7 @@
 
 **财政赤字上限（Fiscal Deficit Ceiling）**：法律规定政府年度收支缺口占国内生产总值的最大比例，印尼现行上限为3%，是评估补贴扩张能否持续的重要约束。
 
-*Topic reference: "Nikkei Asia" (asia.nikkei.com) Southeast Asia — "Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy".*
+*话题参考：日经亚洲（s.nikkei.com）东南亚板块"Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy"（2026-11-27）。*
 
 ===EN===
 

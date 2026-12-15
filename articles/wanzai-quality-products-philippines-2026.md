@@ -36,6 +36,8 @@
 
 **江西总商会（Jiangxi Chambers Abroad）**：以地缘为纽带的海外赣籍商人组织，在东盟多国设点，既是同乡互助平台，也日益成为县域产品出海的落地渠道。
 
+*话题参考：中国侨网（chinaqw.com）一周热点《“侨见万载 优品出海”活动走进菲律宾》（2026-11-11）。*
+
 ===EN===
 
 # From a Jiangxi County to Manila's Shelves: How the Diaspora Became an Export Channel

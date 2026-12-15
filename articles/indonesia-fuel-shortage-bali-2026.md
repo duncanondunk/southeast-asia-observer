@@ -40,7 +40,7 @@
 **Pertalite**：印尼国家石油公司（Pertamina）旗下的90号研究法辛烷值补贴汽油，售价被政府锁定，是本次套利与抢购的核心标的。
 **东盟能源安全（ASEAN energy security）**：东南亚国家普遍面临的能源自给与进口依赖张力，印尼“油荒”是区域能源脆弱性的一个缩影。
 
-*Topic reference: “Nikkei Asia” (asia.nikkei.com) Southeast Asia — “Indonesia fuel shortages spread to Bali, other regions as prices climb”.*
+*话题参考：日经亚洲（asia.nikkei.com）东南亚板块"Indonesia fuel shortages spread to Bali, other regions as prices climb"（2026-10-22）。*
 
 ===EN===
 

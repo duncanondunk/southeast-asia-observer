@@ -30,12 +30,13 @@
 
 马来西亚的工资困局并非孤例。整个东南亚（Southeast Asia）在2000年代依靠充裕廉价劳力换来的轻松增长，正走到尽头；越南（Vietnam）、泰国（Thailand）、印尼（Indonesia）各自面对同一陷阱的变体。马来西亚案例的启示在于，它隔壁就摆着一个看得见的替代选项——半小时车程外的高薪城邦，正实时抽走它的人才。2027年的工资改革只是首付，不是解药。只要马来西亚企业仍靠「谁付最低令吉」而非「谁拼技能与生产率」来竞争，长堤上的通勤就不会停，而国家恰恰在最需要人才的时候，把最好的人持续输出境外。
 
-*话题参考：「联合早报」（zaobao.com）东南亚新闻——「佐哈里：暴利企业拒付合理起薪 待遇悬殊促使马国人赴新打工」。*
 
 ## 延伸阅读
-- **最低工资（马来西亚）**：2027年「昌明预算案」将法定底线由每月1700令吉上调至2000令吉，是2022年以来首次大幅调升。
-- **长堤通勤**：新马之间的兀兰—新山关口每日运送约10万名马来西亚籍跨境务工者，是全球最繁忙的陆路边境之一。
-- **人才回流（马来西亚）**：本站此前亦关注吉隆坡以回流计划逆转人才外流的艰难努力。
+
+*话题参考：「联合早报」（zaobao.com）东南亚新闻——「佐哈里：暴利企业拒付合理起薪 待遇悬殊促使马国人赴新打工」。*
+**最低工资（马来西亚）**：2027年「昌明预算案」将法定底线由每月1700令吉上调至2000令吉，是2022年以来首次大幅调升。
+**长堤通勤**：新马之间的兀兰—新山关口每日运送约10万名马来西亚籍跨境务工者，是全球最繁忙的陆路边境之一。
+**人才回流（马来西亚）**：本站此前亦关注吉隆坡以回流计划逆转人才外流的艰难努力。
 
 ===EN===
 
@@ -71,9 +72,10 @@ The budget documents the root cause plainly — Malaysia's labour compensation s
 
 Malaysia's wage squeeze is not unique. Across Southeast Asia, the easy growth of the 2000s — built on abundant, cheap labour — is running out. Vietnam, Thailand and Indonesia face their own versions of the same trap. What makes Malaysia's case instructive is the visible alternative next door: a high-wage city-state a bridge away, draining talent in real time. The 2027 wage reforms are a down payment, not a cure. Until Malaysian firms compete on skills and productivity rather than on who can pay the lowest ringgit, the causeway commute will keep humming — and the country will keep exporting its best workers at the exact moment it needs them most.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "佐哈里：暴利企业拒付合理起薪 待遇悬殊促使马国人赴新打工".*
 
 ## Further reading
-- **Minimum Wage (Malaysia)**: The statutory floor revised in the 2027 Madani Budget from 1,700 to 2,000 ringgit a month, the first major hike since 2022.
-- **Causeway commute**: The Johor–Singapore link carries roughly 100,000 Malaysian workers daily, among the busiest land borders in the world.
-- **Talent Repatriation (Malaysia)**: Earlier coverage of Kuala Lumpur's struggle to reverse brain drain through returnee programmes.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "佐哈里：暴利企业拒付合理起薪 待遇悬殊促使马国人赴新打工".*
+**Minimum Wage (Malaysia)**: The statutory floor revised in the 2027 Madani Budget from 1,700 to 2,000 ringgit a month, the first major hike since 2022.
+**Causeway commute**: The Johor–Singapore link carries roughly 100,000 Malaysian workers daily, among the busiest land borders in the world.
+**Talent Repatriation (Malaysia)**: Earlier coverage of Kuala Lumpur's struggle to reverse brain drain through returnee programmes.

@@ -36,9 +36,9 @@
 
 ## 延伸阅读
 
-- **友岸外包（Friend-shoring）**：把供应链迁往政治友好国家的做法，由华盛顿倡导，意在降低对华战略依赖。
-- **吕宋经济走廊（Luzon Economic Corridor）**：2023年启动的美日菲基础设施与产业倡议，串接苏比克、克拉克、马尼拉与八打雁。
-- **中国+1战略（China+1 strategy）**：企业在华之外增设产能、而非整体退出的多元化路径，保留对中国供应链的接入。
+**友岸外包（Friend-shoring）**：把供应链迁往政治友好国家的做法，由华盛顿倡导，意在降低对华战略依赖。
+**吕宋经济走廊（Luzon Economic Corridor）**：2023年启动的美日菲基础设施与产业倡议，串接苏比克、克拉克、马尼拉与八打雁。
+**中国+1战略（China+1 strategy）**：企业在华之外增设产能、而非整体退出的多元化路径，保留对中国供应链的接入。
 
 *话题参考：「南华早报（South China Morning Post）」(scmp.com) 东南亚 —「Philippines' 'China-free' manufacturing strategy is a high-risk bet」。*
 
@@ -82,8 +82,8 @@ The realistic conclusion is uncomfortable for both camps. A "China-free" manufac
 
 ## Further reading
 
-- **Friend-shoring (友岸外包)**: The practice of relocating supply chains to politically aligned countries, championed by Washington as a way to reduce strategic dependence on China.
-- **Luzon Economic Corridor (吕宋经济走廊)**: A U.S.–Japan–Philippines infrastructure and industry initiative launched in 2023, linking Subic, Clark, Manila and Batangas.
-- **China+1 strategy (中国+1战略)**: A diversification approach in which firms add production outside China rather than exiting it entirely, preserving access to Chinese supply chains.
+**Friend-shoring (友岸外包)**: The practice of relocating supply chains to politically aligned countries, championed by Washington as a way to reduce strategic dependence on China.
+**Luzon Economic Corridor (吕宋经济走廊)**: A U.S.–Japan–Philippines infrastructure and industry initiative launched in 2023, linking Subic, Clark, Manila and Batangas.
+**China+1 strategy (中国+1战略)**: A diversification approach in which firms add production outside China rather than exiting it entirely, preserving access to Chinese supply chains.
 
 *Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Philippines' 'China-free' manufacturing strategy is a high-risk bet".*

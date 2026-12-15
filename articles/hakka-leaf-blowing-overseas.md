@@ -22,12 +22,13 @@
 
 跳出一场比赛，民间技艺的“出海”远不止于表演本身。当一片榕树叶在首尔响起，它承载的是中华文化以自身语汇与世界对话的尝试。对海外华侨华人（overseas Chinese）社群而言，这类乡土艺术既是连接原乡的情感纽带，也是在不同社会中自我表述的文化资本。一片绿叶，由此成为文化软实力（cultural soft power）中一个微小却真切的注脚。
 
-*话题参考：中国侨网/中国新闻社《（八闽千姿）千年树叶吹奏技艺出海 福建客家乡音吹响国际舞台》（2026-08-14）。*
 
 ## 延伸阅读
 **客家（Hakka）**：中国汉族的重要民系之一，历史上因迁徙形成以粤东、闽西、赣南为中心，并广泛分布于东南亚的离散族群。
 **非物质文化遗产（Intangible cultural heritage）**：以口头传统、表演艺术、手工技艺等为代表、靠代际传承维系的文化实践，需主动保护以免断层。
 **草笛（Leaf flute / grass flute）**：树叶吹奏在日韩等地的别称，说明该技艺曾作为东亚共有的民间音乐传统向外传播。
+
+*话题参考：中国侨网/中国新闻社《（八闽千姿）千年树叶吹奏技艺出海 福建客家乡音吹响国际舞台》（2026-08-14）。*
 
 ===EN===
 
@@ -55,9 +56,10 @@ Tellingly, Qiu observed that leaf-playing in Japan and Korea faces the same trou
 
 Beyond a single competition, the overseas journey of folk art is far more than performance. When a banyan leaf sounds in Seoul, it carries an attempt by Chinese culture to converse with the world in its own idiom. For overseas Chinese communities, such vernacular art is both an emotional bond with the ancestral homeland and cultural capital for self-representation in host societies. A single leaf thus becomes a small but telling instrument of cultural soft power.
 
-*Topic reference: China Qiao Wang / China News Service — "(Bamin Qianzi) Millennia-old leaf-playing art goes overseas: Fujian Hakka village tunes ring on the international stage" (2026-08-14).*
 
 ## Further reading
 **Hakka**: A major branch of the Han Chinese who, through historical migration, formed communities centred on eastern Guangdong, west Fujian and southern Jiangxi, with a wide diaspora across Southeast Asia.
 **Intangible cultural heritage**: Cultural practices — oral traditions, performing arts, craft skills — sustained through generational transmission and requiring active protection against rupture.
 **Grass flute (leaf flute)**: The name given to leaf-playing in Japan and Korea, evidence that the art once spread as a shared East Asian folk-music tradition.
+
+*Topic reference: China Qiao Wang / China News Service — "(Bamin Qianzi) Millennia-old leaf-playing art goes overseas: Fujian Hakka village tunes ring on the international stage" (2026-08-14).*

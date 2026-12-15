@@ -8,9 +8,9 @@
 
 上游中国境内称澜沧江，下游称湄公河。上游已建成的梯级水坝，对径流的调节能力，远超下游任何一国的工程。这构成了湄公河水权争端的物理基础。
 
-- **上游**：中国建有11座大型水电站，具备显著的季节性调蓄能力。
-- **中游**：老挝正大力推进“东南亚（Southeast Asia）电池”计划，湄公河干流上已规划数十座水电站。
-- **下游**：三角洲的越南，承受着盐渍化与沉降的双重压力。
+**上游**：中国建有11座大型水电站，具备显著的季节性调蓄能力。
+**中游**：老挝正大力推进“东南亚（Southeast Asia）电池”计划，湄公河干流上已规划数十座水电站。
+**下游**：三角洲的越南，承受着盐渍化与沉降的双重压力。
 
 ## 气候变暖：旱涝交替的底层推手
 
@@ -66,9 +66,9 @@ The Mekong rises on the Tibetan Plateau and flows through Myanmar, Laos, Thailan
 
 The upper reaches, in China, are called the Lancang; downstream, the Mekong. The cascade of dams built upstream can regulate runoff far more powerfully than any single downstream state's engineering. This is the physical foundation of the Mekong water-rights dispute.
 
-- **Upstream**: China has built 11 large hydropower stations with significant seasonal storage.
-- **Middle reaches**: Laos is pushing its "Battery of Southeast Asia" plan, with dozens of dams planned on the Mekong mainstream.
-- **Downstream**: Vietnam's delta bears the twin pressures of salinization and subsidence.
+**Upstream**: China has built 11 large hydropower stations with significant seasonal storage.
+**Middle reaches**: Laos is pushing its "Battery of Southeast Asia" plan, with dozens of dams planned on the Mekong mainstream.
+**Downstream**: Vietnam's delta bears the twin pressures of salinization and subsidence.
 
 ## Warming: The Underlying Driver of Drought-Flood Swings
 

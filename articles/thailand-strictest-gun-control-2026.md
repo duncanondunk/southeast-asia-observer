@@ -37,9 +37,9 @@
 泰国办得起人口普查、收得了税、管得住东南亚屈指可数的大型经济体，它有能力把枪数清楚。问题只在于：它想不想。因为“数清楚”是“管得住”的第一步——这正是三约那些空荡荡的货架真正在问的问题。
 
 ## 延伸阅读
-- **小型武器调查组织（Small Arms Survey）**：总部设于日内瓦的研究项目，对全球民间枪支持有量进行估算；其对泰国约1000万支、其中400万支无证的估计，构成多数泰国枪患报道的数据底座。
-- **泰国枪支政治（Gun Politics in Thailand）**：民间持枪合法但须严格许可，黑市枪支泛滥叠加屡次重大枪击案，使控枪成为反复出现却悬而未决的政策难题。
-- **阿努廷（Anutin Charnvirakul）**：泰国首相，疫情时期以卫生部长身份崭露头角，此番控枪整顿是其面临的首场重大国内安全考验。
+**小型武器调查组织（Small Arms Survey）**：总部设于日内瓦的研究项目，对全球民间枪支持有量进行估算；其对泰国约1000万支、其中400万支无证的估计，构成多数泰国枪患报道的数据底座。
+**泰国枪支政治（Gun Politics in Thailand）**：民间持枪合法但须严格许可，黑市枪支泛滥叠加屡次重大枪击案，使控枪成为反复出现却悬而未决的政策难题。
+**阿努廷（Anutin Charnvirakul）**：泰国首相，疫情时期以卫生部长身份崭露头角，此番控枪整顿是其面临的首场重大国内安全考验。
 
 *话题参考：联合早报（Lianhe Zaobao）（zaobao.com）东南亚新闻——"泰国历来最严控枪令，合法枪店叫苦"。*
 
@@ -84,8 +84,8 @@ Serious gun control in Thailand would begin with an honest census: registration 
 Thailand can run a national census, collect taxes and administer one of Southeast Asia's largest economies. It is perfectly capable of counting its guns. The only question is whether it wants to — because counting is the first step towards confronting. That is what the empty shelves of Samyot are really asking.
 
 ## Further reading
-- **Small Arms Survey**: A Geneva-based research project that estimates global civilian firearm holdings; its figures for Thailand — roughly ten million guns, four million unlicensed — underpin most reporting on Thai gun prevalence.
-- **Gun politics in Thailand**: Civilian gun ownership is legal but strictly licensed; pervasive black-market firearms and repeated mass shootings have made gun control a recurring yet unresolved policy issue.
-- **Anutin Charnvirakul**: Thailand's prime minister, who rose to national prominence as health minister during the pandemic; the gun crackdown is the first major domestic-security test of his tenure.
+**Small Arms Survey**: A Geneva-based research project that estimates global civilian firearm holdings; its figures for Thailand — roughly ten million guns, four million unlicensed — underpin most reporting on Thai gun prevalence.
+**Gun politics in Thailand**: Civilian gun ownership is legal but strictly licensed; pervasive black-market firearms and repeated mass shootings have made gun control a recurring yet unresolved policy issue.
+**Anutin Charnvirakul**: Thailand's prime minister, who rose to national prominence as health minister during the pandemic; the gun crackdown is the first major domestic-security test of his tenure.
 
 *Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "泰国历来最严控枪令，合法枪店叫苦".*

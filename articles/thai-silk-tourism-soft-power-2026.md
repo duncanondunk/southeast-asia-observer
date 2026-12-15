@@ -26,9 +26,9 @@
 
 ## 延伸阅读
 
-- **慕德米（Mudmee）**：泰东北特有的扎染丝织技艺，以复杂绑扎防染形成几何纹样，是手工泰丝区别于机织仿品的核心标识。
-- **泰籍华人（Thai-Chinese）**：泰国工商业与贸易网络长期由华裔主导，泰丝复兴所依托的出口与零售体系即其一例。
-- **诗丽吉王后（Queen Sirikit）**：泰国丝织业的现代赞助人，数十年来以王后丝织项目推动手工业与乡村发展绑定。
+**慕德米（Mudmee）**：泰东北特有的扎染丝织技艺，以复杂绑扎防染形成几何纹样，是手工泰丝区别于机织仿品的核心标识。
+**泰籍华人（Thai-Chinese）**：泰国工商业与贸易网络长期由华裔主导，泰丝复兴所依托的出口与零售体系即其一例。
+**诗丽吉王后（Queen Sirikit）**：泰国丝织业的现代赞助人，数十年来以王后丝织项目推动手工业与乡村发展绑定。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——「泰国泰丝吸引各国游客」。*
 
@@ -62,8 +62,8 @@ If Thailand wants its silk to outlast the next tourism cycle, it will have to so
 
 ## Further reading
 
-- **Mudmee**: the distinctive tie-dye silk technique of Thailand's northeast, whose complex resist patterns are the hallmark that separates hand-woven Thai silk from machine imitations.
-- **Thai-Chinese**: the ethnic-Chinese community that has long dominated Thai commerce and trade; the export and retail networks behind Thai silk's revival are a case in point.
-- **Queen Sirikit**: the modern patron of Thai sericulture, whose royal silk projects for decades bound handicraft to rural development.
+**Mudmee**: the distinctive tie-dye silk technique of Thailand's northeast, whose complex resist patterns are the hallmark that separates hand-woven Thai silk from machine imitations.
+**Thai-Chinese**: the ethnic-Chinese community that has long dominated Thai commerce and trade; the export and retail networks behind Thai silk's revival are a case in point.
+**Queen Sirikit**: the modern patron of Thai sericulture, whose royal silk projects for decades bound handicraft to rural development.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "泰国泰丝吸引各国游客".*

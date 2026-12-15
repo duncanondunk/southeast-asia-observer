@@ -40,7 +40,6 @@
 
 华侨华人已经完成了最难的部分：他们把武术种进异国的土壤，并让它活过了数十年。真正悬而未决的问题是，下一章——奥运化、制度化、游戏化的武术——还能否保住它当初值得被输出的那些东西。
 
-*话题参考：「中国侨网」（chinaqw.com）一周热点——「华侨华人推动武术海外落地开花」。*
 
 ## 延伸阅读
 
@@ -49,6 +48,8 @@
 **禅武合一（Chan-wu he yi）**：少林「以智慧引导招式、禅修与武术统一」的核心理念。
 
 **马来西亚华文教育体系（Malaysian Chinese education system）**：由华人社区自主维系的中文学校网络，数代之间守住了语言与文化传承。
+
+*话题参考：「中国侨网」（chinaqw.com）一周热点——「华侨华人推动武术海外落地开花」。*
 
 ===EN===
 
@@ -94,7 +95,6 @@ None of this is settled. The reliance on charismatic individual masters is itsel
 
 The overseas Chinese have done the hard part: they planted wushu in foreign soil and kept it alive for decades. The open question is whether the next chapter — Olympic, institutionalised, gamified — can hold on to what made it worth exporting in the first place.
 
-*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "华侨华人推动武术海外落地开花".*
 
 ## Further reading
 
@@ -103,3 +103,5 @@ The overseas Chinese have done the hard part: they planted wushu in foreign soil
 **Chan-wu he yi (禅武合一)**: the Shaolin principle of unifying meditation and martial practice — wisdom guiding technique.
 
 **Malaysian Chinese education system**: a community-run network of Chinese-medium schools that has sustained Chinese-language and cultural transmission across generations in Malaysia.
+
+*Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "华侨华人推动武术海外落地开花".*

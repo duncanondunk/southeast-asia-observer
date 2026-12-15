@@ -22,13 +22,14 @@
 
 中国驻马来西亚大使在致辞中提醒，须警惕美化侵略、复活军国主义的图谋，各国应携手维护二战胜利成果。但对许多到场家庭而言，公祭的意义更朴素：把祖辈“舍生忘死”四个字，原样交到下一代手里。当白菊被一阵细雨打湿，碑前的年轻人低头默哀——这条连接故土与散居者的线，并未因年代久远而断。
 
-*话题参考：中国侨网 / 中国新闻网《2026年纪念南侨机工公祭典礼在吉隆坡举办》（2026年7月5日）；中新社吉隆坡电《吉隆坡广东义山公祭 缅怀南侨机工爱国往事》（2026年8月17日）。*
 
 ## 延伸阅读
 
 **南侨机工（Nanyang Mechanics）**：抗战时期响应陈嘉庚号召、从南洋赴华抢运军需的华侨青年群体，逾3200人参与，逾千人殉职。
 **隆雪华堂（Kuala Lumpur and Selangor Chinese Assembly Hall）**：吉隆坡暨雪兰莪中华大会堂，近年南侨机工公祭的主要主办方。
 **滇缅公路（Burma Road）**：连接云南与缅甸的抗战物资生命线，以险峻与高伤亡著称，被称为“死亡公路”。
+
+*话题参考：中国侨网 / 中国新闻网《2026年纪念南侨机工公祭典礼在吉隆坡举办》（2026年7月5日）；中新社吉隆坡电《吉隆坡广东义山公祭 缅怀南侨机工爱国往事》（2026年8月17日）。*
 
 ===EN===
 
@@ -56,10 +57,11 @@ The most moving moment came on 15 August. Minister in the Prime Minister's Depar
 
 China's ambassador to Malaysia warned against any attempt to glorify aggression or revive militarism, urging all nations to defend the postwar order. But for many families present, the meaning was simpler: to pass the words "risk life and limb" from one generation to the next, intact. As a light rain dampened the chrysanthemums, young people bowed their heads — the thread linking homeland and diaspora unbroken by the years.
 
-*Topic reference: China Qiaowang / China News Service, "2026 Memorial Ceremony for the Nanyang Mechanics Held in Kuala Lumpur" (5 July 2026); China News Service Kuala Lumpur, "Kwong Tong Cemetery Memorial Honours the Nanyang Mechanics" (17 Aug 2026).*
 
 ## Further reading
 
 **Nanyang Jigong (南侨机工)**: The overseas Chinese youth who answered Tan Kah Kee's 1939 call to haul supplies in China; over 3,200 joined and more than 1,000 perished.
 **KLSCAH (隆雪华堂)**: The Kuala Lumpur and Selangor Chinese Assembly Hall, lead organiser of the revived memorial since 2021.
 **Burma Road (滇缅公路)**: The Yunnan–Burma supply line of the war, notorious for its peril and casualties, the "Road of Death."
+
+*Topic reference: China Qiaowang / China News Service, "2026 Memorial Ceremony for the Nanyang Mechanics Held in Kuala Lumpur" (5 July 2026); China News Service Kuala Lumpur, "Kwong Tong Cemetery Memorial Honours the Nanyang Mechanics" (17 Aug 2026).*

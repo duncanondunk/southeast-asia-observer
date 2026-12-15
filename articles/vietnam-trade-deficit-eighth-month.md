@@ -22,13 +22,14 @@
 
 把逆差看作“工业化的过路费”有其道理：设备还在运、厂子还在盖，产能尚未完全释放。但坡有多陡、风向变不变，是另一回事。越南若想从“接收方”变为真正的“承接方”，需要的不是更多组装线，而是把配套做起来、把效率提上去。否则，今天的热建厂，明天或许就成了难收的账。
 
-*话题参考：联合早报（zaobao.com）《越南连续第八个月出现贸易逆差》（2026年8月4日）；越南统计局 2026年前七个月进出口数据。*
 
 ## 延伸阅读
 
 **贸易逆差（Trade Deficit）**：进口额大于出口额的差额；持续逆差可能施压本币与外汇储备。
 **301调查（Section 301 Investigation）**：美国依据《1974年贸易法》第301条对他国贸易行为发起的调查与制裁工具。
 **PMI（采购经理人指数）**：衡量制造业景气的前瞻指标，高于50通常代表扩张。
+
+*话题参考：联合早报（zaobao.com）《越南连续第八个月出现贸易逆差》（2026年8月4日）；越南统计局 2026年前七个月进出口数据。*
 
 ===EN===
 
@@ -56,10 +57,11 @@ A persistent deficit pressures the dong and foreign-exchange reserves. In seven 
 
 Seeing the deficit as the "toll of industrialisation" has merit: equipment is still arriving and plants still rising, capacity not yet fully released. But how steep the slope is, and whether the wind shifts, is another matter. If Vietnam is to move from "recipient" to true "taker," it needs not more assembly lines but stronger local supply chains and higher efficiency. Otherwise, today's construction fervour may become tomorrow's unrecoverable bill.
 
-*Topic reference: Lianhe Zaobao (zaobao.com), "Vietnam Records Trade Deficit for Eighth Consecutive Month" (4 Aug 2026); General Statistics Office of Vietnam, Jan–Jul 2026 external trade data.*
 
 ## Further reading
 
 **Trade Deficit (贸易逆差)**: The gap when imports exceed exports; a sustained deficit can pressure a currency and reserves.
 **Section 301 Investigation (301 调查)**: A US trade tool under the 1974 Trade Act to investigate and sanction foreign trade practices.
 **PMI (采购经理人指数)**: A forward-looking gauge of manufacturing health; above 50 usually signals expansion.
+
+*Topic reference: Lianhe Zaobao (zaobao.com), "Vietnam Records Trade Deficit for Eighth Consecutive Month" (4 Aug 2026); General Statistics Office of Vietnam, Jan–Jul 2026 external trade data.*

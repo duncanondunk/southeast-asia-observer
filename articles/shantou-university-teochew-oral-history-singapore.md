@@ -28,12 +28,13 @@
 
 对东南亚观察者而言，潮籍社群的案例具有普遍启示：海外华人的在地化从来不是“同化”的单向过程，而是在保持文化与融入社会之间反复协商的结果。汕头大学的这场“听故事”，本质上是在为一段仍在生长的历史，提前留下可被检索的注脚。
 
-*话题参考：中国侨网（chinaqw.com）“汕头大学赴新加坡开展潮籍杰出华侨华人口述史采集”（2026-08-12）。*
 
 ## 延伸阅读
 **口述史（Oral history）**：通过录音访谈系统记录亲历者记忆的研究方法，弥补文献对个体经验与情感维度的缺失。
 **宗乡会馆（Clan and locality association）**：东南亚华人以方言群或原乡地缘为纽带的自助组织，兼具互助、文化传承与政治代表功能。
 **潮籍社群（Teochew diaspora）**：源自中国广东潮汕地区的海外移民群体，在新加坡、泰国（Thailand）、马来西亚（Malaysia）等地形成密集而具影响力的商贸网络。
+
+*话题参考：中国侨网（chinaqw.com）“汕头大学赴新加坡开展潮籍杰出华侨华人口述史采集”（2026-08-12）。*
 
 ===EN===
 
@@ -67,9 +68,10 @@ Seen from a longer horizon, the project's value exceeds a single survey. As lead
 
 For Southeast Asia watchers, the Teochew case carries a general lesson: the localisation of overseas Chinese was never a one-way "assimilation," but a repeated negotiation between preserving culture and embedding in society. Shantou University's "story-listening" is, in essence, leaving retrievable footnotes for a history still being written.
 
-*Topic reference: "China Qiao Wang" (chinaqw.com) — "Shantou University conducts oral history collection of prominent Teochew overseas Chinese in Singapore" (2026-08-12).*
 
 ## Further reading
 **Oral history**: A research method that systematically records interviewees' memories via recorded conversation, filling the gap left by documents on individual experience and emotion.
 **Clan and locality association**: Southeast Asian Chinese self-help organisations bonded by dialect group or ancestral homeland, combining mutual aid, cultural transmission, and political representation.
 **Teochew diaspora**: The overseas migrant group originating from China's Teochew region in Guangdong, forming dense, influential business networks in Singapore, Thailand, Malaysia and beyond.
+
+*Topic reference: "China Qiao Wang" (chinaqw.com) — "Shantou University conducts oral history collection of prominent Teochew overseas Chinese in Singapore" (2026-08-12).*

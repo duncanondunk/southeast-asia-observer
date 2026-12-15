@@ -44,7 +44,7 @@
 
 **公地悲剧（Tragedy of the commons）**：个体各自追求短期利益、导致共享资源退化的经典困境，跨境烟霾与泥炭地治理都是现实案例。
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "Singapore eyes regional haze control centre in Indonesia as Asean chair".*
+*话题参考：南华早报（scmp.com）东南亚版"Singapore eyes regional haze control centre in Indonesia as Asean chair"（2026-11-03）。*
 
 ===EN===
 

@@ -140,7 +140,7 @@ RM2 is a down payment, not a receipt. Southeast Asian travellers are willing to 
 
 ## Further reading
 
-**Carbon offsetting（碳抵消）**: Buying certified emission reductions to compensate for emissions that are hard to cut on site; integrity depends on additionality, verification standards and avoiding double counting, and it is not the same as reducing emissions at source.
+**Carbon offsetting** (carbon offsetting): Buying certified emission reductions to compensate for emissions that are hard to cut on site; integrity depends on additionality, verification standards and avoiding double counting, and it is not the same as reducing emissions at source.
 
 **CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation)**: ICAO's first global market-based mechanism for international aviation, requiring offsets for emissions growth above a 2019-based benchmark adjusted by a sector growth factor; mandatory from 2027.
 

@@ -18,13 +18,14 @@
 
 对泰国政府而言，泰南是一道长期两难题：强硬镇压易激化对立，怀柔纾困又难断暴力根脉。历届政府都试图以经济发展、双语教育与地方自治换取安宁，但成效有限。当前泰国政局正处于转型与重组期，边陲的稳定更易被内外势力视作可资利用的杠杆。三府一夜骚乱提醒曼谷：在把目光投向大国博弈与区域经济之前，先要稳住自己南端那道始终未愈的伤口。
 
-*话题参考：联合早报（zaobao.com）东南亚新闻“泰南三府发生一连串骚乱事件 当局实施宵禁管控局势”。*
 
 ## 延伸阅读
 
 **泰南三府（Southern Thailand Provinces）**：那拉提瓦、也拉、北大年三府及宋卡部分地区，聚居马来裔穆斯林，长期存在与泰国主体社会的张力。
 **分离主义（Separatism）**：泰南叛乱（insurgency）源于历史、宗教与族群张力，近年以低烈度纵火、爆炸等象征性袭击为主。
 **宵禁（Curfew）**：当局在骚乱后常用的临时管控手段，通过限时禁足压缩袭击者活动窗口、恢复地方秩序。
+
+*话题参考：联合早报（zaobao.com）东南亚新闻“泰南三府发生一连串骚乱事件 当局实施宵禁管控局势”。*
 
 ===EN===
 
@@ -48,10 +49,11 @@ The three southern provinces (Narathiwat, Yala, Pattani, plus parts of Songkhla)
 
 For any Thai government, the South is a long-standing dilemma: hard repression risks inflaming grievances, while conciliation struggles to cut violence at the root. Successive administrations have tried economic development, bilingual education and local autonomy in exchange for calm, with limited results. As Thai politics undergoes transition and realignment, border stability is more easily treated as a lever by internal and external actors. One night of unrest in three provinces tells Bangkok: before gazing at great-power rivalry and regional economy, secure first the unhealed wound at your own southern tip.
 
-*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Unrest Across Three Southern Thailand Provinces Prompts Curfew to Control the Situation."*
 
 ## Further reading
 
 **Southern Thailand Provinces**: Narathiwat, Yala and Pattani, plus parts of Songkhla, are home mainly to ethnic Malay Muslims and long carry tension with Thailand's majority society.
 **Separatism**: the southern insurgency stems from historical, religious and ethnic strain; recent years have favoured low-intensity arson, bombs and symbolic attacks.
 **Curfew**: a standard temporary control after unrest, using timed confinement to shrink attackers' window and restore local order.
+
+*Topic reference: "Lianhe Zaobao" (zaobao.com) Southeast Asia news — "Unrest Across Three Southern Thailand Provinces Prompts Curfew to Control the Situation."*

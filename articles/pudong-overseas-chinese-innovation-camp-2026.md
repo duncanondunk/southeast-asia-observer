@@ -72,10 +72,11 @@ The remarks of participant representative Wang Lei, executive director of Ningbo
 
 Forty-two people, three days, 26%, 21%, 80% — the numbers are not large in themselves, but the structure behind them is template-worthy. Pudong is using a "small but precise" camp to re-shape overseas-Chinese work from a "wide-net" model into a "point-of-breakthrough" one: graduate-level education filters out non-target groups, international experience filters out domestically substitutable talent, and hard-tech confines the cohort to directions that can plug into Zhangjiang's supply chain. At a moment when traditional hospitality-style overseas-Chinese work can no longer easily prove its indispensability in regional industrial competition, this kind of "precise, productised, long-term" transformation is, in effect, the same question every local diaspora-affairs office is now being asked to answer. More than that, Pudong's real wager is to re-encode "diaspora Chinese" from a cultural identity into an industrial interface that can be audited, compared, and followed by capital — a wager whose template value may well outlast any single project landing.
 
-*Topic reference: "China Qiaowang" (chinaqw.com) — "Shanghai Pudong hosts overseas Chinese innovation camp, nearly 30% of participants focused on AI."*
 
 ## Further reading
 
 **Xinqiao (New-Generation Overseas Chinese)**: refers to students, researchers, and high-skill migrants who went abroad after reform and opening-up, and to overseas Chinese who have completed their professional accumulation abroad; distinguished from the "old diaspora" tied to traditional hometown associations, and now the principal client group of local diaspora work in China.
 **Mentor Pairing for Entrepreneurs**: the camp's companion scheme, in which each participant is matched with one entrepreneurship mentor and one talent-services officer, intended to convert a one-off event into an accountable, long-running service relationship.
 **Zhangjiang Science City**: a core innovation cluster in Pudong, Shanghai, and one of the densest concentrations in China of integrated circuits, biomedicine, and AI; the camp is deliberately embedded within it, signalling that diaspora work has been formally tied to Zhangjiang's industrial chain.
+
+*Topic reference: "China Qiaowang" (chinaqw.com) — "Shanghai Pudong hosts overseas Chinese innovation camp, nearly 30% of participants focused on AI."*

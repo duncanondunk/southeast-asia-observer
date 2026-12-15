@@ -22,7 +22,6 @@
 
 这当然不值得恐慌，技术乐观派的回击——旧岗位消失后新岗位终会出现——在长期看也并非全错。但「长期」恰恰是这一代东南亚年轻人今年无福消受的奢侈。有用的回应不是否认，而是设计：把人工智能当作一个需要管理的劳动力事件、而不是一个值得庆祝的生产力礼物来对待。新加坡的应对——补贴实习、砸下10亿新元（约54亿元人民币）的技能提升计划——算是个开头；但更难的那道题是教育：那些仍在批量生产「错误技能」的课程体系，必须来一次坦诚清算。东南亚最大的优势从来都是人。如果自动化瞄准的正是那一级「入场台阶」，保护它就不是煽情，而正是增长故事本身的核心。
 
-*话题参考：「南华早报」《South China Morning Post》(scmp.com) 东南亚 — 「‘I'm terrified’: AI comes for Southeast Asia's graduate jobs」。*
 
 ## 延伸阅读
 
@@ -31,6 +30,8 @@
 **职场两极化（Job polarization）**：自动化倾向于掏空中低技能常规岗位、同时保留体力与高度创造性岗位的现象；本轮冲击正是它的东南亚版本。
 
 **劳动力吸纳（Labour force absorption）**：经济体将新增求职者转化为在业劳动者的能力——正是当下被人工智能压缩的那项指标。
+
+*话题参考：「南华早报」《South China Morning Post》(scmp.com) 东南亚 — 「‘I'm terrified’: AI comes for Southeast Asia's graduate jobs」。*
 
 ===EN===
 
@@ -58,7 +59,6 @@ The deeper anxiety is about price. For a Filipino or Indonesian family that sink
 
 None of this warrants panic, and the tech-optimist rebuttal — new jobs appear as old ones vanish — is not wrong in the long run. But "in the long run" is a luxury the region's young cannot afford this year. The useful response is design, not denial: treat AI as a labour-market event to be managed, not merely a productivity gift to celebrate. Singapore's answer — subsidised internships and a S$1 billion (about US$760 million) upskilling push — is a start, but the harder work is educational: curricula that still mass-produce the wrong skills need a frank reckoning. Southeast Asia's advantage has always been its people. If automation targets the entry rung, protecting it is not sentimentality; it is the core of the growth story itself.
 
-*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "‘I'm terrified’: AI comes for Southeast Asia's graduate jobs".*
 
 ## Further reading
 
@@ -67,3 +67,5 @@ None of this warrants panic, and the tech-optimist rebuttal — new jobs appear 
 **Job polarisation**: the tendency of automation to hollow out mid- and low-skill routine jobs while sparing both manual and highly creative roles.
 
 **Labour-force absorption**: an economy's capacity to turn new entrants into employed workers — the metric now under pressure.
+
+*Topic reference: "South China Morning Post" (scmp.com) Southeast Asia — "‘I'm terrified’: AI comes for Southeast Asia's graduate jobs".*

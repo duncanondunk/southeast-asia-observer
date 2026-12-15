@@ -32,9 +32,9 @@
 
 ## 延伸阅读
 
-- **九皇斋节（Nine Emperor Gods Festival）**：农历九月举行的连续九天节庆，是泰国、马来西亚、新加坡闽南裔社群的共同信仰实践；在普吉又称素食节，以白衣斋戒为标志。
-- **福建移民（Hokkien diaspora）**：自闽南下南洋的移民群体，构成海岛东南亚华人社会的中坚，携带闽南语、庙宇与饮食文化在侨居地落地生根。
-- **文化旅游（Cultural tourism）**：以体验目的地活态文化与遗产为动机的旅行方式，日益被各国旅游部门用作成熟海岛目的地的差异化抓手。
+**九皇斋节（Nine Emperor Gods Festival）**：农历九月举行的连续九天节庆，是泰国、马来西亚、新加坡闽南裔社群的共同信仰实践；在普吉又称素食节，以白衣斋戒为标志。
+**福建移民（Hokkien diaspora）**：自闽南下南洋的移民群体，构成海岛东南亚华人社会的中坚，携带闽南语、庙宇与饮食文化在侨居地落地生根。
+**文化旅游（Cultural tourism）**：以体验目的地活态文化与遗产为动机的旅行方式，日益被各国旅游部门用作成熟海岛目的地的差异化抓手。
 
 *话题参考：中国侨网（China Qiao Wang）（chinaqw.com）一周热点——「泰国普吉九皇斋节：传统华人文化融入当地旅游体验」。*
 
@@ -74,8 +74,8 @@ For overseas Chinese communities across Southeast Asia, the lesson cuts both way
 
 ## Further reading
 
-- **Nine Emperor Gods Festival (九皇斋节)**: A nine-day festival in the ninth lunar month, shared by Hokkien-descended communities in Thailand, Malaysia and Singapore; in Phuket it is known as the Vegetarian Festival, marked by white garments and meat-free diets.
-- **Hokkien diaspora (福建移民)**: Migrants from southern Fujian who formed the backbone of Chinese communities in maritime Southeast Asia, carrying the Minnan language, temples and cuisine to their new homes.
-- **Cultural tourism (文化旅游)**: Travel motivated by experiencing a destination's living culture and heritage, increasingly used by national tourism bodies to differentiate mature beach destinations.
+**Nine Emperor Gods Festival (九皇斋节)**: A nine-day festival in the ninth lunar month, shared by Hokkien-descended communities in Thailand, Malaysia and Singapore; in Phuket it is known as the Vegetarian Festival, marked by white garments and meat-free diets.
+**Hokkien diaspora (福建移民)**: Migrants from southern Fujian who formed the backbone of Chinese communities in maritime Southeast Asia, carrying the Minnan language, temples and cuisine to their new homes.
+**Cultural tourism (文化旅游)**: Travel motivated by experiencing a destination's living culture and heritage, increasingly used by national tourism bodies to differentiate mature beach destinations.
 
 *Topic reference: "China Qiao Wang" (chinaqw.com) weekly hotspot — "泰国普吉九皇斋节：传统华人文化融入当地旅游体验".*
