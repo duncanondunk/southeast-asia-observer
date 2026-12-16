@@ -1,5 +1,102 @@
 [
   {
+    "slug": "thailand-foreign-tourist-entry-fee-2026",
+    "title": "450泰铢的门票：游客下滑时，泰国为何还要加收一笔？",
+    "subtitle": "内阁批准统一入境费，航空先行、陆海延后一年；149亿泰铢年收入背后，是基础设施与应急成本从财政转向游客的再分配，以及被抹平的通道差别定价",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "旅游业",
+      "入境费",
+      "旅游保险",
+      "中国游客",
+      "财政",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "泰国",
+    "date": "2026-12-16",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "泰国内阁批准向外国游客统一征收450泰铢入境费，180天后生效，航空先行、陆海延后一年，含30天多次入境与保险。文章指出：游客连续下滑之际加费，本质是把基础设施与应急成本从财政转向使用者；陆海通道实际涨至3倍、80.5%支持率的口径变化与149亿泰铢收入的验收，才是真问题。",
+    "image": "images/articles/thailand-foreign-tourist-entry-fee-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/36869246)",
+    "imageAccessed": "2026-12-16",
+    "imageAlt": "游客在曼谷郑王庙门前参观，白色拱门与高塔构成泰国旅游地标",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰国批准向外国游客征约17新元入境费",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261215-10158379",
+        "date": "2026-12-15"
+      },
+      {
+        "source": "新华社 Xinhua",
+        "title": "泰国政府将向外国游客收取旅游入境费",
+        "url": "https://world.people.com.cn/n1/2026/1216/c1002-40852314.html",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "中国新闻网 China News Service",
+        "title": "泰国将向外国游客统一收取450泰铢入境费",
+        "url": "https://www.chinanews.com/gj/2026/12-15/10749301.shtml",
+        "date": "2026-12-15"
+      },
+      {
+        "source": "澎湃新闻 The Paper",
+        "title": "泰国政府将向外国游客收取旅游入境费，每人收取约88元",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34706070",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "新华网英文版 Xinhua English",
+        "title": "Thailand approves 13-USD tourism fee for foreign visitors",
+        "url": "https://english.news.cn/20261215/eb2de35fb34e469eb87ee352128236ec/c.html",
+        "date": "2026-12-15"
+      }
+    ],
+    "en": {
+      "title": "The 450-Baht Ticket: Why Thailand Adds a Fee as Visitors Decline",
+      "subtitle": "The cabinet approves a unified arrival levy — air first, land and sea a year later. Behind the 14.9 billion baht projection lies a shift of infrastructure and emergency costs from the exchequer to visitors, and a flattened channel differential.",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Thailand's cabinet approved a uniform 450-baht arrival fee effective 180 days after publication, with air arrivals first and land and sea a year later. One payment covers multiple entries within 30 days and includes insurance. With foreign arrivals falling for a second straight year, the levy shifts infrastructure and emergency costs from the budget to visitors. The old 300/150-baht channel differential is erased, tripling the price for overland travellers. What matters is whether the promised 14.9 billion baht appears in auditable services.",
+      "imageAlt": "Tourists visiting Wat Arun in Bangkok, where the white archway and prang form a landmark of Thai tourism",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Thailand approves entry fee of about S$17 for foreign tourists",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261215-10158379",
+          "date": "2026-12-15"
+        },
+        {
+          "source": "Xinhua",
+          "title": "Thailand to charge foreign visitors a tourism entry fee",
+          "url": "https://world.people.com.cn/n1/2026/1216/c1002-40852314.html",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "China News Service",
+          "title": "Thailand to impose a uniform 450-baht tourism entry fee on foreign visitors",
+          "url": "https://www.chinanews.com/gj/2026/12-15/10749301.shtml",
+          "date": "2026-12-15"
+        },
+        {
+          "source": "The Paper",
+          "title": "Thailand to charge foreign tourists an entry fee of about 88 yuan",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34706070",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "Xinhua English",
+          "title": "Thailand approves 13-USD tourism fee for foreign visitors",
+          "url": "https://english.news.cn/20261215/eb2de35fb34e469eb87ee352128236ec/c.html",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-rare-earth-200-billion-pitch-2026",
     "title": "2000亿美元的“盲盒”：印尼拿稀土做筹码，能换到什么？",
     "subtitle": "普拉博沃赶在迈阿密二十国集团峰会前抛出逾2000亿美元稀土新发现，却无坐标、无吨位、无估值方法；从地下估值到磁体出货，隔着三道门槛",
