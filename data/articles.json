@@ -1,5 +1,82 @@
 [
   {
+    "slug": "indonesia-rare-earth-200-billion-pitch-2026",
+    "title": "2000亿美元的“盲盒”：印尼拿稀土做筹码，能换到什么？",
+    "subtitle": "普拉博沃赶在迈阿密二十国集团峰会前抛出逾2000亿美元稀土新发现，却无坐标、无吨位、无估值方法；从地下估值到磁体出货，隔着三道门槛",
+    "category": "经济产业",
+    "tags": [
+      "印度尼西亚",
+      "稀土",
+      "关键矿产",
+      "资源民族主义",
+      "普拉博沃",
+      "产业链",
+      "投资",
+      "供应链",
+      "中国",
+      "美国",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-16",
+    "readingTime": 8,
+    "featured": false,
+    "summary": "普拉博沃在迈阿密二十国集团峰会前抛出“新发现逾2000亿美元稀土”，却不披露矿址、吨位与估值方法。美国地质调查局名单里没有印尼，其试验线分离纯度仅96%至98%，全球九成以上精炼产能仍在中国手里。从地下估值到磁体出货，隔着开采、分离、磁材三道门槛；这笔筹码更像招商话术，而非产业能力。",
+    "image": "images/articles/indonesia-rare-earth-200-billion-pitch-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/28442180)",
+    "imageAccessed": "2026-12-16",
+    "imageAlt": "矿区丘陵地貌中一台黄色挖掘机正在开挖土石，远处是干燥的褐色山丘",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+        "url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+        "date": "2026-12-14"
+      },
+      {
+        "source": "路透社 Reuters",
+        "title": "Indonesia discovers rare earth reserves worth over US$200 billion, president says",
+        "url": "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
+        "date": "2026-12-03"
+      },
+      {
+        "source": "环球零碳 Huanqiu Lingtan",
+        "title": "印尼新发现价值超2000亿美元稀土，产业化还有多远",
+        "url": "https://www.huxiu.com/article/4912900.html",
+        "date": "2026-12-05"
+      }
+    ],
+    "en": {
+      "title": "Indonesia's US$200 Billion Rare Earth Blind Box: How Much Can a Resource Pitch Actually Buy?",
+      "subtitle": "Prabowo dangles a mystery rare-earth find at the Miami G20, but gives no coordinates, tonnage or valuation method. A notional value is not a magnet.",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "Prabowo arrives at the Miami G20 dangling a US$200 billion rare-earth find, but discloses no location, tonnage or valuation method. The USGS does not list Indonesia as a producer, its pilot separation reaches only 96-98 percent purity, and China refines over 90 percent of the world's output. Between in-situ value and a finished magnet lie mining, separation and magnet-making - three gates that capital and time, not a headline, must open.",
+      "imageAlt": "A yellow excavator digging earth in a hilly mining landscape, with dry brown ridges in the distance",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+          "date": "2026-12-14"
+        },
+        {
+          "source": "Reuters",
+          "title": "Indonesia discovers rare earth reserves worth over US$200 billion, president says",
+          "url": "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
+          "date": "2026-12-03"
+        },
+        {
+          "source": "Huanqiu Lingtan",
+          "title": "Indonesia's 200-billion-dollar rare earth discovery: how far from industrialisation?",
+          "url": "https://www.huxiu.com/article/4912900.html",
+          "date": "2026-12-05"
+        }
+      ]
+    }
+  },
+  {
     "slug": "asean-shared-oil-reserve-voucher-2026",
     "title": "票券先于油库：东盟共享石油储备的合同时刻",
     "subtitle": "据日经亚洲报道，菲律宾、印尼与泰国企业签下意向书，最早2027年启用票券制成品油储备；东京盘活闲置油库，真正考题却是危机时谁肯放行",
