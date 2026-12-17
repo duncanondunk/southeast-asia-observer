@@ -1,5 +1,97 @@
 [
   {
+    "slug": "singapore-chinese-firms-hq-johor-2026",
+    "title": "总部留在新加坡，工厂搬去柔佛：中资“降速”不是撤退，是重排",
+    "subtitle": "据《南华早报》报道，中资企业计划增投新加坡的比例从37%降到28%，但总部与研发留下、生产迁往柔佛，单点下注正变成区域网络",
+    "category": "经济产业",
+    "tags": [
+      "新加坡",
+      "中资企业",
+      "企业出海",
+      "华商",
+      "柔佛",
+      "总部经济",
+      "营商环境",
+      "投资",
+      "供应链",
+      "产业链",
+      "人工智能",
+      "半导体",
+      "地缘政治",
+      "经济产业",
+      "东南亚"
+    ],
+    "country": "新加坡",
+    "date": "2026-12-17",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据《南华早报》报道，新加坡中资企业协会与毕马威报告显示，计划增投新加坡的企业从37%降至28%，减仓者从2%升至6%。73.7%企业仍看好营商环境，35%计划加码东南亚其他市场。中资把总部与研发留在新加坡、生产迁往柔佛，从单点转向区域网络。成本与芯片管制是主要变量；降速不是撤退，是练内功。",
+    "image": "images/articles/singapore-chinese-firms-hq-johor-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/12343402, Ken Chuang)",
+    "imageAccessed": "2026-12-17",
+    "imageAlt": "黄昏时分新加坡中央商务区天际线，玻璃幕墙高楼与滨海建筑群，象征中资企业设在狮城的区域总部",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Why more Chinese firms are trimming Singapore plans – but staying put",
+        "url": "https://www.scmp.com/week-asia/economics/article/3377769/why-more-chinese-firms-are-trimming-singapore-plans-staying-put",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "调查：近三成中资企业拟扩大在新加坡投资",
+        "url": "https://www.zaobao.com.sg/finance/singapore/story20261208-10121746",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "海峡时报 The Straits Times",
+        "title": "Fewer Chinese businesses plan to invest more in Singapore in 2027, survey",
+        "url": "https://www.straitstimes.com/zh-hans/business/fewer-chinese-businesses-plan-to-invest-more-in-singapore-in-2027-survey",
+        "date": "2026-12-08"
+      },
+      {
+        "source": "时代财智 Fortune Times",
+        "title": "中国企业仍钟情新加坡 然投资蜜月期似近尾声",
+        "url": "https://www.fortunetimes.sg/cn?p=62984",
+        "date": "2026-12-10"
+      }
+    ],
+    "en": {
+      "title": "Headquarters stay, factories move: Chinese firms in Singapore are re-sorting, not retreating",
+      "subtitle": "SCMP reports that Chinese firms planning to invest more in Singapore fell from 37% to 28% — yet headquarters and R&D stay while production shifts to Johor, turning a single bet into a regional network",
+      "category": "Economy & Industry",
+      "country": "Singapore",
+      "summary": "SCMP reports that the share of Chinese firms in Singapore planning to invest more fell from 37 to 28 per cent, while those cutting back tripled to 6 per cent. Yet 73.7 per cent still rate the business environment excellent, and 35 per cent plan to raise investment elsewhere in Southeast Asia. Firms are keeping headquarters and R&D in Singapore while moving production to Johor, a shift from single-point betting to regional networks. Rising costs and November AI-chip export curbs are the main variables. Slowing is not retreat, it is consolidation.",
+      "imageAlt": "Singapore's central business district skyline at dusk, glass towers and waterfront buildings symbolising Chinese firms' regional headquarters in the city-state",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Why more Chinese firms are trimming Singapore plans – but staying put",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377769/why-more-chinese-firms-are-trimming-singapore-plans-staying-put",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Survey: nearly 30% of Chinese firms plan to expand investment in Singapore",
+          "url": "https://www.zaobao.com.sg/finance/singapore/story20261208-10121746",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "The Straits Times",
+          "title": "Fewer Chinese businesses plan to invest more in Singapore in 2027, survey",
+          "url": "https://www.straitstimes.com/zh-hans/business/fewer-chinese-businesses-plan-to-invest-more-in-singapore-in-2027-survey",
+          "date": "2026-12-08"
+        },
+        {
+          "source": "Fortune Times",
+          "title": "Chinese firms still love Singapore, but the investment honeymoon may be ending",
+          "url": "https://www.fortunetimes.sg/cn?p=62984",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-tofu-tempeh-shrinkflation-2026",
     "title": "一块天贝的缩水：印尼「平民蛋白」涨价，谁在为一顿饭买单",
     "subtitle": "据《日经亚洲》报道，大豆木薯涨价叠加弱盾与进口闸门，印尼豆腐天贝作坊停产三天、份量缩水；宏观基本面强劲，穷人的蛋白质却越来越贵",
