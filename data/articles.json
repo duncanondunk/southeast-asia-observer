@@ -1,5 +1,96 @@
 [
   {
+    "slug": "indonesia-tofu-tempeh-shrinkflation-2026",
+    "title": "一块天贝的缩水：印尼「平民蛋白」涨价，谁在为一顿饭买单",
+    "subtitle": "据《日经亚洲》报道，大豆木薯涨价叠加弱盾与进口闸门，印尼豆腐天贝作坊停产三天、份量缩水；宏观基本面强劲，穷人的蛋白质却越来越贵",
+    "category": "经济产业",
+    "tags": [
+      "印度尼西亚",
+      "经济产业",
+      "食品",
+      "民生",
+      "通货膨胀",
+      "印尼盾",
+      "汇率",
+      "农业",
+      "中小企业",
+      "消费",
+      "东南亚",
+      "厄尔尼诺",
+      "华商",
+      "粮食安全"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-17",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，印尼豆腐、天贝与街头小吃因大豆、木薯涨价被迫缩水：天贝变薄、肉丸变小。背后是印尼盾贬值约一成、大豆九成半靠进口、厄尔尼诺令木薯减产、为护农民而关小的进口闸门。作坊停产三天，政府投放6000吨平价大豆灭火。宏观数据强劲，抵不过穷人最便宜的蛋白变贵；考题是蛋白自给能否成为长期政策。",
+    "image": "images/articles/indonesia-tofu-tempeh-shrinkflation-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photo-1546069901-ba9599a7e63c)",
+    "imageAccessed": "2026-12-17",
+    "imageAlt": "木碗中的煎豆腐块、毛豆与蔬菜，象征印尼民众赖以生活的廉价植物蛋白",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Indonesia's shrinkflation belies government's 'strong' fundamentals claim",
+        "url": "https://asia.nikkei.com/location/southeast-asia",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "中国新闻网 China News Service",
+        "title": "印尼「平民美食」天贝涨价背后",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749665.shtml",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "The Star / Jakarta Post",
+        "title": "Small businesses hit as tapioca price triples, Indonesian ministry says",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/17/small-businesses-hit-as-tapioca-price-triples-indonesian-ministry-says",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "雅加达环球报 Jakarta Globe",
+        "title": "Jakarta's Tofu and Tempeh Producers Plan Three-Day Strike Over Soaring Soybean Prices",
+        "url": "https://jakartaglobe.id/business/jakartas-tofu-and-tempeh-producers-plan-threeday-strike-over-soaring-soybean-prices",
+        "date": "2026-12-10"
+      }
+    ],
+    "en": {
+      "title": "Indonesia's Shrinking \"People's Protein\": Who Pays for a Block of Tempeh",
+      "subtitle": "Soy and cassava prices, a sliding rupiah and a narrowed import gate shrink Indonesia's tofu and tempeh portions — even as the government cites strong fundamentals",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "Nikkei Asia reports that Indonesian tofu, tempeh and street-food vendors are shrinking portions as soy and tapioca prices surge. A sliding rupiah, 95% import dependence for soybeans, El Nino-hit cassava output and an import gate protecting farmers all feed the squeeze. Workshops halted production for three days; the government released 6,000 tonnes of cheap soybeans. Strong macro fundamentals ring hollow as the cheapest protein on a poor family's table turns dearer. The real test is long-term protein self-sufficiency, not emergency subsidies.",
+      "imageAlt": "Pan-fried tofu cubes, edamame and vegetables in a wooden bowl, evoking the affordable plant protein ordinary Indonesians rely on",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Indonesia's shrinkflation belies government's 'strong' fundamentals claim",
+          "url": "https://asia.nikkei.com/location/southeast-asia",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "China News Service",
+          "title": "Behind the price rise of Indonesia's 'people's food' tempeh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749665.shtml",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "The Star / Jakarta Post",
+          "title": "Small businesses hit as tapioca price triples, Indonesian ministry says",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/small-businesses-hit-as-tapioca-price-triples-indonesian-ministry-says",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "Jakarta Globe",
+          "title": "Jakarta's Tofu and Tempeh Producers Plan Three-Day Strike Over Soaring Soybean Prices",
+          "url": "https://jakartaglobe.id/business/jakartas-tofu-and-tempeh-producers-plan-threeday-strike-over-soaring-soybean-prices",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-citizenship-renunciation-singapore-2026",
     "title": "5年近6万人放弃马来西亚国籍：94%奔向新加坡，「用脚投票」投出了什么？",
     "subtitle": "2022年至2026年11月58247人获准放弃马国国籍，93.74%入籍新加坡；从年龄性别画像到双重国籍规则、回流计划成绩单，剖析这场安静的用脚投票",
