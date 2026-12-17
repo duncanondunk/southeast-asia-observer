@@ -1,5 +1,67 @@
 [
   {
+    "slug": "asean-chinese-business-hainan-ftz-2026",
+    "title": "十六位侨商走进海南：封关一年，真正的问题在细节里",
+    "subtitle": "2026年东盟侨商海南行汇集16位代表，四位马来西亚商会体系华商各打算盘；从橡胶加工到服务枢纽，考察热之外能否落地才是验收标准",
+    "category": "经济产业",
+    "tags": [
+      "华侨华人",
+      "东盟",
+      "海南",
+      "海南自贸港",
+      "侨商",
+      "马来西亚",
+      "橡胶",
+      "跨境电商",
+      "东南亚"
+    ],
+    "country": "中国",
+    "date": "2026-12-17",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "2026年东盟侨商海南行汇集柬埔寨、老挝、泰国、越南、菲律宾等国16位侨商，时值海南自贸港封关一周年。文章指出：受访四位均出自马来西亚商会体系，提问已从政策宣示转向账户、税收、加工增值等操作细节，折射华商网络作为双向中介的价值；但考察热不等于落地，可核验的贸易流水才是验收标准。",
+    "image": "images/articles/asean-chinese-business-hainan-ftz-2026.jpg",
+    "imageCredit": "Unsplash (images.unsplash.com/photo-1507679799987-c73779587ccf)",
+    "imageAccessed": "2026-12-17",
+    "imageAlt": "身着深色西装的商务人士在都市扶梯前整理领带，呼应华商考察自贸港的商务形象",
+    "references": [
+      {
+        "source": "中国侨网 China Qiao Wang",
+        "title": "东盟侨商组团行走海南寻找发展机遇",
+        "url": "https://www.chinaqw.com/jjkj/2026/12-16/415420.shtml",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "中国新闻网 China News Service",
+        "title": "东盟侨商组团行走海南寻找发展机遇",
+        "url": "https://www.chinaqw.com/jjkj/2026/12-16/415420.shtml",
+        "date": "2026-12-16"
+      }
+    ],
+    "en": {
+      "title": "Sixteen Merchants in Hainan: After a Year of Closure, the Real Questions Are in the Details",
+      "subtitle": "The 2026 ASEAN business tour brought sixteen representatives to Hainan; four Malaysian-chamber merchants each had a different calculation. From rubber processing to services hubs, follow-through — not the visit — is the real test",
+      "category": "Economy & Industry",
+      "country": "China",
+      "summary": "The 2026 Hainan Tour for ASEAN Overseas Chinese Businessmen drew sixteen representatives as the free trade port marked a year of island-wide closure. All four merchants interviewed came from the Malaysian chamber network, and their questions had shifted from policy rhetoric to operational detail — accounts, tax breaks, value-added rules. That reflects the value of Chinese-business networks as two-way intermediaries. But visits are not investment; auditable trade flows are the real test.",
+      "imageAlt": "A businessman in a dark suit adjusting his tie by an urban escalator, evoking the commercial image of overseas Chinese merchants",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "ASEAN Overseas Chinese Business Delegation Visits Hainan for Development Opportunities",
+          "url": "https://www.chinaqw.com/jjkj/2026/12-16/415420.shtml",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "China News Service",
+          "title": "ASEAN Overseas Chinese Business Delegation Visits Hainan for Development Opportunities",
+          "url": "https://www.chinaqw.com/jjkj/2026/12-16/415420.shtml",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-foreign-tourist-entry-fee-2026",
     "title": "450泰铢的门票：游客下滑时，泰国为何还要加收一笔？",
     "subtitle": "内阁批准统一入境费，航空先行、陆海延后一年；149亿泰铢年收入背后，是基础设施与应急成本从财政转向游客的再分配，以及被抹平的通道差别定价",

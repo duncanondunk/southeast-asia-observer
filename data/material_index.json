@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16",
+  "version": "2026-12-17",
   "rule": "同一 core_material 不得发布≥2次，除非满足例外之一：研究视角实质变化 / 出现新材料 / 事件根本转折 / 产生新热点。film:Dear You 已存在3篇，属历史遗留，今后禁止再发。",
   "materials": {
     "opinion:日经亚洲Big in Asia分析中国工业规模与供应链深度阻挡东南亚出口导向增长·China+1总装与配套错位之辨(2026-12)": {
@@ -3360,6 +3360,13 @@
       ],
       "exception": null,
       "note": "全新素材。与 thailand-100-baht-weekday-tourism-2026（国内旅游券，同日推出但为需求侧补贴）、thailand-tourism-foreign-capital-crackdown-2026（外资持股整顿）、malaysia-tng-ewallet-merchant-fee-2027（商户收款手续费）及 asean-shared-oil-reserve-voucher-2026（区域石油储备）均属不同政策对象；聚焦入境环节一次性收费、通道差别定价被抹平与保险承诺的可核验性。"
+    },
+    "event:2026年海南省东盟侨商海南行·封关一周年16位侨商考察自贸港(2026-12)": {
+      "slugs": [
+        "asean-chinese-business-hainan-ftz-2026"
+      ],
+      "exception": null,
+      "note": "全新素材。与 hainan-asean-returnees-bridge-2026（海归交流大会，人才回流主题）、hainan-certificate-of-origin-asean-facilitation-2026（原产地证书签证便利化，出口单证主题）、asean-young-chinese-businessmen-huizhou-2026（东盟青年华商惠州行）及 china-asean-agri-expo-indonesia-2026（印尼农业博览会）在核心事件与分析层级上均不同：本篇聚焦16位东盟侨商（多为马来西亚商会体系）借封关一周年节点赴琼考察，观察华商网络作为区域双向中介与新型服务枢纽的潜力。"
     }
   }
 }
