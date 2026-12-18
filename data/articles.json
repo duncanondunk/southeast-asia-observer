@@ -1,5 +1,79 @@
 [
   {
+    "slug": "indonesia-dual-citizenship-diaspora-trust-2026",
+    "title": "国籍这道门：印尼“无限双重国籍”之争，究竟在争什么",
+    "subtitle": "议会要拆掉国籍限制，部长各说各话；侨民要的不是第二本护照，而是能开户、能投资、能被当作自己人",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "印度尼西亚",
+      "双重国籍",
+      "离散族群",
+      "人才外流",
+      "移民",
+      "法律",
+      "印度",
+      "东南亚"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-18",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "印尼修订《国籍法》，议会主张无限双重国籍，统筹部长限定海外侨民，司法部长却只给精英人才。口径分裂暴露真问题：国家想要侨民的钱与才，却不愿给完整归属。成败不看护照数量，而看开户、投资等权利能否入法落地。",
+    "image": "images/articles/indonesia-dual-citizenship-diaspora-trust-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/29402986)",
+    "imageAccessed": "2026-12-18",
+    "imageAlt": "多本护照摊开在世界地图上，象征跨国身份与人才流动",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "印尼推动双重国籍引发希望与混乱信号",
+        "url": "https://www.scmp.com/week-asia/politics/article/3378185/dual-citizenship-push-indonesia-stirs-hope-and-mixed-signals",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "雅加达邮报 The Jakarta Post",
+        "title": "国会提出全面开放双重国籍",
+        "url": "https://www.thejakartapost.com/indonesia/2026/12/07/house-proposes-broad-dual-citizenship.html",
+        "date": "2026-12-07"
+      },
+      {
+        "source": "雅加达环球报 Jakarta Globe",
+        "title": "印尼双重国籍提案引发两极反应",
+        "url": "https://jakartaglobe.id/news/indonesias-dual-citizenship-proposal-draws-mixed-reactions",
+        "date": "2026-12-08"
+      }
+    ],
+    "en": {
+      "title": "The Citizenship Door: What Indonesia's Dual-Nationality Fight Is Really About",
+      "subtitle": "Parliament wants to scrap the limits while ministers speak in different voices; the diaspora wants not a second passport but the right to bank, invest and belong",
+      "category": "Overseas Chinese",
+      "country": "Indonesia",
+      "summary": "Indonesia's citizenship rewrite speaks with three voices: lawmakers want unrestricted dual nationality, a coordinating minister backs it for overseas workers, and the law minister insists on an elite-only scheme. The confusion reveals a state that wants diaspora capital and skills but hesitates to grant full belonging. Passage is not the test; whether residence, banking and investment rights are actually codified is.",
+      "imageAlt": "Several passports laid out on a world map, symbolising cross-border identity and mobility",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Dual citizenship push in Indonesia stirs hope and mixed signals",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378185/dual-citizenship-push-indonesia-stirs-hope-and-mixed-signals",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "The Jakarta Post",
+          "title": "House proposes broad dual citizenship",
+          "url": "https://www.thejakartapost.com/indonesia/2026/12/07/house-proposes-broad-dual-citizenship.html",
+          "date": "2026-12-07"
+        },
+        {
+          "source": "Jakarta Globe",
+          "title": "Indonesia's Dual Citizenship Proposal Draws Mixed Reactions",
+          "url": "https://jakartaglobe.id/news/indonesias-dual-citizenship-proposal-draws-mixed-reactions",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-scrap-metal-export-tariff-2026",
     "title": "50%的墙：泰国给废金属出口加上“最高税率”，是循环经济还是资源圈地？",
     "subtitle": "据《联合早报》报道，泰国内阁对废钢铁、废铜、废铝征收50%出口关税为期一年，顶格税率名义为环保，实为把年均142万吨废料留在国内",
