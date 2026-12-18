@@ -1,5 +1,56 @@
 [
   {
+    "slug": "amity-ai-ipo-chearavanont-family-rule-2026",
+    "title": "从养鸡场到人工智能实验室：正大谢氏第四代的白手起家家规与一场2027年上市赌注",
+    "subtitle": "据《日经亚洲》报道，正大集团谢国民之孙科拉瓦创办的人工智能公司阿米蒂拟2027年中上市，「每代白手起家」的家规背后，是家族生态与公开市场之间的一本关联账",
+    "category": "经济产业",
+    "tags": [
+      "人工智能",
+      "初创企业",
+      "家族企业",
+      "泰国",
+      "新加坡",
+      "资本市场",
+      "首次公开募股",
+      "华商",
+      "东南亚",
+      "经济"
+    ],
+    "country": "泰国",
+    "date": "2026-12-18",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，正大集团谢氏第四代科拉瓦2012年创办人工智能公司阿米蒂，拟2027年中在曼谷或新加坡上市，募资投向实验室研发。七成五营收来自欧洲、家族旗下便利店是客户——「每代白手起家」的家规，既是华人家族传承的约束机制，也是一张需向公开市场说清的关联账单。",
+    "image": "images/articles/amity-ai-ipo-chearavanont-family-rule-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photos/1557804506-669a67965ba0)",
+    "imageAccessed": "2026-12-18",
+    "imageAlt": "初创团队在办公室白板前围坐讨论，白板贴满便签，桌上放着笔记本电脑",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
+        "url": "https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo",
+        "date": "2026-12-10"
+      }
+    ],
+    "en": {
+      "title": "From chicken coops to AI labs: the Chearavanont fourth generation's \"build it yourself\" rule and a 2027 listing bet",
+      "subtitle": "Nikkei Asia reports that the founder of Thai AI startup Amity, a grandson of CP Group's Dhanin Chearavanont, is targeting a mid-2027 IPO — a family rule of self-making meets a related-party account",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Nikkei Asia reports that Korawad Chearavanont, fourth-generation heir to Thailand's CP Group, is targeting a mid-2027 IPO for Amity, the enterprise-AI startup he founded in 2012. With three-quarters of revenue from Europe and the family's convenience-store arm as a client, the 'every generation builds from scratch' rule is both a discipline on inheritance and a related-party account that public markets will demand be made explicit.",
+      "imageAlt": "A startup team gathered around an office whiteboard covered in sticky notes, laptops on the table",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
+          "url": "https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  },
+  {
     "slug": "meizhou-mazu-thailand-pilgrimage-2026",
     "title": "妈祖再度巡安泰国：六天銮驾，量的不只是香火",
     "subtitle": "据中国新闻网报道，湄洲妈祖17日起驾赴泰，展开6天5夜巡安；活动以「中泰一家亲·新金色50年」为名，筹备两年多，2019年首巡后时隔7年再度成行",
