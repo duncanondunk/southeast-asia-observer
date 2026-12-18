@@ -1,5 +1,80 @@
 [
   {
+    "slug": "thailand-scrap-metal-export-tariff-2026",
+    "title": "50%的墙：泰国给废金属出口加上“最高税率”，是循环经济还是资源圈地？",
+    "subtitle": "据《联合早报》报道，泰国内阁对废钢铁、废铜、废铝征收50%出口关税为期一年，顶格税率名义为环保，实为把年均142万吨废料留在国内",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "经济产业",
+      "废金属",
+      "循环经济",
+      "资源民族主义",
+      "关税",
+      "环境政策",
+      "制造业",
+      "东南亚",
+      "供应链"
+    ],
+    "country": "泰国",
+    "date": "2026-12-18",
+    "readingTime": 14,
+    "featured": false,
+    "summary": "据《联合早报》报道，泰国内阁批准对废钢铁、废铜、废铝征收50%出口关税，为期一年。顶格税率名义为环保，实为把年均142万吨废料留在国内。豁免不锈钢暴露真实逻辑：能加工的留下，不能加工的放行。这道墙是循环经济的起点，还是原料保护主义？",
+    "image": "images/articles/thailand-scrap-metal-export-tariff-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/36397935)",
+    "imageAccessed": "2026-12-18",
+    "imageAlt": "工厂里电磁吸盘吊起成堆的废金属，背景是堆积的废料",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰国批准对金属废料征50%出口税 保障国内原料供应",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261217-10168529",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "中国钢铁工业协会不锈钢分会",
+        "title": "泰国内阁批准废金属出口关税方案，废不锈钢继续豁免",
+        "url": "https://www.cssc.org.cn/page92?article_id=9516",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "上海有色网 SMM",
+        "title": "泰国内阁批准对废铝、废铜及废钢出口征收50%关税 为期一年",
+        "url": "https://news.smm.cn/live/detail/ZNGPJF3YPOUK45TM3VIRSBM5ASN5FCSDOXWKXHA",
+        "date": "2026-12-16"
+      }
+    ],
+    "en": {
+      "title": "A 50 percent wall: Thailand's scrap export tariff and the politics of keeping materials home",
+      "subtitle": "Lianhe Zaobao reports Thailand's 50 percent export duty on steel, copper and aluminium scrap — a ceiling rate framed as environmental policy but aimed at keeping material at home",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Lianhe Zaobao reports Thailand's cabinet approved a 50 percent export duty on steel, copper and aluminium scrap for one year. The ceiling rate is framed as environmental but mainly keeps 1.42 million tonnes of material at home. Exempting stainless steel reveals the real logic: what can be processed stays; what cannot, leaves.",
+      "imageAlt": "An electromagnetic crane lifts a bundle of scrap metal at a recycling facility, with piles of scrap behind it",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Thailand approves 50% export tax on metal scrap to secure domestic raw material supply",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261217-10168529",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "China Iron and Steel Industry Association",
+          "title": "Thai cabinet approves scrap metal export tariff; stainless steel scrap stays exempt",
+          "url": "https://www.cssc.org.cn/page92?article_id=9516",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "SMM",
+          "title": "Thailand approves 50% export tariff on aluminium, copper and steel scrap for one year",
+          "url": "https://news.smm.cn/live/detail/ZNGPJF3YPOUK45TM3VIRSBM5ASN5FCSDOXWKXHA",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  },
+  {
     "slug": "amity-ai-ipo-chearavanont-family-rule-2026",
     "title": "从养鸡场到人工智能实验室：正大谢氏第四代的白手起家家规与一场2027年上市赌注",
     "subtitle": "据《日经亚洲》报道，正大集团谢国民之孙科拉瓦创办的人工智能公司阿米蒂拟2027年中上市，「每代白手起家」的家规背后，是家族生态与公开市场之间的一本关联账",
