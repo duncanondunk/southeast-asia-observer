@@ -152,6 +152,13 @@ COMPOUND_PROTECT = [
     # fragmenting the institution. Seen in the 2026-12-15 Indonesia–US G20
     # memoranda article.
     "中印尼人文交流研究中心",
+    # Prefix containment: 印度尼西亚 inside the scheme name 印度尼西亚全球公民身份
+    # (Global Citizenship of Indonesia), which already carries its own English
+    # gloss in the same sentence. Glossing the country mid-name produces
+    # "印度尼西亚（Indonesia）全球公民身份（Global Citizenship of Indonesia）",
+    # a duplicate annotation. Skip there; the country is glossed once via 印尼
+    # at the title. Seen in the 2026-12-18 Indonesia dual-citizenship article.
+    "印度尼西亚全球公民身份",
 ]
 
 
@@ -272,8 +279,18 @@ def annotate_zh(zh, glossary):
         # Initiative）倡议 rather than 共建"一带一路（Belt and Road
         # Initiative）"倡议. The latter was seen in the 2026-12-14 ECRL
         # article, where auto-generated copy uses ASCII straight quotes.
-        if ins < len(out) and out[ins] in ("》", "」", "”", '"', "'"):
+        # A book-title mark always wraps the preceding word, so step over it.
+        # A straight/curly quote, however, may be an *opening* quote that begins
+        # AFTER the term (e.g. 印尼"无限双重国籍"之争): skipping it would drop
+        # the gloss inside the quoted phrase. Only step over a quote when the
+        # word is itself wrapped by a matching pair (the char before the word
+        # equals the opener) — e.g. 共建"一带一路"倡议 -> 共建"一带一路"（BRI）倡议.
+        if ins < len(zh) and zh[ins] == "》":
             ins += 1
+        elif ins < len(zh) and zh[ins] in ("」", "”", '"', "'"):
+            opener = {"」": "「", "”": "“", '"': '"', "'": "'"}[zh[ins]]
+            if pos > 0 and zh[pos - 1] == opener:
+                ins += 1
         out = out[:ins] + f"（{en}）" + out[ins:]
         applied.append((cn, en, pos))
     return out, applied
