@@ -1,5 +1,94 @@
 [
   {
+    "slug": "east-timor-china-investment-gas-field-bri-2026",
+    "title": "气田熄火之后：中国对东帝汶投资回落，一带一路为何没退场",
+    "subtitle": "投资两年降四成，气田枯竭抽走油气吸引力；但电网、公路、港口与大日升的棋局，正把投资从资源改写为基建",
+    "category": "经济产业",
+    "tags": [
+      "东帝汶",
+      "经济产业",
+      "一带一路",
+      "投资",
+      "天然气",
+      "基础设施",
+      "东南亚",
+      "主权财富基金",
+      "液化天然气",
+      "最不发达国家",
+      "中国",
+      "东盟"
+    ],
+    "country": "东帝汶",
+    "date": "2026-12-19",
+    "readingTime": 16,
+    "featured": false,
+    "summary": "据南华早报，中国对东帝汶投资2025年降至2220万美元，两年缩水近半，因白玉温丹气田枯竭。但流量下滑不等于撤离：电网、公路、港口等存量仍在，一带一路转向民生基建。真正变量是接棒者大日升要等到2034年产气，政治时钟却只有五年。",
+    "image": "images/articles/east-timor-china-investment-gas-field-bri-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/9336587)",
+    "imageAccessed": "2026-12-19",
+    "imageAlt": "深蓝海面上由多座平台与导管架组成的海上天然气田作业群，一架直升机停在平台甲板上",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Chinese investment in East Timor falls after offshore field runs out of gas",
+        "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "商传媒 / 东帝汶国家通讯社 TATOLI",
+        "title": "东帝汶证实白玉温丹气田停产逾一年，政府拟铺管线至纳塔博拉发展加工业",
+        "url": "https://news.org.tw/東帝汶證實Bayu-Undan氣田停產逾一年政府擬鋪管線至納塔布拉發展加工業",
+        "date": "2026-07-31"
+      },
+      {
+        "source": "华东师范大学 东帝汶资源禀赋与开发研究报告",
+        "title": "东帝汶资源禀赋与开发研究报告：油气从存量开发走向项目接续",
+        "url": "https://desk.sh.gov.cn/zxfw/yjbg/gb/yzyzgtgadq/djw/20260921/4f9daccdbe294b70bbc631130bba965d/875d27dbcce24b71b9b9659d0cd07162.pdf",
+        "date": "2026-09-21"
+      },
+      {
+        "source": "中国商务部 对外投资合作国别指南",
+        "title": "对外投资合作国别（地区）指南：东帝汶（2025年版）",
+        "url": "https://com.gd.gov.cn/zouchuqu/files/EastTimor.pdf",
+        "date": "2025-09-01"
+      }
+    ],
+    "en": {
+      "title": "After the Gas Field Went Quiet: Chinese Investment in East Timor Falls, but Belt and Road Is Not Leaving",
+      "subtitle": "Investment down 40 percent in two years as a depleted field drains its allure; yet grids, roads, ports and Greater Sunrise are rewriting the script from resources to infrastructure",
+      "category": "Economy & Industry",
+      "country": "Timor-Leste",
+      "summary": "Chinese investment in Timor-Leste fell to $22.2 million last year as the Bayu-Undan gas field ran dry, the South China Morning Post reports. But a thinner flow is not a retreat: grids, roads and a port remain, and Belt and Road is shifting from resource rents to livelihood infrastructure. The real variable is that Greater Sunrise will not produce until 2034, while the political clock runs on five-year cycles.",
+      "imageAlt": "An offshore gas field complex of platforms and jackets on deep blue sea, with a helicopter on a platform deck",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Chinese investment in East Timor falls after offshore field runs out of gas",
+          "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "Shang Media / TATOLI (Timor-Leste national news agency)",
+          "title": "Timor-Leste confirms Bayu-Undan field shut for over a year; government plans pipeline to Natarbora for domestic processing",
+          "url": "https://news.org.tw/東帝汶證實Bayu-Undan氣田停產逾一年政府擬鋪管線至納塔布拉發展加工業",
+          "date": "2026-07-31"
+        },
+        {
+          "source": "East Timor Resource Endowment and Development Research Report",
+          "title": "From drawing down reserves to project succession: Timor-Leste's oil and gas transition",
+          "url": "https://desk.sh.gov.cn/zxfw/yjbg/gb/yzyzgtgadq/djw/20260921/4f9daccdbe294b70bbc631130bba965d/875d27dbcce24b71b9b9659d0cd07162.pdf",
+          "date": "2026-09-21"
+        },
+        {
+          "source": "Ministry of Commerce, China",
+          "title": "Country (Region) Guide for Outward Investment and Cooperation: Timor-Leste (2025 Edition)",
+          "url": "https://com.gd.gov.cn/zouchuqu/files/EastTimor.pdf",
+          "date": "2025-09-01"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-sun-phuquoc-boeing-777x-420bn-2026",
     "title": "一年新航司签下420亿美元宽体机大单：富国岛的「天空度假村」账本",
     "subtitle": "G20场边签下195亿美元波音777X订单，贸易筹码、度假岛野心与交付疑云交织；订单分量不等于生意分量",
