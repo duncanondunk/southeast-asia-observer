@@ -1,5 +1,55 @@
 [
   {
+    "slug": "singapore-dongshan-roots-reunion-2026",
+    "title": "一句「大路口」，一台缝纫机：新加坡华人跨越半世纪的寻亲，靠什么连上",
+    "subtitle": "外公17岁下南洋，家族只剩模糊的地名和85岁老人的记忆。这场寻亲真正的推手，是媒体、侨联与基层组织织成的一张网",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "新加坡",
+      "寻根",
+      "侨乡",
+      "离散记忆",
+      "福建",
+      "侨务",
+      "口述史",
+      "文化认同"
+    ],
+    "country": "新加坡",
+    "date": "2026-12-19",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "新加坡籍华人温迪凭「诏安五都」「大路口」两条模糊线索，在福建东山找到失联近50年的表亲。成功靠的不是运气，而是媒体、侨联和基层组织的多节点接力；最脆弱的环节却是85岁老人的记忆。文章指出，离散家族的归属修复需要可检索的口述档案，而非一次次个案抢救。",
+    "image": "images/articles/singapore-dongshan-roots-reunion-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/29222239)",
+    "imageAccessed": "2026-12-19",
+    "imageAlt": "一位老人用手操作老式缝纫机的特写，暖色怀旧光线，象征跨海寻亲的记忆载体",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "「我在福建有亲人了！」——跨越50年，新加坡籍华人回到东山",
+        "url": "https://www.chinaqw.com/qwxs/2026/12-18/415527.shtml",
+        "date": "2026-12-18"
+      }
+    ],
+    "en": {
+      "title": "\"Big Crossroads\" and a Sewing Machine: What Reconnected a Singapore Chinese Family After Half a Century",
+      "subtitle": "A grandfather left for Nanyang at seventeen, leaving behind a vague place name and an 85-year-old’s memory. The real engine of reunion was a network of media, diaspora bodies and grassroots officials",
+      "category": "Overseas Chinese",
+      "country": "Singapore",
+      "summary": "A Singapore-born Chinese woman traced her grandfather’s family in Dongshan, Fujian, using two fragmentary clues — a defunct county name and a local landmark known as \"Big Crossroads.\" The reunion, nearly fifty years after contact broke off, was less a stroke of luck than a relay involving journalists, diaspora federations and village-level officials. Its weakest link was an 85-year-old aunt’s memory. The case argues for searchable oral-history archives rather than one-off rescue missions.",
+      "imageAlt": "An elderly person’s hands operating a vintage sewing machine in warm, nostalgic light, symbolising memory carried across the sea",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "\"I Have Family in Fujian!\": A Singapore-born Chinese Woman Returns to Dongshan After 50 Years",
+          "url": "https://www.chinaqw.com/qwxs/2026/12-18/415527.shtml",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-dual-citizenship-diaspora-trust-2026",
     "title": "国籍这道门：印尼“无限双重国籍”之争，究竟在争什么",
     "subtitle": "议会要拆掉国籍限制，部长各说各话；侨民要的不是第二本护照，而是能开户、能投资、能被当作自己人",
