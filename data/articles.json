@@ -1,5 +1,103 @@
 [
   {
+    "slug": "philippines-bsp-fifth-rate-hike-2026",
+    "title": "5.75%的赌注：菲律宾央行五连加，拿2009年以来最低增速换通胀预期？",
+    "subtitle": "一边是超过目标两倍的通胀，一边是接近停滞的增长。央行连加五次至5.75%，实际利率却仍为负——这是追赶式紧缩，不是紧缩到位",
+    "category": "经济产业",
+    "tags": [
+      "菲律宾",
+      "央行",
+      "利率",
+      "货币政策",
+      "通货膨胀",
+      "供给冲击",
+      "比索",
+      "厄尔尼诺",
+      "东南亚"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-19",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "菲律宾央行12月17日加息25个基点至5.75%，为年内第五次，累计150个基点。但第三季度增速仅2.1%，为剔除疫情后2009年以来最慢，政策利率仍低于7.4%的通胀，实际利率为负。这是油价、汇率与厄尔尼诺推动的供给型通胀，央行以需求工具应对，账单由增长支付；关键看加息争取的时间能否被财政用起来。",
+    "image": "images/articles/philippines-bsp-fifth-rate-hike-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photos/1526304640581-d334cdbbf45e)",
+    "imageAccessed": "2026-12-19",
+    "imageAlt": "散落的美元纸币特写，象征美元走强与输入型通胀压力",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "菲律宾央行连续第五次加息 将基准利率上调25个基点",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261217-10168948",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "Bangko Sentral ng Pilipinas",
+        "title": "Monetary Policy Statement, 17 December 2026",
+        "url": "https://www.bsp.gov.ph/",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "Philippine Statistics Authority",
+        "title": "Summary Inflation Report, CPI 2018=100: November 2026",
+        "url": "https://psa.gov.ph/content/summary-inflation-report-consumer-price-index-2018100-november-2026",
+        "date": "2026-12-04"
+      },
+      {
+        "source": "Philippine Statistics Authority",
+        "title": "GDP Grows by 2.1 Percent in the Third Quarter of 2026",
+        "url": "https://psa.gov.ph/node/1684084466",
+        "date": "2026-11-09"
+      },
+      {
+        "source": "Reuters",
+        "title": "Asian currencies table: peso down 8.23 percent in 2026",
+        "url": "https://www.capital.com/en-int/news/emerging-markets-south-korean-won-up-philippine-peso-down-among-asian",
+        "date": "2026-12-03"
+      }
+    ],
+    "en": {
+      "title": "The 5.75 percent bet: the Philippines’ fifth straight hike and the growth it traded away",
+      "subtitle": "Inflation more than double the target on one side, a near-stalled economy on the other. Five hikes to 5.75 percent still leave the real rate negative — catch-up tightening, not tightening done",
+      "category": "Economy & Industry",
+      "country": "Philippines",
+      "summary": "The Bangko Sentral ng Pilipinas raised its rate by 25 basis points to 5.75 percent on 17 December, a fifth straight hike and 150 basis points for the year. Yet third-quarter growth was just 2.1 percent, the slowest since 2009 outside the pandemic, and the policy rate still sits below 7.4 percent inflation, leaving real rates negative. This is catch-up tightening against supply-driven inflation from oil, the exchange rate and El Niño. The real question is whether the time bought by hikes is used by fiscal and supply-side policy.",
+      "imageAlt": "A scatter of US dollar banknotes, symbolising dollar strength and imported inflation pressure",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Philippine central bank raises benchmark rate 25bp for fifth straight hike",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261217-10168948",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "Bangko Sentral ng Pilipinas",
+          "title": "Monetary Policy Statement, 17 December 2026",
+          "url": "https://www.bsp.gov.ph/",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "Philippine Statistics Authority",
+          "title": "Summary Inflation Report, CPI 2018=100: November 2026",
+          "url": "https://psa.gov.ph/content/summary-inflation-report-consumer-price-index-2018100-november-2026",
+          "date": "2026-12-04"
+        },
+        {
+          "source": "Philippine Statistics Authority",
+          "title": "GDP Grows by 2.1 Percent in the Third Quarter of 2026",
+          "url": "https://psa.gov.ph/node/1684084466",
+          "date": "2026-11-09"
+        },
+        {
+          "source": "Reuters",
+          "title": "Asian currencies table: peso down 8.23 percent in 2026",
+          "url": "https://www.capital.com/en-int/news/emerging-markets-south-korean-won-up-philippine-peso-down-among-asian",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  {
     "slug": "singapore-dongshan-roots-reunion-2026",
     "title": "一句「大路口」，一台缝纫机：新加坡华人跨越半世纪的寻亲，靠什么连上",
     "subtitle": "外公17岁下南洋，家族只剩模糊的地名和85岁老人的记忆。这场寻亲真正的推手，是媒体、侨联与基层组织织成的一张网",
