@@ -159,6 +159,12 @@ COMPOUND_PROTECT = [
     # a duplicate annotation. Skip there; the country is glossed once via 印尼
     # at the title. Seen in the 2026-12-18 Indonesia dual-citizenship article.
     "印度尼西亚全球公民身份",
+    # Prefix containment: 越南 inside the airline brand name 越南太阳富国航空
+    # (Sun PhuQuoc Airways). Glossing the country mid-brand produces
+    # "越南（Vietnam）太阳富国航空", which is not a valid airline rendering.
+    # Skip there; the country is glossed at its next standalone occurrence
+    # (e.g. 越南首家). Seen in the 2026-12-19 Sun PhuQuoc Airways Boeing article.
+    "越南太阳富国航空",
 ]
 
 
