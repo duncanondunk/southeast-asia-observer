@@ -79,6 +79,7 @@
   , '充电设施': 'Charging Infrastructure', '排放': 'Emissions', '智慧农业': 'Smart Agriculture', '动物保健': 'Animal Health', '产业对接平台': 'Industrial Matchmaking Platform'
   , '林火': 'Wildfires', '泥炭地': 'Peatland', '生态修复': 'Ecological Restoration', '生物多样性': 'Biodiversity'
   , '首席投资官': 'Chief Investment Officer', '幸存者偏差': 'Survivorship Bias'
+  , '波音': 'Boeing', '宽体机': 'Widebody Aircraft', '富国岛': 'Phu Quoc', '太阳集团': 'Sun Group'
   , '谅解备忘录': 'Memorandum of Understanding', '达南塔拉': 'Danantara'
   , '少林功夫': 'Shaolin Kung Fu'
   , '废金属': 'Scrap Metal'
