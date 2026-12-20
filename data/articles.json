@@ -1,5 +1,82 @@
 [
   {
+    "slug": "mekong-rail-bridge-kunming-singapore-2030-2026",
+    "title": "一座桥，两张时间表：湄公河铁路桥把昆明—新加坡走廊推向2030",
+    "subtitle": "三国把桥写进2030，但标准轨、融资与通关三张时间表能否对齐，才决定3900公里走廊是否真能成型",
+    "category": "经济产业",
+    "tags": [
+      "东南亚",
+      "东盟",
+      "一带一路",
+      "铁路",
+      "老挝",
+      "泰国",
+      "马来西亚",
+      "新加坡",
+      "基础设施",
+      "互联互通",
+      "湄公河",
+      "经济产业"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-20",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据南华早报报道，中老泰12月11日在万象达成共识，力争2030年建成跨湄公河新铁路桥，配合泰国双轨网与马来西亚东海岸铁路，昆明—新加坡3900公里走廊只差泰段接续。但桥、轨、融资与通关各有时钟，老方直言桥先轨后无用。桥能按期完工，走廊未必按期成型。",
+    "image": "images/articles/mekong-rail-bridge-kunming-singapore-2030-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photo/27488572)",
+    "imageAccessed": "2026-12-20",
+    "imageAlt": "宽阔河流上的长桥航拍，两岸为低矮城镇与远山，象征湄公河跨境铁路通道",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "China's pan-Asian railway vision takes shape with Mekong River bridge deal",
+        "url": "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "老挝国家通讯社 Lao News Agency (KPL)",
+        "title": "Laos, China and Thailand Target 2030 for New Railway Bridge",
+        "url": "https://kpl.gov.la/en/detail.aspx?id=112326",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "中央社 CNA",
+        "title": "中泰寮拍板新路桥 泛亚铁路东南亚整合恐加深对中依赖",
+        "url": "https://www.cna.com.tw/news/aopl/202612200018.aspx",
+        "date": "2026-12-20"
+      }
+    ],
+    "en": {
+      "title": "One bridge, two timetables: the Mekong rail link and the Kunming–Singapore corridor",
+      "subtitle": "A 2030 bridge deal is progress, but standard-gauge continuity, financing and customs interfaces will decide whether a corridor actually forms",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "China, Laos and Thailand agreed in Vientiane on 11 December to build a new Mekong railway bridge by 2030, tying it to the 3,900 km Kunming–Singapore corridor. Thailand's cost doubts have eased and Malaysia's East Coast Rail Link is closing the southern end, but the Nong Khai–Khon Kaen line is only 12 per cent complete. Laos itself warned that a bridge without connecting tracks is useless. The bridge can open on time; a corridor requires financing transparency, standard-gauge continuity and regulatory alignment.",
+      "imageAlt": "Aerial view of a long bridge spanning a wide river past low-rise towns and distant mountains, evoking the Mekong cross-border rail link",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "China's pan-Asian railway vision takes shape with Mekong River bridge deal",
+          "url": "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "Lao News Agency (KPL)",
+          "title": "Laos, China and Thailand Target 2030 for New Railway Bridge",
+          "url": "https://kpl.gov.la/en/detail.aspx?id=112326",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "CNA",
+          "title": "China, Thailand and Laos approve new cross-border bridge as pan-Asian rail integration deepens",
+          "url": "https://www.cna.com.tw/news/aopl/202612200018.aspx",
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  {
     "slug": "philippines-drinks-youth-moderation-2026",
     "title": "三冠王的酒杯：菲律宾年轻人「浅饮」与华商酒企的税单",
     "subtitle": "全球销量第一的白兰地、金酒、朗姆酒都来自菲律宾，却几乎全在本土喝掉；年轻人浅饮、通胀回潮与罪恶税年年上调，三重时钟同时敲响华商酒企",
