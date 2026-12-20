@@ -1,5 +1,109 @@
 [
   {
+    "slug": "philippines-drinks-youth-moderation-2026",
+    "title": "三冠王的酒杯：菲律宾年轻人「浅饮」与华商酒企的税单",
+    "subtitle": "全球销量第一的白兰地、金酒、朗姆酒都来自菲律宾，却几乎全在本土喝掉；年轻人浅饮、通胀回潮与罪恶税年年上调，三重时钟同时敲响华商酒企",
+    "category": "经济产业",
+    "tags": [
+      "菲律宾",
+      "经济产业",
+      "消费",
+      "消费品牌",
+      "青年",
+      "通货膨胀",
+      "华商",
+      "东南亚",
+      "酒类",
+      "预调酒",
+      "消费税",
+      "生活成本",
+      "公共卫生",
+      "食品",
+      "健康"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-20",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据日经亚洲报道，全球销量第一的白兰地、金酒与朗姆酒均来自菲律宾，却几乎全靠1.15亿人口在本土消化。如今42%的菲律宾人减少饮酒，通胀升至7.8%，罪恶税逐年上调。吴聪满、陈永栽等华商酒企转向低度预调与海外收购求生，但税率时钟与消费时钟并不同步。",
+    "image": "images/articles/philippines-drinks-youth-moderation-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photo-1536935338788-846bb9981813)",
+    "imageAccessed": "2026-12-20",
+    "imageAlt": "深色酒吧背景前的调味鸡尾酒特写，杯中冰块与水果装饰，象征年轻消费者的低度酒选择",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Philippine drinks giants stirred to action as youth shifts to moderation",
+        "url": "https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation",
+        "date": "2026-12-15"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia（短链全文）",
+        "title": "Philippine drinks giants stirred to action as youth shifts to moderation",
+        "url": "https://s.nikkei.com/4AQyfPM",
+        "date": "2026-12-15"
+      },
+      {
+        "source": "IWSR 国际葡萄酒与烈酒研究机构",
+        "title": "Global beverage alcohol to drop further before recovering",
+        "url": "https://www.theiwsr.com?p=11329/",
+        "date": "2026-06-11"
+      },
+      {
+        "source": "CGA by NIQ / NIQ",
+        "title": "The Lighter Glass: APAC moderation report",
+        "url": "https://www.niq.com/",
+        "date": "2026"
+      },
+      {
+        "source": "Mobility Foresights（经日经亚洲转引）",
+        "title": "Philippine alcohol market forecast to 2032",
+        "url": "https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation",
+        "date": "2026-12-15"
+      }
+    ],
+    "en": {
+      "title": "The Triple Crown's Glass: Filipino Youth, Low-Alcohol Shifts and the Chinese-Filipino Liquor Bill",
+      "subtitle": "The world's top-selling brandy, gin and rum are all Philippine — and almost all drunk at home. Youth moderation, inflation and rising sin taxes now squeeze the Chinese-Filipino liquor empires.",
+      "category": "Economy & Industry",
+      "country": "Philippines",
+      "summary": "The world's best-selling brandy, gin and rum all come from the Philippines, sold almost entirely to its 115 million people. Now 42% of Filipinos are drinking less, inflation has hit 7.8%, and sin taxes rise yearly. Chinese-Filipino distillers are pivoting to low-alcohol RTDs and overseas acquisitions — but the tax clock and the consumer clock are not in sync.",
+      "imageAlt": "A flavoured cocktail with ice and fruit garnish against a dark bar backdrop, evoking younger consumers' lower-alcohol choices",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Philippine drinks giants stirred to action as youth shifts to moderation",
+          "url": "https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation",
+          "date": "2026-12-15"
+        },
+        {
+          "source": "Nikkei Asia (short link, full text)",
+          "title": "Philippine drinks giants stirred to action as youth shifts to moderation",
+          "url": "https://s.nikkei.com/4AQyfPM",
+          "date": "2026-12-15"
+        },
+        {
+          "source": "IWSR",
+          "title": "Global beverage alcohol to drop further before recovering",
+          "url": "https://www.theiwsr.com?p=11329/",
+          "date": "2026-06-11"
+        },
+        {
+          "source": "CGA by NIQ / NIQ",
+          "title": "The Lighter Glass: APAC moderation report",
+          "url": "https://www.niq.com/",
+          "date": "2026"
+        },
+        {
+          "source": "Mobility Foresights (via Nikkei Asia)",
+          "title": "Philippine alcohol market forecast to 2032",
+          "url": "https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-mbg-budget-cuts-2026",
     "title": "财政红线下的餐盘：印尼免费营养餐三次削减的账本",
     "subtitle": "从335万亿盾到209.4万亿盾，三次削减背后是2.85%赤字红线与膨胀的能源补贴；免费餐的社会承诺，最终要过财政算术这一关",
