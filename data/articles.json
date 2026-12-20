@@ -1,5 +1,114 @@
 [
   {
+    "slug": "indonesia-mbg-budget-cuts-2026",
+    "title": "财政红线下的餐盘：印尼免费营养餐三次削减的账本",
+    "subtitle": "从335万亿盾到209.4万亿盾，三次削减背后是2.85%赤字红线与膨胀的能源补贴；免费餐的社会承诺，最终要过财政算术这一关",
+    "category": "经济产业",
+    "tags": [
+      "印度尼西亚",
+      "普拉博沃",
+      "免费营养餐",
+      "财政赤字",
+      "能源补贴",
+      "社会政策",
+      "公共财政",
+      "东南亚"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-20",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "印尼第三次削减免费营养餐预算，全年拨款从335万亿盾降至209.4万亿盾，降幅37.5%。官方称效率调整，实则受制于2.85%赤字目标与膨胀的能源补贴。受惠人数、厨房设施与培训同步压缩，中毒与腐败旧账又削弱公信力。2027年拨款回升至240万亿盾，不等于承诺复原：竞选诺言终究要过财政算术这一关。",
+    "image": "images/articles/indonesia-mbg-budget-cuts-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/5905686)",
+    "imageAccessed": "2026-12-20",
+    "imageAlt": "一名学童在教室桌前打开红色分格餐盒，旁边是同学的手与另一只餐盒",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "财政赤字承压 印尼再砍免费营养餐预算逾14亿新元",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261218-10176218",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "路透社（经雅加达邮报）",
+        "title": "Govt cuts free meals budget by another $1.1 billion to ease fiscal pressures",
+        "url": "https://www.thejakartapost.com/business/2026/12/18/govt-cuts-free-meals-budget-by-another-11-billion-to-ease-fiscal-pressures",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "印尼国家营养局（经 IndonesiaNow 转述官方文告）",
+        "title": "BGN Returns IDR 20.35 Trillion in 2026 MBG Budget Savings to State Treasury",
+        "url": "https://www.indonesianow.co/policy-and-law/8798686/bgn-returns-idr-2035-trillion-in-2026-mbg-budget-savings-to-state-treasury",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "路透社",
+        "title": "Indonesia's 2026 budget deficit seen widening to 2.85% of GDP",
+        "url": "https://www.reuters.com/world/asia-pacific/indonesias-2026-budget-deficit-outlook-seen-285-gdp-house-panel-says-2026-07-07",
+        "date": "2026-07-07"
+      },
+      {
+        "source": "Tempo 英语版",
+        "title": "Prabowo Orders Rp67 Trillion Cut to MBG Budget",
+        "url": "https://en.tempo.co/amp/2104427/prabowo-orders-rp67-trillion-cut-to-mbg-budget",
+        "date": "2026-05-19"
+      },
+      {
+        "source": "Kompas",
+        "title": "BGN Chief Claims IDR 44 Trillion Budget Efficiency in MBG within 100 Working Days",
+        "url": "https://go.kompas.com/read/2026/10/29/112631374/twitter.com",
+        "date": "2026-10-29"
+      }
+    ],
+    "en": {
+      "title": "The Plate Under a Fiscal Red Line: Indonesia's Three Budget Cuts to Free School Meals",
+      "subtitle": "Three cuts have taken Indonesia's flagship school-meals budget from 335 to 209.4 trillion rupiah. Behind 'efficiency' lies a 2.85% deficit ceiling — and a question about who pays for the promise.",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "Indonesia has cut its free nutritious meals budget a third time, from 335 trillion rupiah to 209.4 trillion — a 37.5% reduction. Officials call it efficiency, but a 2.85% deficit target and a ballooning energy subsidy bill are the real drivers. Fewer recipients, leaner kitchens and thinner training budgets sit alongside lingering food-poisoning and corruption scandals. A larger 2027 allocation does not restore the promise: campaign pledges must still pass the test of fiscal arithmetic.",
+      "imageAlt": "A schoolchild opens a red compartmentalised lunchbox at a classroom desk, with classmates' hands and another lunchbox nearby",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Fiscal pressure mounts as Indonesia cuts free nutritious meals budget by over S$1.4 billion",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261218-10176218",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Reuters (via The Jakarta Post)",
+          "title": "Govt cuts free meals budget by another $1.1 billion to ease fiscal pressures",
+          "url": "https://www.thejakartapost.com/business/2026/12/18/govt-cuts-free-meals-budget-by-another-11-billion-to-ease-fiscal-pressures",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "National Nutrition Agency (via IndonesiaNow)",
+          "title": "BGN Returns IDR 20.35 Trillion in 2026 MBG Budget Savings to State Treasury",
+          "url": "https://www.indonesianow.co/policy-and-law/8798686/bgn-returns-idr-2035-trillion-in-2026-mbg-budget-savings-to-state-treasury",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Reuters",
+          "title": "Indonesia's 2026 budget deficit seen widening to 2.85% of GDP",
+          "url": "https://www.reuters.com/world/asia-pacific/indonesias-2026-budget-deficit-outlook-seen-285-gdp-house-panel-says-2026-07-07",
+          "date": "2026-07-07"
+        },
+        {
+          "source": "Tempo",
+          "title": "Prabowo Orders Rp67 Trillion Cut to MBG Budget",
+          "url": "https://en.tempo.co/amp/2104427/prabowo-orders-rp67-trillion-cut-to-mbg-budget",
+          "date": "2026-05-19"
+        },
+        {
+          "source": "Kompas",
+          "title": "BGN Chief Claims IDR 44 Trillion Budget Efficiency in MBG within 100 Working Days",
+          "url": "https://go.kompas.com/read/2026/10/29/112631374/twitter.com",
+          "date": "2026-10-29"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-diaspora-entrepreneur-dongguan-apparel-2026",
     "title": "从采购商到枢纽：一位马来西亚华商在东莞的27年",
     "subtitle": "虎门近3000家服装服饰企业里，陈永森不做消费品牌，只做供应链的信息穿透力；当旗袍走进东南亚婚礼，侨商的价值不在终端流量，而在把产业带与文化需求接起来",
