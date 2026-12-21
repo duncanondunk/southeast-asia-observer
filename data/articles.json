@@ -1,5 +1,81 @@
 [
   {
+    "slug": "sea-gig-workers-retirement-trap-2026",
+    "title": "司机老了，平台还在：东南亚零工为何成了养老制的替身",
+    "subtitle": "马来西亚退休司机重握方向盘，菲律宾中年司机自缴养老金；两国补贴偏重车祸保险，收入中断与老年风险仍由个人承担",
+    "category": "社会文化",
+    "tags": [
+      "东南亚",
+      "零工经济",
+      "平台经济",
+      "养老金",
+      "社会保障",
+      "马来西亚",
+      "菲律宾",
+      "劳工",
+      "人口老龄化",
+      "社会政策",
+      "就业"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-21",
+    "readingTime": 16,
+    "featured": false,
+    "summary": "据南华早报报道，东南亚零工正成为社会保障缺口的减震器：马来西亚六十五岁司机退休后重握方向盘，菲律宾中年司机全额自缴社保。两国补贴偏重车祸保险，却回避收入中断与养老金；灵活就业的代价被转嫁给个人。平台经济要可持续，必须把风险还给制度。",
+    "image": "images/articles/sea-gig-workers-retirement-trap-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/37059837)",
+    "imageAccessed": "2026-12-21",
+    "imageAlt": "东南亚城市街道上，戴头盔的骑手驾驶载满配送包的橙色摩托车，象征平台劳动者的日常",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "‘Godsend’ or old-age gamble? Why Southeast Asia’s gig workers stay on the road",
+        "url": "https://www.scmp.com/week-asia/people/article/3378419/godsend-or-old-age-gamble-why-southeast-asias-gig-workers-stay-road",
+        "date": "2026-12-17"
+      },
+      {
+        "source": "光明日报（马来西亚）Guang Ming Daily",
+        "title": "提升EPF会员退休保障 公积金局挺调高最低薪金",
+        "url": "https://guangming.com.my/%e6%8f%90%e5%8d%87epf%e4%bc%9a%e5%91%98%e9%80%80%e4%bc%91%e4%bf%9d%e9%9a%9c-%e5%85%ac%e7%a7%af%e9%87%91%e5%b1%80%e6%8c%ba%e8%b0%83%e9%ab%98%e6%9c%80%e4%bd%8e%e8%96%aa%e9%87%91/embed",
+        "date": "2026-12-09"
+      },
+      {
+        "source": "越南.vn（VHO）",
+        "title": "东南亚社会保障体系的新基石？",
+        "url": "https://www.vietnam.vn/zh-cn/diem-tua-moi-cho-he-thong-an-sinh-dong-nam-a",
+        "date": "2026-12"
+      }
+    ],
+    "en": {
+      "title": "The driver gets older, the platform stays: why Southeast Asia's gig work has become a pension substitute",
+      "subtitle": "Older Malaysians and middle-aged Filipinos are driving to close pension gaps; subsidies for crash cover leave income loss and old age to the individual",
+      "category": "Society & Culture",
+      "country": "Southeast Asia",
+      "summary": "Across Southeast Asia, platform work is absorbing gaps in social protection. In Malaysia, retirees drive to stretch thin savings; in the Philippines, middle-aged drivers fund their own pensions. Both states subsidise accident cover while leaving income loss and old-age security to individuals. A godsend that transfers risk to drivers is no safety net; portable benefits and cost-based wage floors are the real test.",
+      "imageAlt": "A helmeted courier rides an orange motorcycle loaded with delivery bags on a Southeast Asian city street, evoking the daily work of platform drivers",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "‘Godsend’ or old-age gamble? Why Southeast Asia’s gig workers stay on the road",
+          "url": "https://www.scmp.com/week-asia/people/article/3378419/godsend-or-old-age-gamble-why-southeast-asias-gig-workers-stay-road",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "Guang Ming Daily (Malaysia)",
+          "title": "EPF backs higher minimum wage to strengthen members’ retirement adequacy",
+          "url": "https://guangming.com.my/%e6%8f%90%e5%8d%87epf%e4%bc%9a%e5%91%98%e9%80%80%e4%bc%91%e4%bf%9d%e9%9a%9c-%e5%85%ac%e7%a7%af%e9%87%91%e5%b1%80%e6%8c%ba%e8%b0%83%e9%ab%98%e6%9c%80%e4%bd%8e%e8%96%aa%e9%87%91/embed",
+          "date": "2026-12-09"
+        },
+        {
+          "source": "Vietnam.vn (VHO)",
+          "title": "A new pillar for Southeast Asia’s social security system?",
+          "url": "https://www.vietnam.vn/zh-cn/diem-tua-moi-cho-he-thong-an-sinh-dong-nam-a",
+          "date": "2026-12"
+        }
+      ]
+    }
+  },
+  {
     "slug": "yogyakarta-confucius-classroom-trilingual-school-2026",
     "title": "一间课堂，而非一座学院：中文教育嵌入印尼国民学校的信号",
     "subtitle": "日惹崇德孔子课堂揭牌，中文从大学合作机构走进国民学校课表；真正的考题是本土师资、自编教材与「和而不同」能否撑住",
