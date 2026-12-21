@@ -1,5 +1,92 @@
 [
   {
+    "slug": "cool-japan-fund-closure-sea-startups-2026",
+    "title": "提前六年的清算：酷日本基金退场与东南亚初创的两年时钟",
+    "subtitle": "日本政府基金累计亏损540亿日元，近2.5亿美元东南亚投资将在两年内出售；政策资本退潮，考验创业者的股东结构与日本软实力的成色",
+    "category": "经济产业",
+    "tags": [
+      "日本",
+      "东南亚",
+      "初创企业",
+      "投资",
+      "软实力",
+      "经济产业",
+      "金融科技",
+      "华商",
+      "资本市场",
+      "文化"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-21",
+    "readingTime": 17,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，日本酷日本基金因累计亏损540亿日元提前清算，近2.5亿美元东南亚初创投资须在两年内出售。政策资本的耐心受政治周期约束；对创业者而言，考题是股东结构多元化，以及日本品牌渠道能否在没有政府背书时继续发挥作用。",
+    "image": "images/articles/cool-japan-fund-closure-sea-startups-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photo-1568992687947-868a62a9f521)",
+    "imageAccessed": "2026-12-21",
+    "imageAlt": "多人围坐在咖啡馆木桌旁交谈，桌上摆放餐具与饮品，象征初创企业团队与投资人面对面沟通",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Cool Japan Fund's closure leaves Southeast Asian startups lamenting loss",
+        "url": "https://asia.nikkei.com/business/startups/cool-japan-fund-s-closure-leaves-southeast-asian-startups-lamenting-loss",
+        "date": "2026-12-11"
+      },
+      {
+        "source": "台湾文化内容产业研究数据库 TAICCA",
+        "title": "Cool Japan機構將退場：失敗原因以及後續處理整理",
+        "url": "https://research.taicca.tw/article/cb62089f-f6a7-4599-9dbd-794c529e8dfd",
+        "date": "2026-12-03"
+      },
+      {
+        "source": "创业家亚太版 Entrepreneur Asia Pacific",
+        "title": "Japan to Wind Down State Fund After US$250 Mn ASEAN Start-Up Push Goes Wary",
+        "url": "https://apac.entrepreneur.com/business-news/japan-to-wind-down-state-fund-after-us250-mn-asean-start-up-push-goes-wary",
+        "date": "2026-12"
+      },
+      {
+        "source": "Stockbiz 越南财经",
+        "title": "Southeast Asia rocked: Fund behind Pizza4P’s and a string of startups set to close after 13 years",
+        "url": "https://stockbiz.vn/en/news/southeast-asia-rocked-fund-behind-pizza4ps-and-a-string-of-startups-set-to-close-after-13-years-with-accumulated-losses-nearing-vnd-9-trillion/43135926",
+        "date": "2026-12"
+      }
+    ],
+    "en": {
+      "title": "An exit six years early: Cool Japan Fund's wind-down and Southeast Asia's two-year clock",
+      "subtitle": "A state fund with 54 billion yen in losses is selling nearly $250 million of Southeast Asian holdings within two years, testing founders’ cap tables and the credibility of Japanese soft power",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "Nikkei Asia reports that Japan's Cool Japan Fund will wind down by 2028 after 54 billion yen in losses, forcing a two-year sale of nearly $250 million in Southeast Asian startup holdings. Policy capital has a political expiry date. Founders must diversify investors while Tokyo's promised access to Japanese brands must survive without a government cheque.",
+      "imageAlt": "People seated around a wooden cafe table in conversation with tableware and drinks, evoking startup founders talking with investors",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Cool Japan Fund's closure leaves Southeast Asian startups lamenting loss",
+          "url": "https://asia.nikkei.com/business/startups/cool-japan-fund-s-closure-leaves-southeast-asian-startups-lamenting-loss",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "TAICCA Cultural Content Industry Research Database",
+          "title": "Cool Japan Fund exit: causes of failure and follow-up arrangements",
+          "url": "https://research.taicca.tw/article/cb62089f-f6a7-4599-9dbd-794c529e8dfd",
+          "date": "2026-12-03"
+        },
+        {
+          "source": "Entrepreneur Asia Pacific",
+          "title": "Japan to Wind Down State Fund After US$250 Mn ASEAN Start-Up Push Goes Wary",
+          "url": "https://apac.entrepreneur.com/business-news/japan-to-wind-down-state-fund-after-us250-mn-asean-start-up-push-goes-wary",
+          "date": "2026-12"
+        },
+        {
+          "source": "Stockbiz Vietnam",
+          "title": "Southeast Asia rocked: Fund behind Pizza4P’s and a string of startups set to close after 13 years",
+          "url": "https://stockbiz.vn/en/news/southeast-asia-rocked-fund-behind-pizza4ps-and-a-string-of-startups-set-to-close-after-13-years-with-accumulated-losses-nearing-vnd-9-trillion/43135926",
+          "date": "2026-12"
+        }
+      ]
+    }
+  },
+  {
     "slug": "philippines-taguig-it-park-savya-2026",
     "title": "5991平方米的“特区”：达义市资讯科技园区与菲律宾外包的倒计时",
     "subtitle": "第1577号公告把达义市一座现成写字楼划为资讯科技园区，未列承租人、投资额与岗位数；占经济总量一成的产业正被人工智能重塑，免税能招来企业，补不上教育人才短板",
