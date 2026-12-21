@@ -1,5 +1,70 @@
 [
   {
+    "slug": "yogyakarta-confucius-classroom-trilingual-school-2026",
+    "title": "一间课堂，而非一座学院：中文教育嵌入印尼国民学校的信号",
+    "subtitle": "日惹崇德孔子课堂揭牌，中文从大学合作机构走进国民学校课表；真正的考题是本土师资、自编教材与「和而不同」能否撑住",
+    "category": "华侨华人",
+    "tags": [
+      "东南亚",
+      "印度尼西亚",
+      "华侨华人",
+      "教育",
+      "中文教育",
+      "孔子学院",
+      "孔子课堂",
+      "三语学校",
+      "日惹",
+      "文化交流",
+      "中印尼关系",
+      "民心相通"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-21",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据中国侨网报道，12月17日印尼第二家孔子课堂在日惹崇德三语国民学校揭牌，中文从大学合作机构走进国民学校课表。学校20年从12名学生增至1200余人，华裔与非华裔各半。苏丹期望学生用中文讲好蜡染与哇扬戏，真正的考验是本土师资与教材能否接棒。",
+    "image": "images/articles/yogyakarta-confucius-classroom-trilingual-school-2026.jpg",
+    "imageCredit": "Unsplash (images.unsplash.com/photo-1544776193-352d25ca82cd)",
+    "imageAccessed": "2026-12-21",
+    "imageAlt": "一名亚裔女学生在黄色课桌前低头书写，桌上摊开课本与文具，象征三语学校里的中文课堂",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
+        "url": "https://www.chinaqw.com/hwjy/2026/12-20/415564.shtml",
+        "date": "2026-12-20"
+      },
+      {
+        "source": "中国新闻网",
+        "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
+        "url": "https://www.chinanews.com/hr/2026/12-19/10751470.shtml",
+        "date": "2026-12-19"
+      }
+    ],
+    "en": {
+      "title": "A classroom, not a campus: Chinese-language learning enters Indonesia's national school system",
+      "subtitle": "The Yogyakarta Confucius Classroom moves Chinese from a university partnership into a national school timetable; the real test is local teachers, home-grown materials and whether 'harmony without uniformity' holds",
+      "category": "Overseas Chinese",
+      "country": "Indonesia",
+      "summary": "Indonesia's second Confucius Classroom opened at a trilingual national school in Yogyakarta on 17 December, moving Chinese from university institutes into the school timetable. The school grew from 12 pupils in 2006 to more than 1,200, split evenly between ethnic-Chinese and non-Chinese students. The Sultan wants children to explain batik and wayang in fluent Chinese. The real test is local teachers, home-grown curriculum and whether a one-way pipeline becomes a two-way bridge.",
+      "imageAlt": "An Asian schoolgirl writing at a yellow desk with textbooks and stationery, evoking a Chinese-language class in a trilingual school",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "Confucius Classroom unveiled at Sekolah Budi Utama, a trilingual national school in Yogyakarta, Indonesia",
+          "url": "https://www.chinaqw.com/hwjy/2026/12-20/415564.shtml",
+          "date": "2026-12-20"
+        },
+        {
+          "source": "Chinanews",
+          "title": "Confucius Classroom unveiled at Sekolah Budi Utama in Yogyakarta, Indonesia",
+          "url": "https://www.chinanews.com/hr/2026/12-19/10751470.shtml",
+          "date": "2026-12-19"
+        }
+      ]
+    }
+  },
+  {
     "slug": "mekong-rail-bridge-kunming-singapore-2030-2026",
     "title": "一座桥，两张时间表：湄公河铁路桥把昆明—新加坡走廊推向2030",
     "subtitle": "三国把桥写进2030，但标准轨、融资与通关三张时间表能否对齐，才决定3900公里走廊是否真能成型",
