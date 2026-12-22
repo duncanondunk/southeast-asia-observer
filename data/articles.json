@@ -1,5 +1,56 @@
 [
   {
+    "slug": "indonesia-middle-class-shrink-downmarket-2026",
+    "title": "一碗牛肉饭的价格，成了印尼的全国命题",
+    "subtitle": "印尼中产一年减少460万、占比降至14.8%，企业从1美元牛肉饭到15美元胶囊酒店集体下沉；当连续七年约5%的增长未落进家庭，问题不只是消费降级",
+    "category": "经济产业",
+    "tags": [
+      "印尼",
+      "中产阶级",
+      "消费",
+      "民生",
+      "贫困",
+      "就业",
+      "华商",
+      "东南亚",
+      "经济",
+      "住房"
+    ],
+    "country": "印尼",
+    "date": "2026-12-22",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，印尼企业从1美元牛肉饭到15美元胶囊酒店集体下沉，因中产一年减少460万、占比降至14.8%。本文认为，中产萎缩源于工资停滞、非正式就业与生活成本上涨三重挤压，是需求侧结构降级而非物价冲击；安全网接住底部却兜不住中间，而中间层正是消费、税收与社会稳定的支点。",
+    "image": "images/articles/indonesia-middle-class-shrink-downmarket-2026.jpg",
+    "imageCredit": "Unsplash — photo 1603133872878-684f208fb84b",
+    "imageAccessed": "2026-12-22",
+    "imageAlt": "一盘印尼炒饭配胡萝卜与青菜，象征企业主推的平价餐食",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Indonesian businesses go downmarket as middle class shrinks",
+        "url": "https://asia.nikkei.com/business/business-trends/indonesian-businesses-go-downmarket-as-middle-class-shrinks",
+        "date": "2026-12-14"
+      }
+    ],
+    "en": {
+      "title": "A bowl of beef rice and the shrinkage of Indonesia's middle class",
+      "subtitle": "Indonesia's middle class shrank by 4.6 million in one year to 14.8% of the population, pushing companies from one-dollar meals to $15 capsule hotels; when seven years of ~5% growth never reached households, the problem is bigger than downtrading",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "Nikkei Asia reports that Indonesian companies are pivoting to the low end — one-dollar meals, $15 capsule hotels — as the middle class shrank by 4.6 million in a year to 14.8% of the population. The decline is structural, driven by stagnating wages, informal work and rising living costs, not a price shock. Safety nets catch the bottom but miss the middle, the pivot of consumption, tax revenue and social stability.",
+      "imageAlt": "A plate of Indonesian fried rice with carrot and greens, symbolising the affordable meals companies now promote",
+      "references": [
+        {
+          "source": "Nikkei Asia (日经亚洲)",
+          "title": "Indonesian businesses go downmarket as middle class shrinks",
+          "url": "https://asia.nikkei.com/business/business-trends/indonesian-businesses-go-downmarket-as-middle-class-shrinks",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-dragon-lion-dance-deethnicisation-2026",
     "title": "谁在舞狮头：印尼龙狮的非华裔化与一门民俗的国籍",
     "subtitle": "印尼龙狮运动联合会会员中约七成至八成为非华裔，龙狮已列入全国运动会；当一项中华民俗的主体不再是侨民，本地华裔该做监护人还是搭桥者",
