@@ -1,5 +1,106 @@
 [
   {
+    "slug": "asean-intra-trade-singapore-chair-2027-2026",
+    "title": "22%的天花板：新加坡接任东盟主席，能不能把蓝图变成生意？",
+    "subtitle": "内部贸易占比二十年停在22%，14项优先交付已完成；真正的考题不是再签协议，而是把能源、芯片与数字安排落实为跨境生意",
+    "category": "经济产业",
+    "tags": [
+      "东盟",
+      "新加坡",
+      "区域一体化",
+      "贸易",
+      "数字经济",
+      "能源安全",
+      "供应链",
+      "半导体",
+      "柔佛",
+      "经济特区",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-22",
+    "readingTime": 9,
+    "featured": false,
+    "summary": "据《南华早报》报道，东盟在菲律宾主席年完成19项优先经济交付中的14项，而2027年新加坡接棒时，内部贸易占比二十年停在22%的现实仍在。本文认为，协议不缺、执行才缺：零关税之后，非关税壁垒、芯片管制与能源冲击才是真考题；对东南亚华商而言，认证互认直接决定跨境网络的成本与前途。",
+    "image": "images/articles/asean-intra-trade-singapore-chair-2027-2026.jpg",
+    "imageCredit": "Pexels — photo 41189700 (Singapore central business district skyline)",
+    "imageAccessed": "2026-12-22",
+    "imageAlt": "新加坡中央商务区高楼群与滨海城市景观，象征东盟区域一体化与跨境贸易枢纽",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Time to act: can Singapore get Asean trading with itself?",
+        "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+        "date": "2026-12-21"
+      },
+      {
+        "source": "东盟与中日韩宏观经济研究办公室 AMRO",
+        "title": "ASEAN at a Crossroads: Passways for Deeper Economic Integration",
+        "url": "https://www.amro-asia.org/wp-content/uploads/2026/03/Working-Paper_ASEAN-at-a-Crossroads_Passways-for-Deeper-Economic-Integration_publication.pdf",
+        "date": "2026-04"
+      },
+      {
+        "source": "尤索夫伊萨东南亚研究院 Fulcrum",
+        "title": "ASEAN Matters",
+        "url": "https://fulcrum.sg/article/aseanfocus/asean-matters",
+        "date": "2026-12"
+      },
+      {
+        "source": "菲律宾通讯社 PNA",
+        "title": "Singapore calls for deeper ASEAN integration to avoid 'bending and begging' to superpowers",
+        "url": "https://pna.gov.ph/article/singapore-calls-for-deeper-asean-integration-to-avoid-bending-and-begging-to-superpowers",
+        "date": "2026-12-01"
+      },
+      {
+        "source": "新加坡国会辩论记录 SG Parliament Explorer",
+        "title": "Integration with the Region",
+        "url": "https://www.sgparliament.com/debate/37682",
+        "date": "2026-12"
+      }
+    ],
+    "en": {
+      "title": "The 22 Per Cent Ceiling: Can Singapore Turn ASEAN Blueprints Into Trade?",
+      "subtitle": "Intra-regional trade has stalled near 22 per cent while 14 priority deliverables are done; the real test is turning energy, chip and digital pacts into cross-border business",
+      "category": "Economy & Industry",
+      "country": "Southeast Asia",
+      "summary": "The South China Morning Post reports that ASEAN completed 14 of 19 priority economic deliverables under the Philippine chair, yet intra-regional trade has hovered near 22 per cent for two decades. As Singapore takes the chair in 2027, the real test is enforcement: non-tariff barriers, chip controls and energy shocks matter more than new blueprints. For overseas Chinese traders, mutual recognition of standards decides whether cross-border networks stay competitive.",
+      "imageAlt": "Singapore's central business district skyline, symbolising regional integration and the city-state's role as a trade hub",
+      "references": [
+        {
+          "source": "South China Morning Post (南华早报)",
+          "title": "Time to act: can Singapore get Asean trading with itself?",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "ASEAN+3 Macroeconomic Research Office (AMRO)",
+          "title": "ASEAN at a Crossroads: Passways for Deeper Economic Integration",
+          "url": "https://www.amro-asia.org/wp-content/uploads/2026/03/Working-Paper_ASEAN-at-a-Crossroads_Passways-for-Deeper-Economic-Integration_publication.pdf",
+          "date": "2026-04"
+        },
+        {
+          "source": "ISEAS–Yusof Ishak Institute, Fulcrum",
+          "title": "ASEAN Matters",
+          "url": "https://fulcrum.sg/article/aseanfocus/asean-matters",
+          "date": "2026-12"
+        },
+        {
+          "source": "Philippine News Agency (PNA)",
+          "title": "Singapore calls for deeper ASEAN integration to avoid 'bending and begging' to superpowers",
+          "url": "https://pna.gov.ph/article/singapore-calls-for-deeper-asean-integration-to-avoid-bending-and-begging-to-superpowers",
+          "date": "2026-12-01"
+        },
+        {
+          "source": "Singapore Parliament Explorer",
+          "title": "Integration with the Region",
+          "url": "https://www.sgparliament.com/debate/37682",
+          "date": "2026-12"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-bn-exit-anwar-cabinet-reshuffle-2026",
     "title": "退群八小时，副首相换人：安华改组内阁与巫统的进退两难",
     "subtitle": "阿末扎希宣布国阵退出团结政府并集体辞官，安华当天即获元首御准留任国阵阁员、改委莫哈末卡立；126席简单多数背后，是巫统执政资源与东马议价权的重新定价",
