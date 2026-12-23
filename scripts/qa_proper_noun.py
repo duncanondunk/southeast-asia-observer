@@ -165,6 +165,12 @@ COMPOUND_PROTECT = [
     # Skip there; the country is glossed at its next standalone occurrence
     # (e.g. 越南首家). Seen in the 2026-12-19 Sun PhuQuoc Airways Boeing article.
     "越南太阳富国航空",
+    # Prefix containment: 吉隆坡 inside the neighbourhood phrase 吉隆坡旧古仔
+    # (Kuchai Lama, Kuala Lumpur). Glossing the city mid-toponym produces
+    # "吉隆坡（Kuala Lumpur）旧古仔", which fragments the locality; the city
+    # is glossed at its next standalone occurrence ("从婆罗洲…到吉隆坡的上市连锁").
+    # Seen in the 2026-12-23 KK Mart IPO article.
+    "吉隆坡旧古仔",
 ]
 
 
