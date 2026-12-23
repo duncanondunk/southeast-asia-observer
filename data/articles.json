@@ -1,5 +1,128 @@
 [
   {
+    "slug": "vietnam-90-day-oil-reserves-energy-security-2026",
+    "title": "九十天的账本：越南国家能源储备战略与两位数增长的真实代价",
+    "subtitle": "越南批准到2030年建成相当于90天净进口量的油气储备，同时把液化天然气、煤炭和电池写进同一张表；但目录上的天数，与罐区里的库存、电网里的余量，从来不是一回事",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "能源安全",
+      "石油储备",
+      "液化天然气",
+      "电力",
+      "电网",
+      "厄尔尼诺",
+      "数据中心",
+      "经济产业",
+      "东南亚"
+    ],
+    "country": "越南",
+    "date": "2026-12-23",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《联合早报》报道，越南政府12月18日批准新国家能源安全战略，目标2030年形成相当于90天净进口量的原油与成品油储备，并设定液化天然气、煤炭等目标。本文认为，这是一份为两位数增长兜底的风险清单，而非现成缓冲：口径不同的天数、从零起步的原油库存与滞后的燃气电站，才是真正的考题。",
+    "image": "images/articles/vietnam-90-day-oil-reserves-energy-security-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/38602129)",
+    "imageAccessed": "2026-12-23",
+    "imageAlt": "依山傍海的炼油与储罐设施，白色球罐与塔架沿着海岸线排布，呼应越南在炼厂和深水港附近兴建战略储油设施的规划",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "越南加强能源安全 2030年原油储备达90天净进口量",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261222-10192734",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "越南2030年储油目标为90天净进口量",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261222-10189690",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "共同社英文网（转引路透社） Kyodo News",
+        "title": "Vietnam targets 90 days of oil reserves by 2030 under new energy security strategy",
+        "url": "https://english.kyodonews.net/articles/-/95287",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "能源连接（转引彭博社） Energy Connects",
+        "title": "Vietnam to Invest $5.6 Billion in Power Infrastructure Next Year",
+        "url": "https://www.energyconnects.com/news/renewables/2026/december/vietnam-to-invest-56-billion-in-power-infrastructure-next-year",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "Globe and Street",
+        "title": "Vietnam's EVN targets $5.6 billion in spending as electricity demand grows",
+        "url": "https://globeandstreet.com/news/vietnams-evn-plans-6-5-percent-investment-increase-for-2027/n1585",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "越通社／越南+ VietnamPlus (VNA)",
+        "title": "能源独立——实现两位数增长目标的基础",
+        "url": "https://www.vietnam.vn/zh-cn/tu-chu-nang-luong-nen-tang-cho-muc-tieu-tang-truong-hai-con-so",
+        "date": "2026-11"
+      },
+      {
+        "source": "中国商务部驻越南经商处 MOFCOM Vietnam",
+        "title": "越南投资112.5亿美元用于石油基础设施",
+        "url": "https://vn.mofcom.gov.cn/jmxw/art/2023/art_80bdaf463cb047459154440e6e1a9a9b.html",
+        "date": "2023-07-24"
+      }
+    ],
+    "en": {
+      "title": "The Ninety-Day Ledger: Vietnam's National Energy Reserve Strategy and the Real Price of Double-Digit Growth",
+      "subtitle": "Hanoi has approved a 2030 target of oil and fuel reserves equal to 90 days of net imports, folding LNG, coal and batteries into one framework. But days printed in a decision and barrels sitting in tanks are two different things",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "Lianhe Zaobao reports that Vietnam approved a national energy security strategy on 18 December targeting crude and refined-product reserves equal to 90 days of net imports by 2030, alongside LNG, coal and LPG targets. Rather than a ready-made buffer, this article argues, the strategy is a risk ledger for double-digit growth: incompatible day-count denominators, a crude stockpile starting from zero and LNG power projects running late mean the real test lies in tanks and grids, not in targets.",
+      "imageAlt": "A coastal refinery and storage facility with white spherical tanks and towers lining the shoreline, illustrating plans for strategic oil storage near refineries and deepwater ports",
+      "references": [
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "Vietnam strengthens energy security: 90 days of net imports in crude reserves by 2030",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261222-10192734",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "Vietnam targets 90 days of net imports in oil reserves by 2030",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261222-10189690",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Kyodo News (citing Reuters)",
+          "title": "Vietnam targets 90 days of oil reserves by 2030 under new energy security strategy",
+          "url": "https://english.kyodonews.net/articles/-/95287",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Energy Connects (Bloomberg)",
+          "title": "Vietnam to Invest $5.6 Billion in Power Infrastructure Next Year",
+          "url": "https://www.energyconnects.com/news/renewables/2026/december/vietnam-to-invest-56-billion-in-power-infrastructure-next-year",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Globe and Street",
+          "title": "Vietnam's EVN targets $5.6 billion in spending as electricity demand grows",
+          "url": "https://globeandstreet.com/news/vietnams-evn-plans-6-5-percent-investment-increase-for-2027/n1585",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "VietnamPlus (Vietnam News Agency)",
+          "title": "Energy self-sufficiency: the foundation for a double-digit growth target",
+          "url": "https://www.vietnam.vn/zh-cn/tu-chu-nang-luong-nen-tang-cho-muc-tieu-tang-truong-hai-con-so",
+          "date": "2026-11"
+        },
+        {
+          "source": "MOFCOM Vietnam Economic and Commercial Office",
+          "title": "Vietnam to invest US$11.25 billion in petroleum infrastructure",
+          "url": "https://vn.mofcom.gov.cn/jmxw/art/2023/art_80bdaf463cb047459154440e6e1a9a9b.html",
+          "date": "2023-07-24"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-kk-mart-midnight-economy-ipo-2026",
     "title": "凌晨三点的货架：KK便利超市上市与马来西亚「午夜经济」的真账",
     "subtitle": "一家华人便利店把「不关门」做成资本故事，近半销售额来自夜间；但单店客流下滑、部分夜班亏损与最低工资上调，才是招股书之外的考题",
