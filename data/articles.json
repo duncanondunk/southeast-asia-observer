@@ -1,5 +1,94 @@
 [
   {
+    "slug": "malaysia-duitnow-transfer-cap-cyber-alert-2026",
+    "title": "减速带装上快车道：马来西亚的转账限额，与数字银行“付不出去”的代价",
+    "subtitle": "即时支付单笔上限一夜从5万令吉压到1万令吉，网安警戒同步升级；防住了秒级转走，却也把年末结账的家庭、华商与中小企业推到了“账上有钱却动不了”的门口",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "经济产业",
+      "电子支付",
+      "二维码支付",
+      "网络诈骗",
+      "网络安全",
+      "金融科技",
+      "中小企业",
+      "华商",
+      "金融监管",
+      "银行",
+      "东南亚"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-23",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据《南华早报》报道，马来西亚12月19日将即时支付单笔上限压至1万令吉，并上调网络安全警戒等级。本文认为，这是尚无已确认入侵时先装减速带的预防式治理：限额能争取识别时间，却挡不住拆单与冒充熟人授权，反而让年末结账的家庭与华商中小企业承受“账上有钱却付不出去”的连续性风险。",
+    "image": "images/articles/malaysia-duitnow-transfer-cap-cyber-alert-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/12935064)",
+    "imageAccessed": "2026-12-23",
+    "imageAlt": "咖啡馆柜台前，顾客举起手机对着商户屏幕上显示的二维码扫码付款，两人手部与上半身入镜，呼应马来西亚即时支付与扫码交易的日常场景",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Malaysia's US$2,400 bank transfer cap: fraud deterrent or 'economic problem'?",
+        "url": "https://www.scmp.com/week-asia/economics/article/3378856/malaysias-us2400-bank-transfer-cap-fraud-deterrent-or-economic-problem",
+        "date": "2026-12-21"
+      },
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Malaysian banks limit digital payments amid cybercrime",
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+        "date": "2026-12-19"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "马国再上调网安威胁至警戒级 电子支付单笔限1万令吉",
+        "url": "https://www.zaobao.com/news/sea/story20261219-10178867",
+        "date": "2026-12-19"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "马国通讯部长：银行系统未发生网攻盗款事件",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261220-10181380",
+        "date": "2026-12-20"
+      }
+    ],
+    "en": {
+      "title": "A Speed Bump on the Fast Lane: Malaysia's Transfer Cap and the Price of Banking Continuity",
+      "subtitle": "The instant-transfer ceiling fell from 50,000 to 10,000 ringgit overnight as the cyber alert rose. It slowed second-by-second draining, but left households and Chinese Malaysian SMEs facing accounts with money they cannot move",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "According to the South China Morning Post, Malaysia capped instant transfers at 10,000 ringgit on 19 December as it raised its cyber threat level. The cap is a precaution without a confirmed breach: it buys detection time but cannot stop split transfers or impersonated authorisations, while year-end disruptions show that payment availability is itself a matter of financial security.",
+      "imageAlt": "At a cafe counter, a customer holds up a smartphone to scan a QR code displayed on a merchant screen, showing the everyday instant-payment scene behind Malaysia’s new transfer cap",
+      "references": [
+        {
+          "source": "South China Morning Post (南华早报)",
+          "title": "Malaysia's US$2,400 bank transfer cap: fraud deterrent or 'economic problem'?",
+          "url": "https://www.scmp.com/week-asia/economics/article/3378856/malaysias-us2400-bank-transfer-cap-fraud-deterrent-or-economic-problem",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "South China Morning Post (南华早报)",
+          "title": "Malaysian banks limit digital payments amid cybercrime",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+          "date": "2026-12-19"
+        },
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "Malaysia raises cyber threat alert to caution, caps electronic payments at RM10,000 per transaction",
+          "url": "https://www.zaobao.com/news/sea/story20261219-10178867",
+          "date": "2026-12-19"
+        },
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "Malaysian communications minister says no bank deposits stolen in cyberattacks",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261220-10181380",
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-90-day-oil-reserves-energy-security-2026",
     "title": "九十天的账本：越南国家能源储备战略与两位数增长的真实代价",
     "subtitle": "越南批准到2030年建成相当于90天净进口量的油气储备，同时把液化天然气、煤炭和电池写进同一张表；但目录上的天数，与罐区里的库存、电网里的余量，从来不是一回事",
