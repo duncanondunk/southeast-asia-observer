@@ -1,5 +1,80 @@
 [
   {
+    "slug": "china-tech-singapore-washing-reality-check-2026",
+    "title": "换一块新加坡招牌，就能躲开两套账本吗：「新加坡洗白」遭遇现实检验",
+    "subtitle": "梅塔收购马努斯被否、英伟达芯片经新加坡转运遭追问；中国对新加坡直接投资三年间翻倍有余后小幅回落，注册地不再是免责牌，华商优势正被重新定价",
+    "category": "华侨华人",
+    "tags": [
+      "新加坡",
+      "华侨华人",
+      "华商",
+      "人工智能",
+      "出口管制",
+      "企业出海",
+      "技术自主",
+      "总部经济",
+      "离岸架构",
+      "东南亚"
+    ],
+    "country": "新加坡",
+    "date": "2026-12-24",
+    "readingTime": 14,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，北京否决梅塔收购马努斯、华盛顿追问英伟达芯片经新加坡转运，令中资科技企业的「新加坡洗白」策略遭遇双重检验。本文认为，注册地挡不住两端穿透式审查，华商优势正从注册套利转向可验证的实质合规。",
+    "image": "images/articles/china-tech-singapore-washing-reality-check-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photo-1575206039335-3dec75f15e23)",
+    "imageAccessed": "2026-12-24",
+    "imageAlt": "新加坡中央商务区金融大厦群夜景，星展银行、华侨银行与外资银行标识清晰可见，呼应中资科技企业借新加坡身份进入国际资本与合规体系却遭遇两端审查的命题",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "China tech's rush for Singaporean identity runs into reality check",
+        "url": "https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check",
+        "date": "2026-12-16"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "China's block of Meta-Manus deal spooks entrepreneurs and investors",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-block-of-meta-manus-deal-spooks-entrepreneurs-and-investors",
+        "date": "2026-04-27"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+        "date": "2026-11-20"
+      }
+    ],
+    "en": {
+      "title": "Swapping in a Singapore Nameplate Does Not Erase Two Ledgers: \"Singapore Washing\" Meets a Reality Check",
+      "subtitle": "Meta's blocked Manus acquisition and questions over Nvidia chip diversions through Singapore have punctured the nameplate strategy; Chinese direct investment in Singapore rose from $8.3bn to $17.89bn before easing, and the overseas Chinese business advantage is being repriced",
+      "category": "Overseas Chinese",
+      "country": "Singapore",
+      "summary": "According to Nikkei Asia, Beijing's block of Meta's Manus acquisition and Washington's probe into Nvidia chip diversions through Singapore have exposed the limits of \"Singapore washing.\" The article argues that a change of incorporation cannot shield Chinese tech firms from either Beijing's look-through review of outbound technology transfers or Washington's trace-back of compute end users. For overseas Chinese businesses, the advantage is shifting from registration arbitrage to verifiable substantive compliance.",
+      "imageAlt": "Illuminated financial towers of Singapore's Central Business District at night, with DBS, OCBC and foreign bank signage visible, evoking the scrutiny facing Chinese tech firms that adopt a Singapore corporate identity",
+      "references": [
+        {
+          "source": "Nikkei Asia (日经亚洲)",
+          "title": "China tech's rush for Singaporean identity runs into reality check",
+          "url": "https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check",
+          "date": "2026-12-16"
+        },
+        {
+          "source": "Nikkei Asia (日经亚洲)",
+          "title": "China's block of Meta-Manus deal spooks entrepreneurs and investors",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-block-of-meta-manus-deal-spooks-entrepreneurs-and-investors",
+          "date": "2026-04-27"
+        },
+        {
+          "source": "Nikkei Asia (日经亚洲)",
+          "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-wafer-fab-talent-bottleneck-2026",
     "title": "建一座晶圆厂，不等于拥有造芯能力：越南半导体自主的用人关",
     "subtitle": "首座晶圆厂试产目标从2027年底滑向2028年；外资占电子产品出口98.5%，技术转让多在母子公司间流转。河内要补的不是厂房，是三到五年的工艺经验",
