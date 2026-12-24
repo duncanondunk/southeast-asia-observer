@@ -1,5 +1,94 @@
 [
   {
+    "slug": "thailand-migrant-ransom-camps-krabi-2026",
+    "title": "荒岛上的赎金账本：泰南人口贩运营地重来，为何说“从未被连根拔起”",
+    "subtitle": "两名逃生者牵出240名孟加拉国与罗兴亚移民，每人被额外索要约2400美元；2015年乱葬岗之后，法律收紧为何没能拆掉勒索产业链",
+    "category": "社会文化",
+    "tags": [
+      "泰国",
+      "罗兴亚人",
+      "人口贩运",
+      "跨国犯罪",
+      "跨境治理",
+      "移民",
+      "难民",
+      "人权",
+      "马来西亚",
+      "缅甸",
+      "社会文化",
+      "东南亚"
+    ],
+    "country": "泰国",
+    "date": "2026-12-24",
+    "readingTime": 14,
+    "featured": false,
+    "summary": "据《南华早报》报道，泰国甲米府离岛再现孟加拉国与罗兴亚移民赎金营地，约240人获救，被额外勒索约2400美元（约1.6万元人民币）。2015年乱葬岗后法律虽收紧，腐败保护伞与廉价劳工需求却未拔除；国际法院裁决若缺合法流动通道，反会给贩运集团送来新客源，属地责任不能被“源头在邻国”稀释。",
+    "image": "images/articles/thailand-migrant-ransom-camps-krabi-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/32024340)",
+    "imageAccessed": "2026-12-24",
+    "imageAlt": "从长尾船船头望向安达曼海中的石灰岩离岛，船上悬挂泰国国旗，呼应孟加拉国与罗兴亚移民经泰南海域前往马来西亚的航线",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Migrant ransom camps return to haunt southern Thailand: 'never uprooted'",
+        "url": "https://www.scmp.com/week-asia/people/article/3378939/migrant-ransom-camps-return-haunt-southern-thailand-never-uprooted",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Over 120 migrants from Bangladesh and Myanmar found on uninhabited Thai Island",
+        "url": "https://www.scmp.com/video/world/3378799/over-120-migrants-bangladesh-and-myanmar-found-uninhabited-thai-island",
+        "date": "2026-12-20"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰南甲米救出240名移民 沙敦府加强泰马边境巡逻",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261221-10186338",
+        "date": "2026-12-21"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰无人岛发现逾120缅孟移民 警方展开人口贩运调查",
+        "url": "https://www.zaobao.com/news/sea/story20261220-10182089",
+        "date": "2026-12-20"
+      }
+    ],
+    "en": {
+      "title": "The Ransom Ledger on a Deserted Island: Why Southern Thailand’s Trafficking Camps Were “Never Uprooted”",
+      "subtitle": "Two escapees led police to 240 Bangladeshi and Rohingya migrants held for roughly US$2,400 each. Why did tougher laws after the 2015 graves fail to dismantle the ransom chain?",
+      "category": "Society & Culture",
+      "country": "Thailand",
+      "summary": "According to the South China Morning Post, ransom camps for Bangladeshi and Rohingya migrants have resurfaced on islands off Krabi, with about 240 rescued and survivors extorted an extra US$2,400 each. Tougher laws since the 2015 jungle-camp scandal have not uprooted official complicity or demand for cheap, frightened labour; an ICJ ruling without lawful pathways risks widening the pool. Territorial responsibility cannot be outsourced.",
+      "imageAlt": "View from the bow of a longtail boat flying the Thai flag toward limestone islands in the Andaman Sea, evoking the sea route used by Bangladeshi and Rohingya migrants heading for Malaysia",
+      "references": [
+        {
+          "source": "South China Morning Post (南华早报)",
+          "title": "Migrant ransom camps return to haunt southern Thailand: 'never uprooted'",
+          "url": "https://www.scmp.com/week-asia/people/article/3378939/migrant-ransom-camps-return-haunt-southern-thailand-never-uprooted",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "South China Morning Post (南华早报)",
+          "title": "Over 120 migrants from Bangladesh and Myanmar found on uninhabited Thai Island",
+          "url": "https://www.scmp.com/video/world/3378799/over-120-migrants-bangladesh-and-myanmar-found-uninhabited-thai-island",
+          "date": "2026-12-20"
+        },
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "240 migrants rescued in Krabi, southern Thailand; Satun tightens Thai–Malaysian border patrols",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261221-10186338",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "Over 120 Bangladeshi and Myanmar migrants found on uninhabited Thai island, trafficking probe opened",
+          "url": "https://www.zaobao.com/news/sea/story20261220-10182089",
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  {
     "slug": "china-tech-singapore-washing-reality-check-2026",
     "title": "换一块新加坡招牌，就能躲开两套账本吗：「新加坡洗白」遭遇现实检验",
     "subtitle": "梅塔收购马努斯被否、英伟达芯片经新加坡转运遭追问；中国对新加坡直接投资三年间翻倍有余后小幅回落，注册地不再是免责牌，华商优势正被重新定价",
