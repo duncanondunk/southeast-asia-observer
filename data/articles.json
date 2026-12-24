@@ -1,5 +1,77 @@
 [
   {
+    "slug": "vietnam-wafer-fab-talent-bottleneck-2026",
+    "title": "建一座晶圆厂，不等于拥有造芯能力：越南半导体自主的用人关",
+    "subtitle": "首座晶圆厂试产目标从2027年底滑向2028年；外资占电子产品出口98.5%，技术转让多在母子公司间流转。河内要补的不是厂房，是三到五年的工艺经验",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "半导体",
+      "晶圆制造",
+      "封装测试",
+      "技术转让",
+      "人才回流",
+      "技术自主"
+    ],
+    "country": "越南",
+    "date": "2026-12-24",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据联合早报引述路透社报道，越南首座晶圆厂试产目标从2027年底滑向2028年。本文认为，卡点不在工期而在工艺人才与技术转让：外资占电子产品出口98.5%，技术转让多在母子公司内流转，建一座晶圆厂不等于拥有造芯能力。",
+    "image": "images/articles/vietnam-wafer-fab-talent-bottleneck-2026.jpg",
+    "imageCredit": "Unsplash (photo-1555617981-dac3880eac6e)",
+    "imageAccessed": "2026-12-24",
+    "imageAlt": "一枚印有英特尔标识的处理器安放在黑色电脑主板插槽中，金属固定架与电容细节清晰可见，呼应越南从封装测试迈向晶圆制造的半导体自主命题",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "越南谋求晶片自主 人才与技术转移成瓶颈",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261223-10137538",
+        "date": "2026-12-23"
+      },
+      {
+        "source": "路透社 Reuters",
+        "title": "Viettel begins construction of Vietnam's first chip plant, trial run targeted by end-2027",
+        "url": "https://www.reuters.com/world/asia-pacific/viettel-begins-construction-vietnams-first-chip-plant-trial-run-targeted-by-2026-01-16/",
+        "date": "2026-01-16"
+      },
+      {
+        "source": "青年报 Tuoi Tre（经合组织报告报道）",
+        "title": "芯片出口位居全球第八，越南处于什么位置，又获得了什么？",
+        "url": "https://www.vietnam.vn/zh-cn/xuat-khau-chip-dung-thu-tam-the-gioi-viet-nam-dang-o-dau-va-co-duoc-nhung-gi",
+        "date": "2026-11-26"
+      }
+    ],
+    "en": {
+      "title": "Building a Fab Is Not Building a Capability: Vietnam's Semiconductor Ambition Meets Its Talent Barrier",
+      "subtitle": "Trial production at Viettel's first wafer fab has slipped from late 2027 toward 2028. Foreign firms account for 98.5% of electronics exports, and most technology transfer stays inside corporate groups. What Hanoi lacks is not buildings but three to five years of process experience",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "According to Lianhe Zaobao citing Reuters, trial production at Viettel's first Vietnamese wafer fab has slipped from late 2027 toward 2028. The bottleneck is not construction but process talent and technology transfer: foreign firms account for 98.5% of electronics exports, and most transfers stay within corporate groups. Building a fab is not the same as owning fabrication capability.",
+      "imageAlt": "An Intel-labelled processor seated in a black computer motherboard socket, with its metal retention bracket and capacitors in focus, evoking Vietnam's semiconductor ambition from assembly and testing toward wafer fabrication",
+      "references": [
+        {
+          "source": "Lianhe Zaobao (联合早报)",
+          "title": "Vietnam seeks chip self-reliance as talent and technology transfer become bottlenecks",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261223-10137538",
+          "date": "2026-12-23"
+        },
+        {
+          "source": "Reuters",
+          "title": "Viettel begins construction of Vietnam's first chip plant, trial run targeted by end-2027",
+          "url": "https://www.reuters.com/world/asia-pacific/viettel-begins-construction-vietnams-first-chip-plant-trial-run-targeted-by-2026-01-16/",
+          "date": "2026-01-16"
+        },
+        {
+          "source": "Tuoi Tre (via Vietnam.vn; OECD report coverage)",
+          "title": "Vietnam's chip exports rank eighth globally: where does the country stand and what has it gained?",
+          "url": "https://www.vietnam.vn/zh-cn/xuat-khau-chip-dung-thu-tam-the-gioi-viet-nam-dang-o-dau-va-co-duoc-nhung-gi",
+          "date": "2026-11-26"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-hainan-three-generation-roots-2026",
     "title": "从华文校长到国际学校：张家三代回海南寻根，与一条变细的中文线",
     "subtitle": "79岁的马来西亚琼籍侨领携16名家人回到定安高林村，祠堂前认下的是祖籍，三代之间待续的却是中文；当寻根接上自贸港考察，乡情之外还有一道代际答卷",
