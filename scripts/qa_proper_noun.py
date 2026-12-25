@@ -171,6 +171,18 @@ COMPOUND_PROTECT = [
     # is glossed at its next standalone occurrence ("从婆罗洲…到吉隆坡的上市连锁").
     # Seen in the 2026-12-23 KK Mart IPO article.
     "吉隆坡旧古仔",
+    # Prefix containment: 马来西亚 inside the compound toponym 马来西亚沙巴州
+    # (Sabah state, Malaysia). Glossing the country mid-phrase produces
+    # "马来西亚（Malaysia）沙巴州", splitting a single state designation;
+    # the country is glossed at its next standalone occurrence instead.
+    # Seen in the 2026-12-25 Sabah sovereignty-claim article.
+    "马来西亚沙巴州",
+    # Suffix containment: 菲律宾 inside the mission name 中国驻菲律宾使馆
+    # (Chinese Embassy in the Philippines). Glossing the country mid-name
+    # produces "中国驻菲律宾（Philippines）使馆", fragmenting the institution;
+    # the country is glossed at its next standalone occurrence instead.
+    # Seen in the 2026-12-25 Brunei consular-advisory article.
+    "中国驻菲律宾使馆",
 ]
 
 
