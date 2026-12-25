@@ -1,5 +1,117 @@
 [
   {
+    "slug": "vietnam-hera-drone-china-free-supply-chain-2026",
+    "title": "一架背包无人机与美国的门槛：越南兜售的「去中国供应链」究竟是什么？",
+    "subtitle": "「赫拉」背包无人机获美国国防部批准进口，80套销量与3000万美元营收目标背后，合规出身证明比飞行器本身更值钱，而国产化率与设计权仍是两本账",
+    "category": "地缘政治",
+    "tags": [
+      "越南",
+      "无人机",
+      "国防工业",
+      "军民两用",
+      "供应链",
+      "战略自主",
+      "出口管制",
+      "美国",
+      "地缘政治",
+      "东南亚",
+      "防务"
+    ],
+    "country": "越南",
+    "date": "2026-12-25",
+    "readingTime": 16,
+    "featured": false,
+    "summary": "据联合早报转引彭博社报道，越南「赫拉」背包无人机获美国国防部批准进口，已售约80套、约半数输美，2027年营收目标3000万美元。文章认为，这首先是一张合规准入证：所谓「去中国供应链」实为物料清单审计，折射河内以军民两用与多元采购保留战略余地的算盘，但国产化率与设计权仍是两本账。",
+    "image": "images/articles/vietnam-hera-drone-china-free-supply-chain-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photos/1473968512647-3e447244af8f)",
+    "imageAccessed": "2026-12-25",
+    "imageAlt": "白色四旋翼无人机在城市与林地背景中飞行，四个旋翼与下方云台相机清晰可见，呼应越南背包式无人机与供应链合规话题",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "脱钩中国供应链获美军准入 越南押注无人机推进军事现代化",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261224-10171536",
+        "date": "2026-12-24"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "越南办历来最大国际防务展 寻求扩大国际合作 巩固全球供应链地位",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261210-10136035",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "海峡时报 The Straits Times",
+        "title": "越南军费上升之际展示国防实力，称增强军力不威胁任何国家",
+        "url": "https://www.straitstimes.com/zh-hans/asia/se-asia/vietnam-flexes-defence-muscle-as-military-spending-rises-says-its-build-up-threatens-no-one",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "实时机器人 Real-time Robotics",
+        "title": "Mission-Ready Autonomous Systems | NDAA Compliant Drones",
+        "url": "https://rtrobotics.com/",
+        "date": "2026-12-25"
+      },
+      {
+        "source": "越南中文社（转引《先锋报》）",
+        "title": "胡志明市书记要求解决障碍，推动无人机企业出口",
+        "url": "https://yuenan.com/?p=327176",
+        "date": "2026-11-13"
+      },
+      {
+        "source": "斯德哥尔摩国际和平研究所 SIPRI",
+        "title": "SIPRI Military Expenditure Database",
+        "url": "https://www.sipri.org/databases/milex",
+        "date": "2026-12-25"
+      }
+    ],
+    "en": {
+      "title": "A Backpack Drone and the American Gate: What Is Vietnam Really Selling With Its \"China-Free Supply Chain\"?",
+      "subtitle": "With Pentagon import approval for the HERA backpack drone, a compliance credential matters more than the aircraft itself, while localisation and design authority remain two separate ledgers",
+      "category": "Geopolitics",
+      "country": "Vietnam",
+      "summary": "According to Lianhe Zaobao citing Bloomberg, Vietnam's Real-time Robotics won US Defense Department approval to import its HERA backpack drone, with roughly 80 systems sold and about half going to America. The real product is a compliance credential: 'China-free' supply chains are a bill-of-materials audit serving Hanoi's strategy of preserving options through dual-use production and diversified procurement, even as localisation and design authority remain separate questions.",
+      "imageAlt": "A white quadcopter drone in flight over a forested landscape, its four rotors and underslung gimbal camera visible, evoking Vietnam's backpack drone and supply-chain compliance debate",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Vietnam bets on drones for military modernisation as China-free supply chain wins US approval",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261224-10171536",
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Vietnam holds largest international defence expo, seeking cooperation and a place in global supply chains",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261210-10136035",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "The Straits Times",
+          "title": "Vietnam flexes defence muscle as military spending rises, says its build-up threatens no one",
+          "url": "https://www.straitstimes.com/asia/se-asia/vietnam-flexes-defence-muscle-as-military-spending-rises-says-its-build-up-threatens-no-one",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Real-time Robotics",
+          "title": "Mission-Ready Autonomous Systems | NDAA Compliant Drones",
+          "url": "https://rtrobotics.com/",
+          "date": "2026-12-25"
+        },
+        {
+          "source": "Vietnam Chinese News (citing Tien Phong)",
+          "title": "HCMC Party Secretary calls for removing obstacles to drone exports",
+          "url": "https://yuenan.com/?p=327176",
+          "date": "2026-11-13"
+        },
+        {
+          "source": "Stockholm International Peace Research Institute (SIPRI)",
+          "title": "SIPRI Military Expenditure Database",
+          "url": "https://www.sipri.org/databases/milex",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-november-exports-75-ai-illusion-2026",
     "title": "75.4%的出口狂欢：马来西亚的人工智能红利，有多少落进了本地人的口袋？",
     "subtitle": "11月出口同比激增75.4%创历史纪录，但中间品进口暴增与转口占比提示：这是一轮由芯片价格与算力资本开支支撑起的名义繁荣，增加值才是真考题",
