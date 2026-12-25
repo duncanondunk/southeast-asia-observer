@@ -1,5 +1,106 @@
 [
   {
+    "slug": "malaysia-november-exports-75-ai-illusion-2026",
+    "title": "75.4%的出口狂欢：马来西亚的人工智能红利，有多少落进了本地人的口袋？",
+    "subtitle": "11月出口同比激增75.4%创历史纪录，但中间品进口暴增与转口占比提示：这是一轮由芯片价格与算力资本开支支撑起的名义繁荣，增加值才是真考题",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "出口",
+      "电子电气",
+      "半导体",
+      "人工智能",
+      "供应链",
+      "中间品贸易",
+      "贸易顺差",
+      "华商",
+      "槟城",
+      "东南亚",
+      "经济产业"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-25",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，马来西亚11月出口同比激增75.4%创历史纪录，电子电气产品贡献近六成三增量。但中间品进口暴增62.8%、转口占比两成、环比微降提示：这是由芯片涨价与算力资本开支撑起的名义繁荣，能否转为本地增加值与华商升级才是真问题。",
+    "image": "images/articles/malaysia-november-exports-75-ai-illusion-2026.jpg",
+    "imageCredit": "Unsplash (unsplash.com/photos/1591799264318-7e6ef8ddb7ea)",
+    "imageAccessed": "2026-12-25",
+    "imageAlt": "中央处理器芯片特写，芯片上可见马来西亚制造标识，置于电脑主板上，呼应马来西亚电子电气出口与半导体封装链条",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Malaysia's November exports rise 75.4%, largest gain in decades",
+        "url": "https://asia.nikkei.com/economy/trade/malaysia-s-november-exports-rise-75.4-largest-gain-in-decades",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "马来西亚统计局 Department of Statistics Malaysia",
+        "title": "Monthly External Trade Statistics, November 2026",
+        "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "全球AI热潮带动 马国11月出口激增逾75%",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261218-10174450",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "财联社 CLS",
+        "title": "全球AI热潮带动 马来西亚11月出口激增逾75%",
+        "url": "https://www.cls.cn/detail/2566186",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "TNGlobal",
+        "title": "Malaysia's November exports surge 75.4 pct on AI-driven E&E demand",
+        "url": "https://technode.global/2026/12/18/malaysias-november-exports-surge-75-4-pct-on-ai-driven-ee-demand/",
+        "date": "2026-12-18"
+      }
+    ],
+    "en": {
+      "title": "The 75.4 Percent Export Surge: How Much of Malaysia's AI Windfall Lands in Local Pockets?",
+      "subtitle": "November exports grew 75.4 percent year on year to a record, but a surge in intermediate-goods imports and re-exports points to a nominal boom driven by chip prices and compute spending rather than local value added",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "According to Nikkei Asia, Malaysia's November exports jumped 75.4 percent year on year to a record, with electrical and electronics supplying nearly 63 percent of the gain. Yet intermediate-goods imports surged 62.8 percent, re-exports made up 20.7 percent and exports slipped slightly month on month. The real test is whether a price-driven nominal boom becomes domestic value added and upgrades for Chinese-Malaysian suppliers.",
+      "imageAlt": "Close-up of a computer processor marked Made in Malaysia on a motherboard, evoking Malaysia's electrical and electronics exports and semiconductor assembly chain",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Malaysia's November exports rise 75.4%, largest gain in decades",
+          "url": "https://asia.nikkei.com/economy/trade/malaysia-s-november-exports-rise-75.4-largest-gain-in-decades",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Department of Statistics Malaysia",
+          "title": "Monthly External Trade Statistics, November 2026",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Global AI boom drives Malaysia's November exports up more than 75 percent",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261218-10174450",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "CLS",
+          "title": "Global AI boom drives Malaysia's November exports up more than 75 percent",
+          "url": "https://www.cls.cn/detail/2566186",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "TNGlobal",
+          "title": "Malaysia's November exports surge 75.4 pct on AI-driven E&E demand",
+          "url": "https://technode.global/2026/12/18/malaysias-november-exports-surge-75-4-pct-on-ai-driven-ee-demand/",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  },
+  {
     "slug": "philippines-sabah-claim-seven-filipinos-2026",
     "title": "七个人、15年与一份主权声明：沙巴争端为何总在法律与政治之间打转",
     "subtitle": "7名菲律宾人携枪闯入沙巴海域被判重刑，马尼拉随即重申苏禄主权；当刑事案变成主权牌，真正被搁置的是沙巴百万无国籍者的身份之问",
