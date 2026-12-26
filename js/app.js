@@ -91,7 +91,8 @@
   , '乡村振兴': 'Rural Revitalization', '金柚': 'Golden Pomelo', '农文旅': 'Agri-Culture-Tourism Integration', '集体经济': 'Village Collective Economy', '便利超市': 'Convenience Mart', '午夜经济': 'Midnight Economy', '最低工资': 'Minimum Wage'
   , '侨领': 'Overseas Chinese Community Leader'
   , '晶圆制造': 'Wafer Fabrication', '封装测试': 'Assembly, Testing and Packaging'
-  , '离岸架构': 'Offshore Structuring', '苏禄苏丹国': 'Sultanate of Sulu', '无国籍': 'Statelessness', '冬令营': 'Winter Camp'};
+  , '离岸架构': 'Offshore Structuring', '苏禄苏丹国': 'Sultanate of Sulu', '无国籍': 'Statelessness', '冬令营': 'Winter Camp'
+  , '正大集团': 'CP Group', '虚拟银行': 'Virtual Bank', '关联交易': 'Related-Party Transaction', '中小股东': 'Minority Shareholders', '业务隔离': 'Ring-Fencing'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）
