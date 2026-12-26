@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25",
+  "version": "2026-12-26",
   "rule": "同一 core_material 不得发布≥2次，除非满足例外之一：研究视角实质变化 / 出现新材料 / 事件根本转折 / 产生新热点。film:Dear You 已存在3篇，属历史遗留，今后禁止再发。",
   "materials": {
     "event:马来西亚11月出口同比激增75.4%创纪录·芯片涨价与中间品大进大出下的增加值之问(2026-12)": {
@@ -3612,6 +3612,13 @@
       ],
       "exception": null,
       "note": "视角：聚焦越南私营无人机企业的美国合规准入（国防授权法第889条物料清单审计）、80套销量与3000万美元营收目标，以及国产化率与设计权之辨；区别于本站此前关于越南国家半导体战略、越捷和乐晶圆厂人才瓶颈、美国对越军售与防务展的报道。"
+    },
+    "event:2026亲情中华中国寻根之旅冬令营海南营(2026-12)": {
+      "slugs": [
+        "hainan-diaspora-youth-winter-camp-2026"
+      ],
+      "exception": null,
+      "note": "全新素材（中国侨网2026-12-24转引中新网，12-23琼台师范学院开营）：中国侨联主办、海南省侨联承办，美/马/泰/澳/新/新6国82名华裔青少年10天文化寻根+自贸港研学。角度：机构化、批量化交付的侨务公共产品与课程设计（乡音手艺+航天/博鳌/巴厘村双向侨史），区别于 malaysia-hainan-three-generation-roots-2026（单一家族三代中文递减）、malaysia-joyce-chu-hainan-roots-tour-2026（个人音乐寻根）、malaysian-chinese-ai-roots-seeking-rootlink-2026（AI平台寻根）、hainan-qiaohai-zhumeng-youth-2026（大学生研习活动）、asean-chinese-business-hainan-ftz-2026（侨商自贸港考察）与 beijing-youth-nanyang-history-2026（北京侨史研学）。"
     }
   }
 }
