@@ -183,6 +183,23 @@ COMPOUND_PROTECT = [
     # the country is glossed at its next standalone occurrence instead.
     # Seen in the 2026-12-25 Brunei consular-advisory article.
     "中国驻菲律宾使馆",
+    # Prefix containment: 马尼拉 inside the newspaper title 马尼拉公报
+    # (Manila Bulletin). Glossing the city mid-masthead produces
+    # "《马尼拉（Manila）公报》", which fragments the publication name.
+    # Seen in the 2026-12-26 Philippines–Indonesia health-insurance article.
+    "马尼拉公报",
+    # Suffix containment: 泰国 inside the institution name 泰国央行
+    # (Bank of Thailand). Glossing the country mid-name produces
+    # "泰国（Thailand）央行", especially when the same sentence already
+    # carries 泰国央行（Bank of Thailand）; skip there and gloss 泰国 at its
+    # next standalone occurrence. Seen in the 2026-12-26 CP virtual-bank article.
+    "泰国央行",
+    # Infix containment: 南海 inside the museum name 中国（海南）南海博物馆
+    # (China (Hainan) South China Sea Museum). Glossing the sea mid-name
+    # produces "中国（海南）南海（South China Sea）博物馆", duplicating an
+    # existing parenthetical inside the institution's title. Seen in the
+    # 2026-12-26 Hainan diaspora winter-camp article.
+    "中国（海南）南海博物馆",
 ]
 
 
