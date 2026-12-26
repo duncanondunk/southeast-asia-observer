@@ -92,7 +92,8 @@
   , '侨领': 'Overseas Chinese Community Leader'
   , '晶圆制造': 'Wafer Fabrication', '封装测试': 'Assembly, Testing and Packaging'
   , '离岸架构': 'Offshore Structuring', '苏禄苏丹国': 'Sultanate of Sulu', '无国籍': 'Statelessness', '冬令营': 'Winter Camp'
-  , '正大集团': 'CP Group', '虚拟银行': 'Virtual Bank', '关联交易': 'Related-Party Transaction', '中小股东': 'Minority Shareholders', '业务隔离': 'Ring-Fencing'};
+  , '正大集团': 'CP Group', '虚拟银行': 'Virtual Bank', '关联交易': 'Related-Party Transaction', '中小股东': 'Minority Shareholders', '业务隔离': 'Ring-Fencing'
+  , '医疗保障': 'Healthcare Coverage', '全民医保': 'Universal Health Coverage', '自付费用': 'Out-of-Pocket Spending', '非正规经济': 'Informal Economy'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）

@@ -1,5 +1,96 @@
 [
   {
+    "slug": "philippines-indonesia-health-insurance-gap-2026",
+    "title": "参保了，却仍看不起：东南亚全民医保为何挡不住家庭医疗账单",
+    "subtitle": "菲医保与印尼全民医保覆盖率持续上升，2022至2023年两国仍有逾四分之一人口发生致贫性自付医疗支出；福利包、非正规就业与税收筹资的制度缺口，才是家庭账单沉重的根源",
+    "category": "社会文化",
+    "tags": [
+      "菲律宾",
+      "印度尼西亚",
+      "泰国",
+      "东南亚",
+      "社会政策",
+      "公共卫生",
+      "医疗保障",
+      "全民医保",
+      "自付费用",
+      "非正规经济",
+      "公共财政",
+      "侨汇",
+      "民生",
+      "社会文化"
+    ],
+    "country": "菲律宾",
+    "date": "2026-12-26",
+    "readingTime": 15,
+    "featured": false,
+    "summary": "据《南华早报》报道，菲律宾与印尼全民医保覆盖率已大幅提高，但2022至2023年仍有逾四分之一人口发生致贫性自付医疗支出。文章认为，问题不在参保率，而在福利包、非正规就业与税收筹资的制度缺口；泰国以一般税收托底基本医疗的经验表明，制度设计与财富同样重要。",
+    "image": "images/articles/philippines-indonesia-health-insurance-gap-2026.jpg",
+    "imageCredit": "Unsplash (images.unsplash.com/photo-1576091160399-112ba8d25d1d)",
+    "imageAccessed": "2026-12-26",
+    "imageAlt": "一名身穿白大褂、挂着听诊器的医生低头操作手机，呈现医疗体系中的个体从业者与日常诊疗场景",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
+        "url": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
+        "date": "2026-12-25"
+      },
+      {
+        "source": "经济合作与发展组织 OECD / 世界卫生组织 WHO",
+        "title": "Health at a Glance: Asia/Pacific 2026",
+        "url": "https://oecd.org/en/publications/health-at-a-glance-asia-pacific-2026_b276e208-en.html",
+        "date": "2026-12-10"
+      },
+      {
+        "source": "Tempo（印尼）",
+        "title": "Indonesians Spend Rp175 Trillion in Personal Funds on Healthcare",
+        "url": "https://en.tempo.co/read/2097923/indonesians-spend-rp175-trillion-in-personal-funds-on-healthcare",
+        "date": "2026-04-13"
+      },
+      {
+        "source": "马尼拉公报 Manila Bulletin",
+        "title": "Leachon warns PhilHealth funding cuts pushing more Filipinos into medical debt",
+        "url": "https://mb.com.ph/2025/12/11/leachon-warns-philhealth-funding-cuts-pushing-more-filipinos-into-medical-debt",
+        "date": "2025-12-11"
+      }
+    ],
+    "en": {
+      "title": "Universal on Paper, Exposed in Practice: Why Southeast Asia's Health Insurance Still Leaves Families With Big Bills",
+      "subtitle": "PhilHealth and Indonesia's JKN have expanded enrolment, yet more than a quarter of people in both countries incurred impoverishing out-of-pocket medical costs in 2022–23; thin benefit packages, informal work and tax financing explain the gap",
+      "category": "Society & Culture",
+      "country": "Philippines",
+      "summary": "The South China Morning Post reports that more than a quarter of people in the Philippines and Indonesia incurred impoverishing out-of-pocket medical costs in 2022–23 despite expanded health insurance enrolment. The problem is not enrolment but thin benefit packages, informal employment and weak tax financing. Thailand's tax-funded basic floor shows that design choices matter as much as wealth.",
+      "imageAlt": "A doctor in a white coat with a stethoscope looking down at a phone, evoking everyday clinical practice and the human face of healthcare financing",
+      "references": [
+        {
+          "source": "South China Morning Post (scmp.com)",
+          "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
+          "url": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
+          "date": "2026-12-25"
+        },
+        {
+          "source": "OECD / World Health Organization (oecd.org)",
+          "title": "Health at a Glance: Asia/Pacific 2026",
+          "url": "https://oecd.org/en/publications/health-at-a-glance-asia-pacific-2026_b276e208-en.html",
+          "date": "2026-12-10"
+        },
+        {
+          "source": "Tempo (en.tempo.co)",
+          "title": "Indonesians Spend Rp175 Trillion in Personal Funds on Healthcare",
+          "url": "https://en.tempo.co/read/2097923/indonesians-spend-rp175-trillion-in-personal-funds-on-healthcare",
+          "date": "2026-04-13"
+        },
+        {
+          "source": "Manila Bulletin (mb.com.ph)",
+          "title": "Leachon warns PhilHealth funding cuts pushing more Filipinos into medical debt",
+          "url": "https://mb.com.ph/2025/12/11/leachon-warns-philhealth-funding-cuts-pushing-more-filipinos-into-medical-debt",
+          "date": "2025-12-11"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-cp-virtual-bank-extra-conditions-2026",
     "title": "96.41%的反对票之后：正大集团虚拟银行牌照为何被泰国央行「加码」",
     "subtitle": "正大零售96.41%中小股东否决金融业务重组后，泰国央行追加发牌条件；一张金融与实体分离的监管红线，如何撞上泰国华商集团的公司治理与关联交易账本",
