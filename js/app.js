@@ -95,7 +95,8 @@
   , '正大集团': 'CP Group', '虚拟银行': 'Virtual Bank', '关联交易': 'Related-Party Transaction', '中小股东': 'Minority Shareholders', '业务隔离': 'Ring-Fencing'
   , '7-Eleven': '7-Eleven', '消费者抵制': 'Consumer Boycott', '特许经营': 'Franchising', '边境冲突': 'Border Conflict'
   , '医疗保障': 'Healthcare Coverage', '全民医保': 'Universal Health Coverage', '自付费用': 'Out-of-Pocket Spending', '非正规经济': 'Informal Economy', '涉侨遗存': 'Diaspora Heritage', '活化利用': 'Adaptive Reuse'
-  , '比亚迪': 'BYD', '技术授权': 'Technology Licensing'};
+  , '比亚迪': 'BYD', '技术授权': 'Technology Licensing'
+  , '教育政策': 'Education Policy', '独中统考': 'Unified Examination Certificate (UEC)', '薪资差距': 'Wage Gap'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）

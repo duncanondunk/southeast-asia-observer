@@ -1,5 +1,105 @@
 [
   {
+    "slug": "sarawak-free-tertiary-education-brain-drain-2026",
+    "title": "免学费买不到留下来：砂拉越免费高教计划与一场关于人才归属的测试",
+    "subtitle": "不设服务合约的2.5亿令吉公共投入，遇上近四倍的薪资落差与独中统考生准入的制度突破",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "砂拉越",
+      "经济产业",
+      "高等教育",
+      "教育政策",
+      "人才外流",
+      "薪资差距",
+      "华文教育",
+      "独中统考",
+      "公共财政",
+      "就业"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-27",
+    "readingTime": 16,
+    "featured": false,
+    "summary": "据《南华早报》报道，砂拉越以2.5亿令吉（约4.0亿元人民币）推出不设服务合约的免费高等教育，首年新生报名翻倍，却难解薪资洼地与岗位稀缺。将独中统考生纳入资助，是把华文教育写进资源分配的制度突破；但免学费只能打开入口，留住人才终究要靠产业与薪酬。",
+    "image": "images/articles/sarawak-free-tertiary-education-brain-drain-2026.jpg",
+    "imageCredit": "Unsplash — photo 1523240795612-9a054b0db644",
+    "imageAccessed": "2026-12-27",
+    "imageAlt": "四名年轻学生在图书馆围坐笔记本电脑协作学习，呼应砂拉越免费高等教育与毕业生就业去向之辨",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Malaysia's Sarawak now offers free university education, but can it stem the brain drain?",
+        "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379334/malaysias-sarawak-now-offers-free-university-education-can-it-stem-brain-drain",
+        "date": "2026-12-26"
+      },
+      {
+        "source": "砂拉越政府新闻局 UKAS",
+        "title": "免费高等教育计划拨款有望达10亿令吉",
+        "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/55210",
+        "date": "2026-11"
+      },
+      {
+        "source": "The Star",
+        "title": "Sarawak UEC holders eligible for free tertiary education",
+        "url": "https://www.thestar.com.my/news/nation/2026/10/14/sarawak-uec-holders-eligible-for-free-tertiary-education",
+        "date": "2026-10-14"
+      },
+      {
+        "source": "砂拉越政府新闻局 UKAS",
+        "title": "RM250 Million Allocated For Free Tertiary Education Scheme In 2026",
+        "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/29191",
+        "date": "2025-11"
+      },
+      {
+        "source": "砂拉越人新闻网 Sarawaku",
+        "title": "Sarawak's free university education allocation to hit RM1 bln by 2029",
+        "url": "https://news.sarawaku.com/sarawak-s-free-university-education-allocation-to-hit-rm1-bln-by-2029-46754",
+        "date": "2026-11-30"
+      }
+    ],
+    "en": {
+      "title": "Free Tuition Cannot Buy Permanence: Sarawak's Education Bargain and the Test of Talent Attachment",
+      "subtitle": "A bond-free RM250 million public investment meets a nearly fourfold pay gap — and a quiet institutional breakthrough for Chinese-independent-school graduates",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "Sarawak's bond-free free tertiary education scheme has doubled first-year enrolment, yet tuition alone cannot offset a wage structure that pays Kuching marketing managers nearly a quarter of Singapore's rate. Including Chinese-independent-school certificate holders marks a real institutional opening. Retention will depend on jobs, not subsidies.",
+      "imageAlt": "Four young students collaborating around laptops in a library, illustrating the debate over free tertiary education and graduate retention in Sarawak.",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Malaysia's Sarawak now offers free university education, but can it stem the brain drain?",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379334/malaysias-sarawak-now-offers-free-university-education-can-it-stem-brain-drain",
+          "date": "2026-12-26"
+        },
+        {
+          "source": "Sarawak Public Communications Unit (UKAS)",
+          "title": "Allocation For FTES Could Reach RM1 Billion",
+          "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/55218",
+          "date": "2026-11"
+        },
+        {
+          "source": "The Star",
+          "title": "Sarawak UEC holders eligible for free tertiary education",
+          "url": "https://www.thestar.com.my/news/nation/2026/10/14/sarawak-uec-holders-eligible-for-free-tertiary-education",
+          "date": "2026-10-14"
+        },
+        {
+          "source": "Sarawak Public Communications Unit (UKAS)",
+          "title": "RM250 Million Allocated For Free Tertiary Education Scheme In 2026",
+          "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/29191",
+          "date": "2025-11"
+        },
+        {
+          "source": "Sarawaku",
+          "title": "Sarawak's free university education allocation to hit RM1 bln by 2029",
+          "url": "https://news.sarawaku.com/sarawak-s-free-university-education-allocation-to-hit-rm1-bln-by-2029-46754",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-kim-long-byd-battery-hue-2026",
     "title": "1.3亿美元买标准，不买电芯：越南金龙与比亚迪的顺化账本",
     "subtitle": "比亚迪首次以技术合作方式在境外落地电池工厂，越南本土资本扛下重资产；3吉瓦时电池包产能背后，本地化率、原产地规则与授权边界才是真正的考题",
