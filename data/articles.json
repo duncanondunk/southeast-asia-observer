@@ -1,5 +1,116 @@
 [
   {
+    "slug": "cambodia-7eleven-exit-thai-boycott-2026",
+    "title": "一家美日品牌的泰国死结：7-11撤出柬埔寨，是谁把便利店变成了战场",
+    "subtitle": "商标、特许经营与货架各有国籍，边境冲突却让消费者把一家美日品牌记在泰国账上；从125家到23家，关店背后是封关与抵制两本账，以及一场没有终点的经济冷战",
+    "category": "经济产业",
+    "tags": [
+      "柬埔寨",
+      "泰国",
+      "7-Eleven",
+      "正大集团",
+      "消费者抵制",
+      "特许经营",
+      "边境冲突",
+      "供应链",
+      "零售业",
+      "东南亚"
+    ],
+    "country": "柬埔寨",
+    "date": "2026-12-27",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据联合早报转引法新社报道，泰国正大集团旗下零售公司的7-11柬埔寨门店圣诞节全面停运，125家一年内缩至23家。症结不是便利店经营失利，而是商标属美日、特许经营与供货属泰国的多层国籍：边境冲突与抵制把美日品牌记成泰国账，封关与拒买叠加，中越及本土厂商补位；停火未通边令风险无法定价。",
+    "image": "images/articles/cambodia-7eleven-exit-thai-boycott-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photo/night-view-of-convenience-store-exterior-33708388)",
+    "imageAccessed": "2026-12-27",
+    "imageAlt": "雨夜中亮灯的7-11便利店门面，门前停放汽车与摩托车，橱窗内货架清晰可见，映照东南亚街景中的跨国零售终端",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "泰柬边境冲突引发抵制潮 7-Eleven正式全面撤出柬埔寨",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261226-10203822",
+        "date": "2026-12-26"
+      },
+      {
+        "source": "The Nation Thailand",
+        "title": "CP All to end 7-Eleven operations in Cambodia on Dec 25 as two Makro stores stay open",
+        "url": "https://nationthailand.com/business/tech/40073899",
+        "date": "2026-11-25"
+      },
+      {
+        "source": "星洲日报 Sin Chew Daily",
+        "title": "泰柬冲突波及零售 柬埔寨7-11圣诞节结业",
+        "url": "https://www.sinchew.com.my/news/20261126/international/8120983",
+        "date": "2026-11-26"
+      },
+      {
+        "source": "Capital Times",
+        "title": "7-Eleven Leaves Cambodia as Thai Goods Boycott Cuts Imports From Thailand by 40%",
+        "url": "https://capitaltimes.asia/business/consumer/7-eleven-exits-cambodia-thai-goods-boycott-cp-all",
+        "date": "2026-12-26"
+      },
+      {
+        "source": "柬新社 AKP",
+        "title": "「柬埔寨制造」的这一年",
+        "url": "https://cn.akp.gov.kh/post/detail/392",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "经济部国际贸易署（转引Kiripost）",
+        "title": "泰国CP ALL将终止柬埔寨7-Eleven营运，泰柬贸易额下滑28%",
+        "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=45&pid=822625",
+        "date": "2026-11-26"
+      }
+    ],
+    "en": {
+      "title": "A Thai Knot in an American Brand: 7-Eleven's Exit from Cambodia and the Politics of Who Owns a Shelf",
+      "subtitle": "The trademark, the franchisee and the shelves carried three different passports—yet shoppers billed an American-Japanese brand for a Thai border war. From 125 stores to 23, the exit exposes the unpriceable risk of a ceasefire without an open border",
+      "category": "Economy & Industry",
+      "country": "Cambodia",
+      "summary": "AFP reporting carried by Lianhe Zaobao confirms that CP All ended all 7-Eleven operations in Cambodia on Christmas Day, cutting its network from 125 stores to 23 in a year. The cause was not retail failure but layered nationality: an American-Japanese trademark operated by a Thai franchisee with Thai-heavy shelves was billed for a border war. Separating closed crossings from consumer boycotts shows why a ceasefire without reopened gates makes such political risk unpriceable for regional operators.",
+      "imageAlt": "A brightly lit 7-Eleven storefront on a wet night, with cars and motorbikes parked outside and stocked shelves visible through the glass, evoking a cross-border retail outlet in a Southeast Asian street",
+      "references": [
+        {
+          "source": "Lianhe Zaobao (zaobao.com)",
+          "title": "Thai-Cambodian border conflict and boycott force 7-Eleven's full exit from Cambodia",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261226-10203822",
+          "date": "2026-12-26"
+        },
+        {
+          "source": "The Nation Thailand",
+          "title": "CP All to end 7-Eleven operations in Cambodia on Dec 25 as two Makro stores stay open",
+          "url": "https://nationthailand.com/business/tech/40073899",
+          "date": "2026-11-25"
+        },
+        {
+          "source": "Sin Chew Daily",
+          "title": "Thai-Cambodian conflict hits retail: Cambodia's 7-Eleven outlets to close at Christmas",
+          "url": "https://www.sinchew.com.my/news/20261126/international/8120983",
+          "date": "2026-11-26"
+        },
+        {
+          "source": "Capital Times",
+          "title": "7-Eleven Leaves Cambodia as Thai Goods Boycott Cuts Imports From Thailand by 40%",
+          "url": "https://capitaltimes.asia/business/consumer/7-eleven-exits-cambodia-thai-goods-boycott-cp-all",
+          "date": "2026-12-26"
+        },
+        {
+          "source": "AKP (Cambodia News Agency)",
+          "title": "A year of \"Made in Cambodia\"",
+          "url": "https://cn.akp.gov.kh/post/detail/392",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Kiripost (via Taiwan Ministry of Economic Affairs)",
+          "title": "CP ALL to terminate 7-Eleven operations in Cambodia as Thai-brand boycott bites",
+          "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=45&pid=822625",
+          "date": "2026-11-26"
+        }
+      ]
+    }
+  },
+  {
     "slug": "diaspora-heritage-fujian-law-nanyang-2026",
     "title": "从封存档案到活着的街巷：福建侨遗条例与华侨记忆尚未回答的问题",
     "subtitle": "华侨大学陈志宏受访时描述了涉侨遗存从抢救到立法、数字化与活化利用的转向。但一纸省级条例，既解不开侨乡的产权死结，也回答不了槟城与马六甲的华人建筑究竟由谁来讲述",
