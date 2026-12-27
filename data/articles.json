@@ -1,5 +1,60 @@
 [
   {
+    "slug": "diaspora-heritage-fujian-law-nanyang-2026",
+    "title": "从封存档案到活着的街巷：福建侨遗条例与华侨记忆尚未回答的问题",
+    "subtitle": "华侨大学陈志宏受访时描述了涉侨遗存从抢救到立法、数字化与活化利用的转向。但一纸省级条例，既解不开侨乡的产权死结，也回答不了槟城与马六甲的华人建筑究竟由谁来讲述",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "文化遗产",
+      "涉侨遗存",
+      "福建",
+      "马来西亚",
+      "槟城",
+      "马六甲",
+      "侨乡",
+      "侨批",
+      "东南亚",
+      "数字化",
+      "活化利用",
+      "侨务",
+      "治理"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-27",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据中国侨网转引「东西问」专访，福建首部涉侨遗存省级条例2026年7月施行，侨宅保护从抢救封存转向立法、数字化与活化。但产权与修缮账难靠情怀解决，三维扫描只是备份而非替身；马六甲、槟城华人建筑属本地社群，南洋并非侨乡海外分部，遗存能否「活」取决于谁仍在使用它。",
+    "image": "images/articles/diaspora-heritage-fujian-law-nanyang-2026.jpg",
+    "imageCredit": "Pexels (pexels.com/photos/9495962)",
+    "imageAccessed": "2026-12-27",
+    "imageAlt": "马来西亚槟城丘公祠正面全景，飞檐嵌瓷雕饰、石狮与广场上的零星行人，呈现海外华人宗祠建筑的保护现状",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "东西问丨陈志宏：如何让涉侨文化遗存从「留下来」到「活起来」？",
+        "url": "https://www.chinaqw.com/hwjy/2026/12-25/415774.shtml",
+        "date": "2026-12-25"
+      }
+    ],
+    "en": {
+      "title": "From Sealed Archives to Living Streets: Fujian's Heritage Law and the Unfinished Question of Overseas-Chinese Memory",
+      "subtitle": "Huaqiao University's Chen Zhihong describes a shift from rescue to legislation, digitisation and adaptive reuse. But a provincial law cannot by itself settle property rights in Qiaoxiang—or who owns the narrative of Chinese heritage in Penang and Malacca",
+      "category": "Overseas Chinese",
+      "country": "Malaysia",
+      "summary": "A China Qiao Wang interview with Huaqiao University's Chen Zhihong describes Fujian's first provincial diaspora-heritage regulation, effective July 2026, as a shift from passive rescue to legislation, digitisation and adaptive reuse. Yet property titles, vacant houses and repair bills cannot be settled by nostalgia; a 3D scan is a backup, not a successor. Malacca and Penang's Chinese buildings belong to local communities and legal regimes, not to a Fujian branch office. Heritage is alive only if someone still uses it.",
+      "imageAlt": "Frontal view of Khoo Kongsi in George Town, Penang, with ornate ceramic roof ridges, stone lions and visitors in the courtyard, evoking living overseas-Chinese clan architecture",
+      "references": [
+        {
+          "source": "China Qiao Wang (chinaqw.com)",
+          "title": "East-West Question | Chen Zhihong: How to keep overseas-Chinese cultural remains from merely 'surviving' to 'coming alive'?",
+          "url": "https://www.chinaqw.com/hwjy/2026/12-25/415774.shtml",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  },
+  {
     "slug": "philippines-indonesia-health-insurance-gap-2026",
     "title": "参保了，却仍看不起：东南亚全民医保为何挡不住家庭医疗账单",
     "subtitle": "菲医保与印尼全民医保覆盖率持续上升，2022至2023年两国仍有逾四分之一人口发生致贫性自付医疗支出；福利包、非正规就业与税收筹资的制度缺口，才是家庭账单沉重的根源",
