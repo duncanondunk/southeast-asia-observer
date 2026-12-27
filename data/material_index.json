@@ -2,6 +2,13 @@
   "version": "2026-12-27",
   "rule": "同一 core_material 不得发布≥2次，除非满足例外之一：研究视角实质变化 / 出现新材料 / 事件根本转折 / 产生新热点。film:Dear You 已存在3篇，属历史遗留，今后禁止再发。",
   "materials": {
+    "event:越南金龙顺化比亚迪技术合作电池包厂投产·1.3亿美元越方独投与电芯留华下的标准授权、本地化率及东盟原产地之问(2026-12)": {
+      "slugs": [
+        "vietnam-kim-long-byd-battery-hue-2026"
+      ],
+      "exception": null,
+      "note": "全新素材（Nikkei Asia 2026-12-21「Vietnam's Kim Long taps BYD technology in new battery plant」+ Kim Long 官方 12-17 竣工稿/1-27 动工稿 + CnevPost 12-18 + 越南政府网 + Economic Times Auto 多源交叉核验）。核心为顺化1.3亿美元电池包厂（一期3GWh商用车、二期规划6GWh无时间表、11个月建成、BYD 不出资不持股仅输出刀片LFP标准与产线、模组与PACK集成而非电芯制造）、本土化率90%企业愿景 vs 越南汽车业2030年22%—30%国家目标、东盟RVC≥40%原产地规则与税费结构、FUTA集团旗下金龙与中国厦门金龙无股权关系及玉柴/东风德纳/长安中国供应链拼图。与 event:越南VinFast以3.7亿美元收购日产墨西哥COMPAS工厂（整车资产收购）、event:越南隆城机场启用前34家国际航司要求推迟转场（基建）及各类比亚迪整车/泰国电动车条目明确区分：本篇聚焦中国电池企业首次以境外技术授权落地的边界与东道国能力获取之辨。"
+    },
     "event:马来西亚11月出口同比激增75.4%创纪录·芯片涨价与中间品大进大出下的增加值之问(2026-12)": {
       "slugs": [
         "malaysia-november-exports-75-ai-illusion-2026"

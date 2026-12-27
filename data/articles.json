@@ -1,5 +1,107 @@
 [
   {
+    "slug": "vietnam-kim-long-byd-battery-hue-2026",
+    "title": "1.3亿美元买标准，不买电芯：越南金龙与比亚迪的顺化账本",
+    "subtitle": "比亚迪首次以技术合作方式在境外落地电池工厂，越南本土资本扛下重资产；3吉瓦时电池包产能背后，本地化率、原产地规则与授权边界才是真正的考题",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "经济产业",
+      "比亚迪",
+      "电动汽车",
+      "电池",
+      "技术授权",
+      "技术转让",
+      "本地化",
+      "供应链",
+      "制造业",
+      "原产地规则",
+      "东南亚",
+      "中国"
+    ],
+    "country": "越南",
+    "date": "2026-12-27",
+    "readingTime": 16,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，越南金龙汽车与比亚迪在顺化建成1.3亿美元电池包工厂，由越方全额出资、比亚迪输出技术标准。本文认为，这并非合资或完整技术转让，而是「对方出钱、我方出标准」的轻资产授权：电芯仍在中国，3吉瓦时产能服务商用车与东盟原产地规则，90%本地化愿景与国家22%至30%目标之间仍有落差。",
+    "image": "images/articles/vietnam-kim-long-byd-battery-hue-2026.jpg",
+    "imageCredit": "Unsplash — photo 1544620347",
+    "imageAccessed": "2026-12-27",
+    "imageAlt": "黄昏公路上的长途客车，象征越南金龙以商用车为起点的电动化与本地化路径",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
+        "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+        "date": "2026-12-21"
+      },
+      {
+        "source": "CnEVPost",
+        "title": "BYD's first overseas tech-partnership battery plant begins operations in Vietnam",
+        "url": "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "越南政府新闻网 VGP",
+        "title": "Viet Nam targets to raise localization rate of key industries to 40-45% by 2030",
+        "url": "https://en.baochinhphu.vn/viet-nam-targets-to-raise-localization-rate-of-key-industries-to-40-45-by-2030-111260526102633124.htm",
+        "date": "2026-05-26"
+      },
+      {
+        "source": "Kim Long Motor 官方",
+        "title": "KIM LONG MOTOR：电池包生产工厂奠基动工——掌控电动汽车核心技术征程中的战略性跨越",
+        "url": "https://kimlongmotor.com.vn/zh/truyen-thong/kim-long-motor:-dong-tho-xay-dung-nha-may-san-xuat-pin-%E2%80%93--buoc-tien-chien-luoc-trong-hanh-trinh-lam-chu-cong-nghe--xe-dien--kim-long-motor-261",
+        "date": "2026-01-27"
+      },
+      {
+        "source": "经济时报 Automotive Economic Times",
+        "title": "Kim Long, BYD open $130 million EV battery plant in Vietnam",
+        "url": "https://auto.economictimes.indiatimes.com/news/industry/kim-long-byd-open-130-million-ev-battery-plant-in-vietnam/136818663",
+        "date": "2026-12-17"
+      }
+    ],
+    "en": {
+      "title": "$130 million for standards, not cells: the Hue ledger of Kim Long and BYD",
+      "subtitle": "BYD's first overseas battery plant built through a technology partnership leaves the heavy capital to a Vietnamese partner; behind the 3 GWh of pack capacity lie harder questions of local content, rules of origin and the limits of licensing.",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "Nikkei Asia reports that Vietnam's Kim Long Motor and BYD Battery opened a US$130 million battery plant in Hue, funded entirely by the Vietnamese partner while BYD supplied technical standards. The deal is an asset-light licensing arrangement rather than a joint venture: cells remain in China, the 3 GWh line assembles packs mainly for commercial vehicles, and ASEAN origin rules help exports. The gap between Kim Long's 90% localisation ambition and Vietnam's 22-30% automotive benchmark defines the real test.",
+      "imageAlt": "A long-distance coach on a road at dusk, symbolising Kim Long Motor's commercial-vehicle route to electrification and localisation.",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
+          "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "CnEVPost",
+          "title": "BYD's first overseas tech-partnership battery plant begins operations in Vietnam",
+          "url": "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Vietnam Government Portal (VGP)",
+          "title": "Viet Nam targets to raise localization rate of key industries to 40-45% by 2030",
+          "url": "https://en.baochinhphu.vn/viet-nam-targets-to-raise-localization-rate-of-key-industries-to-40-45-by-2030-111260526102633124.htm",
+          "date": "2026-05-26"
+        },
+        {
+          "source": "Kim Long Motor",
+          "title": "Groundbreaking of Kim Long Motor's EV Battery Pack Plant with BYD Battery Technical Support",
+          "url": "https://kimlongmotor.com.vn/zh/truyen-thong/kim-long-motor:-dong-tho-xay-dung-nha-may-san-xuat-pin-%E2%80%93--buoc-tien-chien-luoc-trong-hanh-trinh-lam-chu-cong-nghe--xe-dien--kim-long-motor-261",
+          "date": "2026-01-27"
+        },
+        {
+          "source": "Economic Times Auto",
+          "title": "Kim Long, BYD open $130 million EV battery plant in Vietnam",
+          "url": "https://auto.economictimes.indiatimes.com/news/industry/kim-long-byd-open-130-million-ev-battery-plant-in-vietnam/136818663",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  },
+  {
     "slug": "cambodia-7eleven-exit-thai-boycott-2026",
     "title": "一家美日品牌的泰国死结：7-11撤出柬埔寨，是谁把便利店变成了战场",
     "subtitle": "商标、特许经营与货架各有国籍，边境冲突却让消费者把一家美日品牌记在泰国账上；从125家到23家，关店背后是封关与抵制两本账，以及一场没有终点的经济冷战",
