@@ -200,6 +200,20 @@ COMPOUND_PROTECT = [
     # existing parenthetical inside the institution's title. Seen in the
     # 2026-12-26 Hainan diaspora winter-camp article.
     "中国（海南）南海博物馆",
+    # Prefix containment: 马来西亚 inside the compound state designation
+    # 马来西亚砂拉越州 (Sarawak state, Malaysia). Glossing the country mid-name
+    # produces "马来西亚（Malaysia）砂拉越州", splitting a single state
+    # designation (cf. 马来西亚沙巴州). The country is glossed at its next
+    # standalone occurrence instead. Seen in the 2026-12-27 Sarawak
+    # free-tertiary-education article.
+    "马来西亚砂拉越州",
+    # Prefix containment: 越南 inside the company shorthand 越南金龙
+    # (Kim Long Motor of Vietnam), used in the title and body. Glossing the
+    # country mid-name produces "越南（Vietnam）金龙", which is not a valid
+    # company rendering (cf. 越南太阳富国航空). The country is glossed at its
+    # next standalone occurrence ("越南商用车制造商"). Seen in the 2026-12-27
+    # Kim Long–BYD Hue battery article.
+    "越南金龙",
 ]
 
 
