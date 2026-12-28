@@ -1,5 +1,59 @@
 [
   {
+    "slug": "jinan-university-diaspora-archive-ai-qiaopi-2026",
+    "title": "一馆书香连四海：暨南大学世华馆与离散记忆的基础设施",
+    "subtitle": "5万余册涉侨文献、19家海外联络点与历史系学生写的「侨批智能体」，让一所因南洋而生的大学图书馆成为观察离散记忆如何被生产与使用的样本",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "东南亚",
+      "南洋",
+      "侨批",
+      "档案",
+      "数字化",
+      "人工智能",
+      "文化认同",
+      "历史",
+      "暨南大学",
+      "图书馆",
+      "族谱",
+      "广州"
+    ],
+    "country": "中国",
+    "date": "2026-12-28",
+    "readingTime": 14,
+    "featured": false,
+    "summary": "据《光明日报》报道，暨南大学世界华侨华人文献馆藏涉侨文献5万余册（件），依托海外校友设19家收集联络点，把散落东南亚与北美的契约、护照、族谱与侨批收回广州。学生开发的「侨批智能体」降低了阅读门槛，但认出字迹之后真正稀缺的是语境；这套网络须是双向协作，而非单向归藏。",
+    "image": "images/articles/jinan-university-diaspora-archive-ai-qiaopi-2026.jpg",
+    "imageCredit": "Unsplash — photo 1456513080510-7bf3a84b82f8",
+    "imageAccessed": "2026-12-28",
+    "imageAlt": "书架前的摊开书册、钢笔与手写笔记，呼应暨南大学世华馆收藏及青年学生研读侨批与族谱的场景",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "暨南大学图书馆：以侨为桥，一馆书香连四海",
+        "url": "https://www.chinaqw.com/hwjy/2026/12-25/415798.shtml",
+        "date": "2026-12-25"
+      }
+    ],
+    "en": {
+      "title": "An Archive That Reaches Four Seas: Jinan University's Diaspora Collection and the Infrastructure of Memory",
+      "subtitle": "Over 50,000 documents, nineteen overseas alumni liaison points and a student-built qiaopi agent turn a university library born out of Nanyang into a case study of how diaspora memory is produced and used",
+      "category": "Overseas Chinese",
+      "country": "China",
+      "summary": "According to Guangming Daily, Jinan University's World Overseas Chinese Documentation Centre holds over 50,000 documents and runs nineteen overseas collection points through alumni, bringing deeds, passports, genealogies and qiaopi back from Southeast Asia and North America. Students are building a conversational qiaopi agent to read handwritten letters. Yet after transcription comes context, and the network's value lies in reciprocal collaboration with local communities rather than a one-way flow into a central archive.",
+      "imageAlt": "An open printed book, a fountain pen and a handwritten notebook before bookshelves, evoking the study of qiaopi and genealogies at Jinan University's diaspora archive",
+      "references": [
+        {
+          "source": "China Qiao Wang (chinaqw.com)",
+          "title": "Jinan University Library: Bridging the World with Overseas Chinese Documentation",
+          "url": "https://www.chinaqw.com/hwjy/2026/12-25/415798.shtml",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  },
+  {
     "slug": "sarawak-free-tertiary-education-brain-drain-2026",
     "title": "免学费买不到留下来：砂拉越免费高教计划与一场关于人才归属的测试",
     "subtitle": "不设服务合约的2.5亿令吉公共投入，遇上近四倍的薪资落差与独中统考生准入的制度突破",
