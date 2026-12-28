@@ -214,6 +214,12 @@ COMPOUND_PROTECT = [
     # next standalone occurrence ("越南商用车制造商"). Seen in the 2026-12-27
     # Kim Long–BYD Hue battery article.
     "越南金龙",
+    # Cross-boundary false match: 越南 inside "跨越南中国海" (crossing the South
+    # China Sea) — the 跨 of 跨越 + 越南中国海, where the intended toponym is
+    # 南中国海 (South China Sea). Glossing it produces "跨越南（Vietnam）中国海",
+    # which is factually wrong. Seen in the 2026-12-28 Jinan University
+    # diaspora-archive article.
+    "跨越南中国海",
 ]
 
 
