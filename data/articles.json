@@ -1,5 +1,107 @@
 [
   {
+    "slug": "bali-tourism-limits-carrying-capacity-2026",
+    "title": "四名游客对一名居民：巴厘岛的旅游热，该踩刹车了？",
+    "subtitle": "《日经亚洲》追问增长上限，通胀、水土与文化承载共同给「人次神话」算账",
+    "category": "社会文化",
+    "tags": [
+      "巴厘岛",
+      "印度尼西亚",
+      "社会文化",
+      "旅游业",
+      "过度旅游",
+      "旅游承载力",
+      "旅游税",
+      "通货膨胀",
+      "生活成本",
+      "环境",
+      "文化遗产",
+      "华商",
+      "东南亚"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-28",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《日经亚洲》评论，巴厘岛450万至500万居民每年面对近2000万岛外游客，约一人对四人。游客冲高、税入增长的同时，通胀逼近上限，水路与垃圾承压。文章认为，15万印尼盾旅游税买不到承载力，区域旅游须从比人次转向人均收益、居民体感与资源折旧的平衡。",
+    "image": "images/articles/bali-tourism-limits-carrying-capacity-2026.jpg",
+    "imageCredit": "Pexels — photo 33792082 (Dwi Candra)",
+    "imageAccessed": "2026-12-28",
+    "imageAlt": "巴厘岛库塔海滩密布的遮阳伞与游客人群，直观呈现旅游承载压力",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Bali must put limits on its tourism boom",
+        "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom",
+        "date": "2026-12-20"
+      },
+      {
+        "source": "Asia Daily Indonesia",
+        "title": "Bali Warns of Thin Inflation Room as Holiday Demand Meets Tight Food Stocks",
+        "url": "https://id.asiadaily.org/news/20372",
+        "date": "2026-12"
+      },
+      {
+        "source": "Bali Observer",
+        "title": "Bali Reports More Than 372,000 Foreign Arrivals in December",
+        "url": "https://baliobserver.com/bali-reports-more-than-372000-foreign-arrivals-in-december",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "Bali Observer",
+        "title": "Bali Officials Flag Holiday Supply Risks After 5.85% Growth Reported",
+        "url": "https://baliobserver.com/bali-officials-flag-holiday-supply-risks-after-585-growth-reported",
+        "date": "2026-12-21"
+      },
+      {
+        "source": "State Line Media",
+        "title": "巴厘岛冲刺720万外国游客目标，15万盾征费维持不变",
+        "url": "https://statelinemedia.world/zh/article/2026-10-24-pariwisata-bali-diproyeksi-tembus-72-juta-wisman-2026",
+        "date": "2026-10-24"
+      }
+    ],
+    "en": {
+      "title": "Four Visitors per Resident: Why Bali's Tourism Boom Needs a Brake",
+      "subtitle": "Nikkei Asia questions the growth ceiling as inflation, water and culture put a price on the headcount myth",
+      "category": "Society & Culture",
+      "country": "Indonesia",
+      "summary": "According to a Nikkei Asia opinion piece, Bali's 4.5–5 million residents face nearly 20 million outside visitors a year, roughly four per resident. As arrivals and tax receipts climb, inflation nears its ceiling and water, roads and waste systems strain. A 150,000-rupiah levy cannot buy carrying capacity; the region must shift from headcount to per-visitor yield, resident welfare and resource depreciation.",
+      "imageAlt": "Rows of beach umbrellas and crowds of visitors on Kuta Beach, Bali, illustrating tourism carrying-capacity pressure",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Bali must put limits on its tourism boom",
+          "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom",
+          "date": "2026-12-20"
+        },
+        {
+          "source": "Asia Daily Indonesia",
+          "title": "Bali Warns of Thin Inflation Room as Holiday Demand Meets Tight Food Stocks",
+          "url": "https://id.asiadaily.org/news/20372",
+          "date": "2026-12"
+        },
+        {
+          "source": "Bali Observer",
+          "title": "Bali Reports More Than 372,000 Foreign Arrivals in December",
+          "url": "https://baliobserver.com/bali-reports-more-than-372000-foreign-arrivals-in-december",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Bali Observer",
+          "title": "Bali Officials Flag Holiday Supply Risks After 5.85% Growth Reported",
+          "url": "https://baliobserver.com/bali-officials-flag-holiday-supply-risks-after-585-growth-reported",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "State Line Media",
+          "title": "Bali projects 7.1–7.2 million foreign visitors in 2026, tourism levy unchanged",
+          "url": "https://statelinemedia.world/zh/article/2026-10-24-pariwisata-bali-diproyeksi-tembus-72-juta-wisman-2026",
+          "date": "2026-10-24"
+        }
+      ]
+    }
+  },
+  {
     "slug": "singapore-2026-balance-of-costs-2026",
     "title": "平衡的价钱：新加坡2026年，一份年度清单里的内外两本账",
     "subtitle": "方言松绑、反对党领袖悬缺、部长加薪、烟霾重返与美方关税威胁，被同一份资产负债表串在一起：当平衡成为国策，每次让步都在被逐项标价",
