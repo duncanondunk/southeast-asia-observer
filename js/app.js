@@ -97,7 +97,8 @@
   , '医疗保障': 'Healthcare Coverage', '全民医保': 'Universal Health Coverage', '自付费用': 'Out-of-Pocket Spending', '非正规经济': 'Informal Economy', '涉侨遗存': 'Diaspora Heritage', '活化利用': 'Adaptive Reuse'
   , '比亚迪': 'BYD', '技术授权': 'Technology Licensing'
   , '教育政策': 'Education Policy', '独中统考': 'Unified Examination Certificate (UEC)', '薪资差距': 'Wage Gap'
-  , '佐科': 'Jokowi', '吉布兰': 'Gibran Rakabuming Raka', '印尼团结党': 'Indonesian Solidarity Party (PSI)', '副总统': 'Vice Presidency', '政治家族': 'Political Dynasty', '叛国罪': 'Treason', '协商一致': 'Consensus Decision-Making (Musyawarah Mufakat)', '执政联盟': 'Ruling Coalition'};
+  , '佐科': 'Jokowi', '吉布兰': 'Gibran Rakabuming Raka', '印尼团结党': 'Indonesian Solidarity Party (PSI)', '副总统': 'Vice Presidency', '政治家族': 'Political Dynasty', '叛国罪': 'Treason', '协商一致': 'Consensus Decision-Making (Musyawarah Mufakat)', '执政联盟': 'Ruling Coalition'
+  , '方言': 'Dialects', '华语': 'Mandarin', '文化政策': 'Cultural Policy', '薪酬': 'Public Sector Pay', '跨境污染': 'Transboundary Pollution', '公积金': 'Central Provident Fund'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）

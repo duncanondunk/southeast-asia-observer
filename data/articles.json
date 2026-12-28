@@ -1,5 +1,99 @@
 [
   {
+    "slug": "singapore-2026-balance-of-costs-2026",
+    "title": "平衡的价钱：新加坡2026年，一份年度清单里的内外两本账",
+    "subtitle": "方言松绑、反对党领袖悬缺、部长加薪、烟霾重返与美方关税威胁，被同一份资产负债表串在一起：当平衡成为国策，每次让步都在被逐项标价",
+    "category": "社会文化",
+    "tags": [
+      "新加坡",
+      "方言",
+      "华语",
+      "文化政策",
+      "政治",
+      "反对党",
+      "黄循财",
+      "薪酬",
+      "烟霾",
+      "跨境污染",
+      "关税",
+      "公积金",
+      "数据中心",
+      "华商",
+      "印尼",
+      "美国",
+      "治理"
+    ],
+    "country": "新加坡",
+    "date": "2026-12-28",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据《南华早报》年度回顾，新加坡2026年同时经历方言放映松绑、反对党领袖悬缺、15年来首次部长加薪、11年后烟霾重返与最高20%美方关税威胁。这些议题指向同一道题：当平衡成为国策，文化让步、高薪与跨境合规都在被逐项标价，而华商与侨社是隐性承担者。",
+    "image": "images/articles/singapore-2026-balance-of-costs-2026.jpg",
+    "imageCredit": "Unsplash — photo-1519181245277-cffeb31da2e3",
+    "imageAccessed": "2026-12-28",
+    "imageAlt": "红色灯笼上书写汉字并排悬挂，映衬新加坡华族方言与语言文化遗产的存续议题",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
+        "url": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+        "date": "2026-12-27"
+      },
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Singapore relaxes screening of dialect films after Dear You film spurs debate",
+        "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3364979/singapore-relaxes-screening-dialect-films-after-dear-you-film-spurs-debate",
+        "date": "2026-08-23"
+      },
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Singapore passes tougher anti-haze laws, fines increase 10 times against offenders",
+        "url": "https://www.scmp.com/week-asia/health-environment/article/3373296/singapore-passes-tougher-anti-haze-laws-fines-increase-10-times-against-offenders",
+        "date": "2026-11"
+      },
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Singapore files charges against Megaspeed, darkening firm's cloud of controversy",
+        "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+        "date": "2026-12-25"
+      }
+    ],
+    "en": {
+      "title": "The Price of Balance: Singapore's 2026 and Its Two Ledgers",
+      "subtitle": "Dialect easing, a vacant opposition post, ministerial pay rises, returning haze and tariff threats belong on one balance sheet: when balance becomes state policy, every concession carries an itemised price",
+      "category": "Society & Culture",
+      "country": "Singapore",
+      "summary": "According to the SCMP's 2026 review of Singapore, dialect-film easing, a vacant opposition leader post, the first ministerial pay rise in 15 years, returning haze and a proposed 20 per cent US tariff are one story: balance is being itemised and repriced, with Chinese businesses and diaspora communities quietly absorbing the compliance bill.",
+      "imageAlt": "Red lanterns inscribed with Chinese calligraphy hanging in rows, evoking the debate over Chinese dialects and cultural heritage in Singapore",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+          "date": "2026-12-27"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Singapore relaxes screening of dialect films after Dear You film spurs debate",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3364979/singapore-relaxes-screening-dialect-films-after-dear-you-film-spurs-debate",
+          "date": "2026-08-23"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Singapore passes tougher anti-haze laws, fines increase 10 times against offenders",
+          "url": "https://www.scmp.com/week-asia/health-environment/article/3373296/singapore-passes-tougher-anti-haze-laws-fines-increase-10-times-against-offenders",
+          "date": "2026-11"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Singapore files charges against Megaspeed, darkening firm's cloud of controversy",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  },
+  {
     "slug": "jokowi-political-network-unraveling-2026",
     "title": "血缘退场与协商一致：佐科政治网络瓦解，印尼权力联盟如何重新定价",
     "subtitle": "吉布兰因学历裁决辞去副总统、里斯提约从窃听案升级为叛国案、阿姆兰以协商一致补位——三件事指向同一条逻辑：2024年那场权宜联姻的溢价，正在被逐项收回",
