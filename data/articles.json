@@ -1,5 +1,117 @@
 [
   {
+    "slug": "lancang-mekong-coop-2-guilin-mines-2026",
+    "title": "九份文件与33座矿场：澜湄合作2.0能否把跨境外部性变成一笔可核查的账",
+    "subtitle": "桂林峰会递出的33座矿场清单，比9份成果文件更接近区域治理的痛点：谁在排污、谁在买单、谁来读数",
+    "category": "地缘政治",
+    "tags": [
+      "东南亚",
+      "地缘政治",
+      "澜湄合作",
+      "湄公河",
+      "跨境治理",
+      "跨境污染",
+      "水资源",
+      "网络诈骗",
+      "人工智能",
+      "污染者付费",
+      "区域合作"
+    ],
+    "country": "东南亚",
+    "date": "2026-12-29",
+    "readingTime": 12,
+    "featured": false,
+    "summary": "据联合早报报道，第五次澜湄合作领导人会议在桂林通过《桂林宣言》等9份文件，开启「澜湄合作2.0」；泰国向中国提交缅甸境内33座矿场清单，并提议「污染者付费」与约16个联合监测站。文章认为，2.0成色不取决于文件数量，而取决于买家溯源、共同读数与资金链治理能否把跨境外部性变成可核查的账本。",
+    "image": "images/articles/lancang-mekong-coop-2-guilin-mines-2026.jpg",
+    "imageCredit": "Pexels — photo 19580769",
+    "imageAccessed": "2026-12-29",
+    "imageAlt": "湄公河日落时分停泊在岸边的渔船与浑黄河水，映照流域水资源治理与跨境污染所牵动的沿岸生计",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "澜湄六国通过九文件 联手打击电诈与治理污染",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261228-10214758",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "新华社 Xinhua / 中国政府网",
+        "title": "李强出席澜沧江—湄公河合作第五次领导人会议",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089819.htm",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "澜湄合作中国秘书处 LMC China Secretariat",
+        "title": "澜沧江-湄公河合作第五次领导人会议桂林宣言",
+        "url": "https://www.lmcchina.org/zywj/202612/t20261229_12087783.html",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "中央社 CNA",
+        "title": "泰国与缅甸领导人会面 聚焦河川污染及打击跨境犯罪合作",
+        "url": "https://www.cna.com.tw/news/aopl/202612280238.aspx",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "东盟头条 ASEAN-ICM",
+        "title": "泰国请求中国协助调查缅甸五座重点矿山 涉跨境水污染",
+        "url": "https://www.asean-icm.com.kh/post/37127",
+        "date": "2026-12-19"
+      },
+      {
+        "source": "Thais.com 泰国新闻汇编",
+        "title": "泰国披露缅甸上游50处高风险矿山，将于12月14日至15日与中国磋商",
+        "url": "https://thais.com/news-416436",
+        "date": "2026-12-09"
+      }
+    ],
+    "en": {
+      "title": "Nine Documents and 33 Mines: Can Lancang–Mekong Cooperation 2.0 Turn Cross-Border Externalities into an Auditable Ledger?",
+      "subtitle": "The 33-mine list handed to Beijing at the Guilin summit goes closer to the pain point of regional governance than nine outcome documents: who pollutes, who pays, and who certifies the readings",
+      "category": "Geopolitics",
+      "country": "Southeast Asia",
+      "summary": "According to Lianhe Zaobao, the fifth Lancang–Mekong Cooperation leaders' meeting in Guilin adopted nine outcome documents and launched 'LMC 2.0', while Thailand submitted a list of 33 mines in Myanmar to China and proposed polluter-pays and roughly 16 joint water-quality stations. The real test is not the document count but whether buyer tracing, shared readings and financial-chain enforcement can turn cross-border externalities into an auditable ledger.",
+      "imageAlt": "Fishing boats moored along a muddy Mekong River bank at sunset, reflecting the livelihoods tied to basin water governance and cross-border pollution",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Lancang–Mekong Six Countries Adopt Nine Documents to Jointly Combat Scams and Tackle Pollution",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261228-10214758",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "Xinhua / Chinese Government",
+          "title": "Li Qiang Attends the Fifth Lancang–Mekong Cooperation Leaders' Meeting",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089819.htm",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "LMC China Secretariat",
+          "title": "Guilin Declaration of the Fifth Lancang–Mekong Cooperation Leaders' Meeting",
+          "url": "https://www.lmcchina.org/zywj/202612/t20261229_12087783.html",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Central News Agency (CNA)",
+          "title": "Thai and Myanmar Leaders Meet on River Pollution and Cross-Border Crime Cooperation",
+          "url": "https://www.cna.com.tw/news/aopl/202612280238.aspx",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "ASEAN-ICM",
+          "title": "Thailand Requests Chinese Assistance Investigating Five Priority Mines in Myanmar Over Cross-Border Water Pollution",
+          "url": "https://www.asean-icm.com.kh/post/37127",
+          "date": "2026-12-19"
+        },
+        {
+          "source": "Thais.com",
+          "title": "Thailand Discloses 50 High-Risk Mines Upstream in Myanmar, Plans Talks with China on 14–15 December",
+          "url": "https://thais.com/news-416436",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  {
     "slug": "tasco-cocc-vietnam-driver-platform-2026",
     "title": "一手卖车，一手收过路费：塔斯科买下可可搜索，越南道路上的入口之争",
     "subtitle": "《日经亚洲》关注的这笔收购，标的不是谷歌的份额，而是从搜索框延伸到收费闸机与充电桩的车主闭环",
