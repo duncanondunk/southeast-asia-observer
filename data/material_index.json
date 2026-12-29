@@ -2,6 +2,13 @@
   "version": "2026-12-29",
   "rule": "同一 core_material 不得发布≥2次，除非满足例外之一：研究视角实质变化 / 出现新材料 / 事件根本转折 / 产生新热点。film:Dear You 已存在3篇，属历史遗留，今后禁止再发。",
   "materials": {
+    "event:越南Tasco经莲花数字平台全资收购Coc Coc与VTII·不停车收费加搜索地图的车主入口闭环(2026-12)": {
+      "slugs": [
+        "tasco-cocc-vietnam-driver-platform-2026"
+      ],
+      "exception": null,
+      "note": "全新素材（Nikkei Asia 2026-12-22「Vietnam's Volvo distributor acquires Google search rival Coc Coc」）。与既有越南隆城机场/金龙比亚迪电池/车市电动车/中资车企出海等条目区分：本文聚焦本土汽车经销商借VETC电子收费、Goong地图、VTII出行软件与Coc Coc搜索构建车主数字入口，分析搜索份额叙事陷阱、利润下滑驱动的转型、数据合规下业务隔离与中资车企入口依附。"
+    },
     "event:越南金龙顺化比亚迪技术合作电池包厂投产·1.3亿美元越方独投与电芯留华下的标准授权、本地化率及东盟原产地之问(2026-12)": {
       "slugs": [
         "vietnam-kim-long-byd-battery-hue-2026"

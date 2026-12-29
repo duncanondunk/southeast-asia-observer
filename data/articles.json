@@ -1,5 +1,105 @@
 [
   {
+    "slug": "tasco-cocc-vietnam-driver-platform-2026",
+    "title": "一手卖车，一手收过路费：塔斯科买下可可搜索，越南道路上的入口之争",
+    "subtitle": "《日经亚洲》关注的这笔收购，标的不是谷歌的份额，而是从搜索框延伸到收费闸机与充电桩的车主闭环",
+    "category": "经济产业",
+    "tags": [
+      "越南",
+      "经济产业",
+      "东南亚",
+      "搜索引擎",
+      "数字平台",
+      "电子收费",
+      "汽车",
+      "平台经济",
+      "数据合规",
+      "华商",
+      "数字主权"
+    ],
+    "country": "越南",
+    "date": "2026-12-29",
+    "readingTime": 11,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，越南吉利与沃尔沃经销商塔斯科通过新设平台全资收购本土搜索引擎可可及出行软件公司。文章认为，这笔未披露价格的交易买的不是搜索份额，而是不停车收费、地图、充电与车主账户的闭环；当整车利润下滑、数据合规趋严，本土渠道商正把「卖车」改写为「经营每一公里」，中资车企出海须面对入口依附。",
+    "image": "images/articles/tasco-cocc-vietnam-driver-platform-2026.jpg",
+    "imageCredit": "Pexels — photo 30077777 (Nguyen Designer)",
+    "imageAccessed": "2026-12-29",
+    "imageAlt": "越南城市主干道上汽车与摩托车分道通行、设有限速标志的繁忙交通场景，映照车主数字平台所依托的道路场景",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Vietnam's Volvo distributor acquires Google search rival Coc Coc",
+        "url": "https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "Tuoi Tre (via Vietnam.vn)",
+        "title": "The major player behind VETC's toll collection acquires the Coc Coc browser",
+        "url": "https://www.vietnam.vn/en/ong-lon-dung-sau-thu-phi-vetc-thau-tom-trinh-duyet-coc-coc",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "VnEconomy (via VinBizLink)",
+        "title": "Tasco Completes Investments in Coc Coc and VTII",
+        "url": "https://vinbizlink.com/en/vietnam-news/808",
+        "date": "2026-12-18"
+      },
+      {
+        "source": "盖世汽车 Gasgoo",
+        "title": "越南吉利沃尔沃经销商Tasco收购本土搜索引擎Coc Coc，布局司机数字平台",
+        "url": "https://m.gasgoo.com/news/70482006.html",
+        "date": "2026-12-24"
+      },
+      {
+        "source": "WeGlot (StatCounter data)",
+        "title": "International search engines: a guide by market",
+        "url": "https://www.weglot.com/zh/blog/international-search-engines",
+        "date": "2026-10"
+      }
+    ],
+    "en": {
+      "title": "One Hand Selling Cars, the Other Collecting Tolls: Tasco Buys Coc Coc and the Fight for Vietnam's Road Gateway",
+      "subtitle": "The deal Nikkei Asia flagged is not about Google's share, but a driver loop stretching from the search box to toll gates and charging points",
+      "category": "Economy & Industry",
+      "country": "Vietnam",
+      "summary": "According to Nikkei Asia, Vietnamese auto distributor Tasco acquired local search engine Coc Coc and mobility software firm VTII through a newly created digital platform. The deal is less about challenging Google's 93% search dominance than about linking electronic toll collection, mapping, charging and driver accounts into one closed loop. As vehicle margins shrink and data rules tighten, domestic distributors are turning car sales into per-kilometre platform governance — a shift Chinese automakers must now navigate.",
+      "imageAlt": "A busy divided boulevard in Vietnam with cars and motorbikes in separate lanes beneath speed-limit signs, illustrating the road setting behind a driver digital platform",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Vietnam's Volvo distributor acquires Google search rival Coc Coc",
+          "url": "https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Tuoi Tre (via Vietnam.vn)",
+          "title": "The major player behind VETC's toll collection acquires the Coc Coc browser",
+          "url": "https://www.vietnam.vn/en/ong-lon-dung-sau-thu-phi-vetc-thau-tom-trinh-duyet-coc-coc",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "VnEconomy (via VinBizLink)",
+          "title": "Tasco Completes Investments in Coc Coc and VTII",
+          "url": "https://vinbizlink.com/en/vietnam-news/808",
+          "date": "2026-12-18"
+        },
+        {
+          "source": "Gasgoo",
+          "title": "Vietnamese Geely and Volvo distributor Tasco acquires local search engine Coc Coc to build a driver digital platform",
+          "url": "https://m.gasgoo.com/news/70482006.html",
+          "date": "2026-12-24"
+        },
+        {
+          "source": "WeGlot (StatCounter data)",
+          "title": "International search engines: a guide by market",
+          "url": "https://www.weglot.com/zh/blog/international-search-engines",
+          "date": "2026-10"
+        }
+      ]
+    }
+  },
+  {
     "slug": "anutin-che-kung-temple-chinese-name-hong-kong-2026",
     "title": "一块写着「陈锡尧先生」的木牌：阿努廷香港拜车公，私人仪式如何变成区域政治文本",
     "subtitle": "「0032」与中文名并列，香港华语仪式空间里的身份信号，及其在桂林澜湄峰会前的边界",
