@@ -220,6 +220,14 @@ COMPOUND_PROTECT = [
     # which is factually wrong. Seen in the 2026-12-28 Jinan University
     # diaspora-archive article.
     "跨越南中国海",
+    # Prefix containment: 北京 inside the Chinese joint-venture partner's full
+    # legal name 北京铂宇天地科技发展有限公司 (Beijing Platinum World Technology
+    # Development), which already carries its own English gloss in the same
+    # sentence. Inserting 北京（Beijing） inside the company name would both
+    # fragment the entity and duplicate "Beijing". Seen in the 2026-12-29 Laos
+    # Houaphanh rare-earth spill article.
+    "北京铂宇天地科技发展有限公司",
+    "北京铂宇天地",
 ]
 
 
