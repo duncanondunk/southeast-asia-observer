@@ -1,5 +1,81 @@
 [
   {
+    "slug": "anutin-che-kung-temple-chinese-name-hong-kong-2026",
+    "title": "一块写着「陈锡尧先生」的木牌：阿努廷香港拜车公，私人仪式如何变成区域政治文本",
+    "subtitle": "「0032」与中文名并列，香港华语仪式空间里的身份信号，及其在桂林澜湄峰会前的边界",
+    "category": "华侨华人",
+    "tags": [
+      "阿努廷",
+      "泰国",
+      "华侨华人",
+      "香港",
+      "粤语",
+      "身份政治",
+      "文化认同",
+      "民间外交",
+      "澜湄合作",
+      "中泰关系",
+      "东南亚"
+    ],
+    "country": "泰国",
+    "date": "2026-12-29",
+    "readingTime": 10,
+    "featured": false,
+    "summary": "据中国侨网报道，泰国总理阿努廷在香港车公庙上香，木牌刻「0032」与中文名「陈锡尧先生」，此行属私人行程，随后赴桂林共同主持第五次澜湄合作领导人会议。文章认为，木牌把国家序号与家族祖籍叠在同一物件上，香港华语仪式空间提供了低成本身份信号；但血缘是通道而非政策，区域合作仍须靠制度交付。",
+    "image": "images/articles/anutin-che-kung-temple-chinese-name-hong-kong-2026.jpg",
+    "imageCredit": "Pexels — photo 35782148 (Willian Justen)",
+    "imageAccessed": "2026-12-29",
+    "imageAlt": "香港黄大仙祠牌坊前上香祈福的人群与缭绕香火，映照华语民间信仰的公共仪式空间",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "泰国总理阿努廷现身香港拜车公 祈福牌刻中文名「陈锡尧」",
+        "url": "https://www.chinaqw.com/hwjy/2026/12-28/415834.shtml",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "人民日报",
+        "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
+        "url": "https://cpc.people.com.cn/n1/2026/1224/c64094-40857078.html",
+        "date": "2026-12-24"
+      },
+      {
+        "source": "香港特别行政区政府非物质文化遗产办事处",
+        "title": "车公诞（香港非遗清单项目3.1）",
+        "url": "https://www.hkichdb.gov.hk/zht/item.html?078214d9-28ac-4700-8c45-5eb4885311b4",
+        "date": "2026-12-29"
+      }
+    ],
+    "en": {
+      "title": "A wooden plaque inscribed \"Mr Chen Xiyao\": Anutin at Hong Kong's Che Kung Temple, and how a private ritual becomes a regional political text",
+      "subtitle": "\"0032\" alongside a Chinese name: an identity signal in Hong Kong's Chinese ritual space, and its limits before the Guilin Lancang–Mekong summit",
+      "category": "Overseas Chinese",
+      "country": "Thailand",
+      "summary": "According to China Qiao Wang, Thai Prime Minister Anutin worshipped at Hong Kong's Che Kung Temple, where a wooden plaque bears \"0032\" and his Chinese name \"Mr Chen Xiyao\". The private trip preceded the fifth Lancang–Mekong Cooperation Leaders' Meeting in Guilin, which he co-chaired. The plaque fuses state rank with family ancestry in a Chinese ritual space, a low-cost identity signal. Yet bloodline is a channel, not a policy: subregional delivery still requires institutional follow-through.",
+      "imageAlt": "Worshippers burning incense before the gateway of Wong Tai Sin Temple in Hong Kong, illustrating the public space of Chinese popular ritual",
+      "references": [
+        {
+          "source": "China Qiao Wang (中国侨网)",
+          "title": "Thai PM Anutin worships Che Kung in Hong Kong; blessing plaque inscribed with Chinese name \"Chen Xiyao\"",
+          "url": "https://www.chinaqw.com/hwjy/2026/12-28/415834.shtml",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "People's Daily",
+          "title": "Li Qiang to attend the fifth Lancang–Mekong Cooperation Leaders' Meeting",
+          "url": "https://cpc.people.com.cn/n1/2026/1224/c64094-40857078.html",
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Hong Kong Intangible Cultural Heritage Office",
+          "title": "Che Kung Festival (Hong Kong ICH List item 3.1)",
+          "url": "https://www.hkichdb.gov.hk/zht/item.html?078214d9-28ac-4700-8c45-5eb4885311b4",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  },
+  {
     "slug": "bali-tourism-limits-carrying-capacity-2026",
     "title": "四名游客对一名居民：巴厘岛的旅游热，该踩刹车了？",
     "subtitle": "《日经亚洲》追问增长上限，通胀、水土与文化承载共同给「人次神话」算账",
