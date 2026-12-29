@@ -101,7 +101,8 @@
   , '方言': 'Dialects', '华语': 'Mandarin', '文化政策': 'Cultural Policy', '薪酬': 'Public Sector Pay', '跨境污染': 'Transboundary Pollution', '公积金': 'Central Provident Fund'
   , '巴厘岛': 'Bali', '过度旅游': 'Overtourism', '旅游承载力': 'Tourism Carrying Capacity', '旅游税': 'Tourism Levy'
   , '搜索引擎': 'Search Engine', '数字平台': 'Digital Platform', '电子收费': 'Electronic Toll Collection', '数据合规': 'Data Compliance'
-  , '污染者付费': 'Polluter Pays', '区域合作': 'Regional Cooperation'};
+  , '污染者付费': 'Polluter Pays', '区域合作': 'Regional Cooperation'
+  , '信息公开': 'Information Disclosure', '砷污染': 'Arsenic Contamination', '公民监测': 'Citizen Monitoring'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）

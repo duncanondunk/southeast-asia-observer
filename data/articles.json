@@ -1,5 +1,82 @@
 [
   {
+    "slug": "laos-houaphanh-rare-earth-spill-verification-2026",
+    "title": "鱼为什么死了：老挝华潘稀土矿泄漏，一场关于谁来读数的争执",
+    "subtitle": "池体溃决之后，死鱼与「没有化学品」两套叙述对撞：争议的核心不是水有没有毒，而是谁有权取样、公布读数并为此担责",
+    "category": "经济产业",
+    "tags": [
+      "老挝",
+      "稀土",
+      "矿业",
+      "中资企业",
+      "企业出海",
+      "关键矿产",
+      "环境治理",
+      "信息公开",
+      "砷污染",
+      "公民监测",
+      "社区",
+      "东南亚"
+    ],
+    "country": "老挝",
+    "date": "2026-12-29",
+    "readingTime": 14,
+    "featured": false,
+    "summary": "据《南华早报》报道，老挝华潘省第四区中老合资稀土矿11月池体溃决，泥水进入南文河，村民以死鱼、皮疹和自测砷值质疑官方「没有化学品」的结论。文章认为，争议核心不是单次检测，而是谁有权取样、公开读数并担责：合资结构分散了问责，沉默则把解释权让给转述者；把监测权交出去，才是中资矿业出海真正的护城河。",
+    "image": "images/articles/laos-houaphanh-rare-earth-spill-verification-2026.jpg",
+    "imageCredit": "Pexels — photo 5368119",
+    "imageAccessed": "2026-12-29",
+    "imageAlt": "临水而建的东南亚乡村木屋与浑浊发黑的河道，映照矿区泄漏后沿河村庄对水质与生计的忧虑",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379496/anger-laos-over-rare-earth-mine-pollution-why-are-fish-dying",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "企业与人权资源中心 Business & Human Rights Resource Centre",
+        "title": "老挝：华潘省暂停中资运营稀土矿场，两处池体溃决污染当地水道",
+        "url": "https://www.business-humanrights.org/zh-hant/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/houaphanh-suspends-rare-earth-mine-after-two-ponds-breach",
+        "date": "2026-11-17"
+      },
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Laos ‘least-developed’ status shift, Tata meeting, Taiwan local elections",
+        "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/laos-least-developed-status-shift-tata-meeting-taiwan-local-elections",
+        "date": "2026-11-24"
+      }
+    ],
+    "en": {
+      "title": "\"Why Are the Fish Dying?\": A Rare Earth Spill in Laos and the Fight Over Who Certifies the Water",
+      "subtitle": "After the pond breach, dead fish collide with an official \"no chemicals\" assurance: the real dispute is who may sample, publish and answer for the readings",
+      "category": "Economy & Industry",
+      "country": "Laos",
+      "summary": "According to the South China Morning Post, ponds at a Chinese–Lao joint-venture rare earth mine in Houaphanh breached in November, sending muddy run-off into the Nam Vaen River while villagers cited dead fish, rashes and their own arsenic test against official assurances. The real dispute is over who samples, publishes and answers for the readings; a diffuse joint-venture responsibility chain and corporate silence only erode trust. Sharing monitoring is the credible moat for Chinese mining abroad.",
+      "imageAlt": "Stilt houses beside a dark, turbid river in a Southeast Asian riverside settlement, reflecting villagers' anxiety over water quality and livelihoods after a mine spill",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379496/anger-laos-over-rare-earth-mine-pollution-why-are-fish-dying",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "Business & Human Rights Resource Centre",
+          "title": "Laos: Houaphanh provincial authorities suspend Chinese-operated rare earth mining site following pond breaches contaminating local waterways",
+          "url": "https://www.business-humanrights.org/zh-hant/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/houaphanh-suspends-rare-earth-mine-after-two-ponds-breach",
+          "date": "2026-11-17"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Laos ‘least-developed’ status shift, Tata meeting, Taiwan local elections",
+          "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/laos-least-developed-status-shift-tata-meeting-taiwan-local-elections",
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  },
+  {
     "slug": "lancang-mekong-coop-2-guilin-mines-2026",
     "title": "九份文件与33座矿场：澜湄合作2.0能否把跨境外部性变成一笔可核查的账",
     "subtitle": "桂林峰会递出的33座矿场清单，比9份成果文件更接近区域治理的痛点：谁在排污、谁在买单、谁来读数",
