@@ -228,6 +228,18 @@ COMPOUND_PROTECT = [
     # Houaphanh rare-earth spill article.
     "北京铂宇天地科技发展有限公司",
     "北京铂宇天地",
+    # Full personal names: glossing the short glossary form (佐科 / 普拉博沃)
+    # mid-name produces "佐科（Jokowi）·维多多" and
+    # "普拉博沃（Prabowo Subianto）·苏比延多", splitting a single name.
+    # The person is glossed at the next standalone occurrence instead.
+    # Seen in the 2026-12-30 FPI-successor registration article.
+    "佐科·维多多",
+    "普拉博沃·苏比延多",
+    # Institution / index names: glossing 雅加达 inside 雅加达证交所 or
+    # 雅加达综合指数 fragments a single entity ("雅加达（Jakarta）证交所").
+    # Seen in the 2026-12-30 PMK 95/2026 mining-revenue article.
+    "雅加达证交所",
+    "雅加达综合指数",
 ]
 
 
