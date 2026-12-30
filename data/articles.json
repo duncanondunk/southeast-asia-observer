@@ -1,5 +1,90 @@
 [
   {
+    "slug": "indonesia-fpi-successor-registration-prabowo-2026",
+    "title": "一份社团登记，两本政治账：印尼FPI继任组织获批背后的国家与宗教交易",
+    "subtitle": "内政部称材料齐全、技术审查合格，但2020年禁令并未撤销；把登记与矿业特许权、营养餐厨房分配并读，才能看清普拉博沃向主流组织让利、为强硬派留门的2029年防守逻辑",
+    "category": "地缘政治",
+    "tags": [
+      "印尼",
+      "普拉博沃",
+      "宗教组织",
+      "宗教多元主义",
+      "社团登记",
+      "华裔少数族群",
+      "政治",
+      "东南亚"
+    ],
+    "country": "印尼",
+    "date": "2026-12-30",
+    "readingTime": 18,
+    "featured": false,
+    "summary": "据《南华早报》报道，印尼内政部核准被禁伊斯兰捍卫者阵线继任组织登记。文章认为，这不是解禁而是行政格式化：普拉博沃以矿业特许权与营养餐厨房稳住两大主流伊斯兰组织，以登记身份安抚强硬派服务于2029年防守，程序合规顶替实质审查，账单最终由宗教多元主义与印尼华裔的历史记忆承担。",
+    "image": "images/articles/indonesia-fpi-successor-registration-prabowo-2026.jpg",
+    "imageCredit": "Pexels — photo 41193115",
+    "imageAccessed": "2026-12-30",
+    "imageAlt": "雅加达黄昏中的清真寺穹顶与宣礼塔，背后是城市天际线与低矮民居，呼应印尼国家与宗教关系的讨论",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Resurgent hardliners? Inside Indonesia's recognition of successor to banned Islamist group",
+        "url": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "雅加达邮报 The Jakarta Post",
+        "title": "Banned Islamist group FPI returns as mass organization",
+        "url": "https://www.thejakartapost.com/indonesia/2026/12/23/banned-islamist-group-fpi-returns-as-mass-organization",
+        "date": "2026-12-23"
+      },
+      {
+        "source": "亚洲日报 Asia Daily",
+        "title": "印尼审查申请后注册FPI继承组织",
+        "url": "https://cn.asiadaily.org/news/23750",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "The Stance",
+        "title": "Sempat Dibubarkan di Era Jokowi, Prabowo Hidupkan Kembali FPI",
+        "url": "https://thestance.id/sempat-dibubarkan-di-era-jokowi-prabowo-hidupkan-kembali-fpi",
+        "date": "2026-12-22"
+      }
+    ],
+    "en": {
+      "title": "One Registration Certificate, Two Political Ledgers: What Indonesia's Recognition of the FPI Successor Really Buys Prabowo",
+      "subtitle": "The ministry cites complete paperwork, yet the 2020 ban stands; read alongside mining concessions and meal-kitchen contracts, the registration reveals a 2029 defence that rewards the mainstream and leaves the door open to hardliners",
+      "category": "Geopolitics",
+      "country": "Indonesia",
+      "summary": "According to the South China Morning Post, Indonesia's Home Affairs Ministry has registered the successor to the banned Islamic Defenders Front. The commentary argues this is administrative formatting rather than rehabilitation: Prabowo trades concessions and meal-kitchen contracts for mainstream restraint while granting hardliners legal standing for 2029 defence, displacing substantive review with paperwork and charging the cost to pluralism and Chinese-Indonesian memory.",
+      "imageAlt": "A mosque dome and minaret at dusk in Jakarta, framed by the city skyline and low-rise rooftops, illustrating the bargain between the Indonesian state and religious organisations",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Resurgent hardliners? Inside Indonesia's recognition of successor to banned Islamist group",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "The Jakarta Post",
+          "title": "Banned Islamist group FPI returns as mass organization",
+          "url": "https://www.thejakartapost.com/indonesia/2026/12/23/banned-islamist-group-fpi-returns-as-mass-organization",
+          "date": "2026-12-23"
+        },
+        {
+          "source": "Asia Daily",
+          "title": "Indonesia Registers FPI Successor After Reviewing Its Application",
+          "url": "https://cn.asiadaily.org/news/23750",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "The Stance",
+          "title": "Sempat Dibubarkan di Era Jokowi, Prabowo Hidupkan Kembali FPI",
+          "url": "https://thestance.id/sempat-dibubarkan-di-era-jokowi-prabowo-hidupkan-kembali-fpi",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-mining-60-percent-state-share-pmk-95-2026",
     "title": "60%不是税率，是补差底线：印尼矿业新规如何把收益分配权收归国家",
     "subtitle": "PMK 95/2026要求指定矿企的国家收益占比不足60%时补缴差额，并设50%采矿成本上限；真正的变量不是比例，而是名单与口径的裁量权",
