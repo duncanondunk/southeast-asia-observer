@@ -1,5 +1,83 @@
 [
   {
+    "slug": "thailand-ecommerce-small-parcel-tariff-2027",
+    "title": "三成的税能买回多少公平：泰国给跨境小包裹加闸，与电商平台的账本之争",
+    "subtitle": "从0%到最高30%、一年两度收紧，包裹量却从1亿3400万件涨到2亿2500万件；把关税、平台佣金与国营货架并读，才能看清中小商户被两头挤压的真实账单",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "经济产业",
+      "电商",
+      "跨境电商",
+      "关税",
+      "平台经济",
+      "中小企业",
+      "华商",
+      "数字经济",
+      "物流",
+      "东南亚",
+      "平台佣金",
+      "国营平台"
+    ],
+    "country": "泰国",
+    "date": "2026-12-30",
+    "readingTime": 21,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，泰国将于2027年把网购进口小包裹税率上调至最高30%，并起草平台监管法、推出5%佣金国营平台。文章认为，一年两度加税难治价差根源，商户同时承受跨境到岸价与平台抽成两头挤压；华商网络需在合规与履约中重构中介价值，公平不能只靠海关贴价签。",
+    "image": "images/articles/thailand-ecommerce-small-parcel-tariff-2027.jpg",
+    "imageCredit": "Pexels — photo 6868618 (Kindel Media)",
+    "imageAccessed": "2026-12-30",
+    "imageAlt": "快递员双手递出一叠纸箱与文件袋包裹，呈现跨境电商小包裹交付与关税加征的日常场景",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Thailand raises barriers to cheap imports in e-commerce shake-up",
+        "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "电商交易量东南亚居首 泰国2027年起上调小包裹关税率",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261229-10217954",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "Khaosod English",
+        "title": "Move over, Shopee? Thailand plans its own online marketplace",
+        "url": "https://www.khaosodenglish.com/tech/2026/12/29/move-over-shopee-thailand-plans-its-own-online-marketplace",
+        "date": "2026-12-29"
+      }
+    ],
+    "en": {
+      "title": "What Does a 30% Levy Actually Buy? Thailand's Small-Parcel Tariff and the Platform Fee Ledger",
+      "subtitle": "From zero to a 30% ceiling in a year, parcel volumes climbed from 134 million to 225 million; reading the tariff alongside platform commissions and a state-run marketplace reveals the real bill squeezing small sellers",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "According to Nikkei Asia, Thailand will raise the levy on online import parcels to as much as 30% in 2027 while drafting a platform regulation law and launching a state marketplace at 5% commission. The commentary argues that a second tariff tightening in one year cannot close a structural price gap: local sellers are squeezed by both landed import prices and platform fees, Chinese-Thai traders must rebuild their intermediary value around compliance and fulfilment, and fairness cannot be reduced to a customs price tag.",
+      "imageAlt": "A courier hands over a stack of cardboard parcels and padded envelopes, illustrating the everyday delivery of cross-border e-commerce packages facing new tariffs",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Thailand raises barriers to cheap imports in e-commerce shake-up",
+          "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Thailand Leads Southeast Asia in E-commerce Growth as Small-Parcel Tariff Rises in 2027",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261229-10217954",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Khaosod English",
+          "title": "Move over, Shopee? Thailand plans its own online marketplace",
+          "url": "https://www.khaosodenglish.com/tech/2026/12/29/move-over-shopee-thailand-plans-its-own-online-marketplace",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-fpi-successor-registration-prabowo-2026",
     "title": "一份社团登记，两本政治账：印尼FPI继任组织获批背后的国家与宗教交易",
     "subtitle": "内政部称材料齐全、技术审查合格，但2020年禁令并未撤销；把登记与矿业特许权、营养餐厨房分配并读，才能看清普拉博沃向主流组织让利、为强硬派留门的2029年防守逻辑",
