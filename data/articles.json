@@ -1,5 +1,54 @@
 [
   {
+    "slug": "laos-chinese-plus-school-oudomxay-2026",
+    "title": "从16个学生到2000名双语人才：老挝这所华校的二十年，与「中文+」的真考题",
+    "subtitle": "一场2005年的交通事故催生了乌多姆赛的中老友谊学校；中老铁路又把它推向「中文+电力」「中文+矿业」。语言从乡音变成岗位准入，但学校能否不沦为项目的配套，才是下一问",
+    "category": "华侨华人",
+    "tags": [
+      "华侨华人",
+      "老挝",
+      "华文教育",
+      "中老铁路",
+      "中文+",
+      "职业教育",
+      "中老关系",
+      "东南亚"
+    ],
+    "country": "老挝",
+    "date": "2026-12-30",
+    "readingTime": 13,
+    "featured": false,
+    "summary": "据中国侨网报道，老挝乌多姆赛中老友谊学校办学二十年，从16名学生成长为培养2000余名双语人才的铁路沿线职教节点，并开设「中文+电力」「中文+矿业」课程。文章认为，中文已从乡音变为岗位准入，但真正的考题是课程能否嵌入老挝本国体系、师资与回报能否留在本地，而非沦为项目的定向培训班。",
+    "image": "images/articles/laos-chinese-plus-school-oudomxay-2026.jpg",
+    "imageCredit": "Unsplash — photo 1509062522246-3755977927d7",
+    "imageAccessed": "2026-12-30",
+    "imageAlt": "教师站在教室前方，来自不同族裔背景的学童背着书包坐在课桌前听讲，呼应跨境华校的多元课堂",
+    "references": [
+      {
+        "source": "中国侨网 China Qiao Wang",
+        "title": "二十载老挝兴学 以“中文+”拓宽学子发展路",
+        "url": "https://www.chinaqw.com/hwjy/2026/12-29/415870.shtml",
+        "date": "2026-12-29"
+      }
+    ],
+    "en": {
+      "title": "From 16 pupils to 2,000 bilingual graduates: twenty years of a Chinese school in Laos, and the real test of \"Chinese Plus\"",
+      "subtitle": "A 2005 road accident gave rise to a school in Oudomxay; the China–Laos Railway pushed it toward \"Chinese plus power\" and \"Chinese plus mining\". Language has turned from ancestral accent into job accreditation — but whether the school can avoid becoming project infrastructure is the next question",
+      "category": "Overseas Chinese",
+      "country": "Laos",
+      "summary": "According to China Qiao Wang, the China-Laos Friendship School in Oudomxay marks twenty years from 16 pupils to more than 2,000 bilingual graduates, adding \"Chinese plus power\" and \"Chinese plus mining\" tracks beside the railway. The commentary argues that Chinese has shifted from ancestral accent to job credential; the real test is whether curricula and teachers embed in Lao institutions rather than becoming a bespoke feeder for Chinese projects.",
+      "imageAlt": "A teacher stands before a classroom of children of varied backgrounds seated at desks with backpacks, evoking the multi-ethnic classroom of a cross-border Chinese school",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "Twenty Years of Education in Laos: \"Chinese Plus\" Broadens Students' Paths",
+          "url": "https://www.chinaqw.com/hwjy/2026/12-29/415870.shtml",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  },
+  {
     "slug": "laos-houaphanh-rare-earth-spill-verification-2026",
     "title": "鱼为什么死了：老挝华潘稀土矿泄漏，一场关于谁来读数的争执",
     "subtitle": "池体溃决之后，死鱼与「没有化学品」两套叙述对撞：争议的核心不是水有没有毒，而是谁有权取样、公布读数并为此担责",
