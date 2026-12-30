@@ -2,6 +2,13 @@
   "version": "2026-12-30",
   "rule": "同一 core_material 不得发布≥2次，除非满足例外之一：研究视角实质变化 / 出现新材料 / 事件根本转折 / 产生新热点。film:Dear You 已存在3篇，属历史遗留，今后禁止再发。",
   "materials": {
+    "policy:印尼财政部PMK 95/2026·矿业总经济收益国家份额60%补差底线、50%采矿成本上限与指定名单机制(2026-12)": {
+      "slugs": [
+        "indonesia-mining-60-percent-state-share-pmk-95-2026"
+      ],
+      "exception": null,
+      "note": "全新素材（联合早报 2026-12-29，援引路透社/彭博社）：印尼财政部长苏阿哈西尔·纳扎拉12月21日签署、12月28日生效的PMK 95/2026，对指定矿企设国家收益占比60%补差底线（PNBP）与50%采矿成本上限，首批名单由财政部长直接指定、此后由能矿部长据森林整顿特别工作组建议确定。核心分析为补差公式而非税率、成本口径裁量权与法律确定性。区别于本站此前 indonesia-nickel-export-ban（镍矿出口禁令）、indonesia-nickel-smelter-freeze-chinese-investors-2026（半成品镍冶炼厂冻结）、indonesia-coal-miners-diversification-2026（煤企多元化）、malaysia-critical-minerals-china-curbs-2026（马来西亚关键矿产）等条目。"
+    },
     "event:许顺宏创办老挝中老友谊学校二十周年与中文+职业技能(乌多姆赛·2026-12)": {
       "slugs": [
         "laos-chinese-plus-school-oudomxay-2026"

@@ -1,5 +1,115 @@
 [
   {
+    "slug": "indonesia-mining-60-percent-state-share-pmk-95-2026",
+    "title": "60%不是税率，是补差底线：印尼矿业新规如何把收益分配权收归国家",
+    "subtitle": "PMK 95/2026要求指定矿企的国家收益占比不足60%时补缴差额，并设50%采矿成本上限；真正的变量不是比例，而是名单与口径的裁量权",
+    "category": "经济产业",
+    "tags": [
+      "印尼",
+      "经济产业",
+      "矿业",
+      "资源民族主义",
+      "非税国家收入",
+      "特许权使用费",
+      "法律确定性",
+      "普拉博沃",
+      "东南亚"
+    ],
+    "country": "印尼",
+    "date": "2026-12-30",
+    "readingTime": 15,
+    "featured": false,
+    "summary": "据联合早报报道，印尼财政部颁布PMK 95/2026，要求指定矿企国家收益占比不足60%时补缴差额，并设50%采矿成本上限。文章认为，60%是补差底线而非税率，真正的变量在于名单筛选与成本口径的裁量权，法律确定性将决定下一轮矿业投资的成本。",
+    "image": "images/articles/indonesia-mining-60-percent-state-share-pmk-95-2026.jpg",
+    "imageCredit": "Pexels — photo 36236254",
+    "imageAccessed": "2026-12-30",
+    "imageAlt": "露天矿场航拍：阶梯状黑色矿坑、运矿车与挖掘机沿盘山车道作业，呼应印尼矿业收益分配新规",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "印尼向特定矿企征60%附加费 矿业股应声下跌",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261229-10221072",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "印尼规定部分矿场至少六成收益归国家",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261229-10218037",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "财联社 Cailianpress",
+        "title": "印尼矿业新政震动市场：政府收益至少占六成，还有一道成本红线",
+        "url": "https://baijiahao.baidu.com/s?id=1885895035529855500&wfr=spider&for=pc",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "生意社大宗头条 100ppi",
+        "title": "印尼矿业「60%收益份额」落地：是补差底线",
+        "url": "https://www.100ppi.com/ent/headline_detail-5272.html",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "金十数据 Jin10",
+        "title": "税费之外还要再缴一笔钱！印尼政府将获取部分矿山六成经济收益",
+        "url": "https://xnews.jin10.com/details/238784",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "东方财富网财富号 Eastmoney",
+        "title": "20261230印尼为矿业利益的国家份额设定了60%的下限",
+        "url": "https://caifuhao.eastmoney.com/news/20261230000948275643790",
+        "date": "2026-12-30"
+      }
+    ],
+    "en": {
+      "title": "Sixty Percent Is a Floor, Not a Tax Rate: How Indonesia's PMK 95/2026 Recentres Mining Rent in the State",
+      "subtitle": "PMK 95/2026 requires designated miners to top up the state's share to 60% of economic benefit and caps recognised mining costs at 50%; the real variable is discretion over the list and the cost base",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "According to Lianhe Zaobao, Indonesia's PMK 95/2026 requires designated miners to top up state receipts to 60% of total economic benefit, with a 50% cap on recognised mining costs. The commentary argues that the floor is a rent-sharing tool whose real variable is discretion over the taxpayer list and cost definition — and that legal certainty, not the rate, will price the next investment cycle.",
+      "imageAlt": "Aerial view of an open-pit mine with terraced black workings, haul trucks and an excavator along winding haul roads, illustrating Indonesia's mining revenue-sharing rule",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Indonesia Imposes a 60% Surcharge on Selected Miners; Mining Shares Tumble",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261229-10221072",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Indonesia Rules That the State Receive at Least 60% of Selected Mines' Economic Benefit",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261229-10218037",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Cailianpress",
+          "title": "Indonesia's New Mining Rule Shakes Markets: A 60% State Floor and a Cost Red Line",
+          "url": "https://baijiahao.baidu.com/s?id=1885895035529855500&wfr=spider&for=pc",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "100ppi Dazong Toutiao",
+          "title": "Indonesia's 60% State Share in Mining Is a Top-Up Floor, Not a Tax Rate",
+          "url": "https://www.100ppi.com/ent/headline_detail-5272.html",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Jin10",
+          "title": "Beyond Taxes and Royalties: Indonesia Sets a 60% State Share for Selected Mines",
+          "url": "https://xnews.jin10.com/details/238784",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Eastmoney Caifuhao",
+          "title": "Indonesia Sets a 60% Floor on the State Share of Mining Economic Benefit",
+          "url": "https://caifuhao.eastmoney.com/news/20261230000948275643790",
+          "date": "2026-12-30"
+        }
+      ]
+    }
+  },
+  {
     "slug": "laos-chinese-plus-school-oudomxay-2026",
     "title": "从16个学生到2000名双语人才：老挝这所华校的二十年，与「中文+」的真考题",
     "subtitle": "一场2005年的交通事故催生了乌多姆赛的中老友谊学校；中老铁路又把它推向「中文+电力」「中文+矿业」。语言从乡音变成岗位准入，但学校能否不沦为项目的配套，才是下一问",
