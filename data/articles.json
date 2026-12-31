@@ -1,5 +1,90 @@
 [
   {
+    "slug": "malaysia-copper-cable-theft-infrastructure-2026",
+    "title": "铜价涨了，铁轨上的线就没了：马来西亚电缆盗窃案与关键基础设施的定价之误",
+    "subtitle": "据《南华早报》报道，2025年巴生谷轨道电缆失窃72宗、损失680万林吉特（约1100万元人民币），2026年前11个月虽减半却仍蔓延至刚通车两周的东海岸铁路；罚款上限1000林吉特（约1600元人民币）挡不住团伙一夜获利5万至10万林吉特（约合8万至16万元人民币）",
+    "category": "经济产业",
+    "tags": [
+      "马来西亚",
+      "关键基础设施",
+      "铁路",
+      "铜价",
+      "废金属",
+      "公共安全",
+      "执法",
+      "东南亚"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-31",
+    "readingTime": 24,
+    "featured": false,
+    "summary": "据《南华早报》报道，马来西亚电缆盗窃案一年减半却仍蔓延至刚通车两周的东海岸铁路，铜价十年翻倍令公共铜线成为硬通货；最高1000林吉特罚款与团伙一夜5万至10万林吉特收益严重失衡。出路是按社会危害重定罚则、把防护计入基建全周期成本，并以可追溯台账卡住销赃，避免连坐守法华裔回收商。",
+    "image": "images/articles/malaysia-copper-cable-theft-infrastructure-2026.jpg",
+    "imageCredit": "Pexels — photo 37014908",
+    "imageAccessed": "2026-12-31",
+    "imageAlt": "从高架轨道望向吉隆坡城市天际线，双侧轨道与沿线裸露的电缆槽向左前方延伸，远处可见电视塔与摩天楼",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "Brazen, deadly yet lucrative: inside Malaysia's cable theft crisis",
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "亚洲新闻台 CNA",
+        "title": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
+        "date": "2026-12-28"
+      },
+      {
+        "source": "马来西亚国家通讯社 Bernama",
+        "title": "政府拟提高盗窃电缆罚款至10万令吉",
+        "url": "https://bernama.com/man//news.php?id=2589645",
+        "date": "2026-08-03"
+      },
+      {
+        "source": "马来西亚每日新闻 Berita Harian",
+        "title": "Hukuman ringan punca pencuri kabel tidak serik ulangi jenayah",
+        "url": "https://www.bharian.com.my/berita/nasional/2026/01/1500284/hukuman-ringan-punca-pencuri-kabel-tidak-serik-ulangi-jenayah",
+        "date": "2026-01-23"
+      }
+    ],
+    "en": {
+      "title": "When Copper Rises, the Rails Lose Their Wires: Malaysia's Cable Theft and the Mispricing of Critical Infrastructure",
+      "subtitle": "From 72 cases and RM6.8 million in losses on Klang Valley rail in 2025 to theft on the East Coast Rail Link two weeks after opening, copper's decade-long doubling has turned public cables into portable hard currency — and a RM1,000 fine into an operating cost.",
+      "category": "Economy & Industry",
+      "country": "Malaysia",
+      "summary": "According to the South China Morning Post, Malaysia's cable thefts halved in 2026 yet reached the East Coast Rail Link two weeks after opening, as a decade-long doubling of copper prices turned public wiring into portable hard currency. With fines capped near RM1,000 against syndicate hauls of RM50,000–100,000 a night, the commentary argues for penalties calibrated to social harm, security built into whole-life infrastructure budgets, and traceable scrap-yard ledgers that do not collectively punish law-abiding ethnic Chinese recyclers.",
+      "imageAlt": "Elevated metro tracks running towards the Kuala Lumpur skyline, with exposed cable trays along the viaduct and the KL Tower and skyscrapers in the distance",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "Brazen, deadly yet lucrative: inside Malaysia's cable theft crisis",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Channel NewsAsia (CNA)",
+          "title": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
+          "date": "2026-12-28"
+        },
+        {
+          "source": "Bernama (Malaysian National News Agency)",
+          "title": "Government proposes raising cable theft fines to RM100,000",
+          "url": "https://bernama.com/man//news.php?id=2589645",
+          "date": "2026-08-03"
+        },
+        {
+          "source": "Berita Harian",
+          "title": "Light sentences cited as reason cable thieves repeat offences",
+          "url": "https://www.bharian.com.my/berita/nasional/2026/01/1500284/hukuman-ringan-punca-pencuri-kabel-tidak-serik-ulangi-jenayah",
+          "date": "2026-01-23"
+        }
+      ]
+    }
+  },
+  {
     "slug": "vietnam-fine-dining-michelin-heritage-2026",
     "title": "237美元与2美元之间：越南高端餐饮热与饮食遗产的署名权",
     "subtitle": "从620万越南盾的圣诞套餐到2美元（约13元人民币）一碗的河粉，米其林入场三年间11家获星、行业规模约180亿美元（约合1206亿元人民币）；当「饮食遗产」成为卖点，堤岸华族的底稿与端盘人的工资账该如何安放",

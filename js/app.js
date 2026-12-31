@@ -109,7 +109,8 @@
   , '平台佣金': 'Platform Commission', '国营平台': 'State-Run Platform'
   , '网络犯罪': 'Cybercrime', '深度伪造': 'Deepfakes'
   , '浮动核电': 'Floating Nuclear Power', '哈马黑拉': 'Halmahera', '自备电厂': 'Captive Power Plant'
-  , '饮食文化': 'Culinary Heritage', '米其林': 'Michelin Guide'};
+  , '饮食文化': 'Culinary Heritage', '米其林': 'Michelin Guide'
+  , '关键基础设施': 'Critical Infrastructure', '铜价': 'Copper Prices'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）
