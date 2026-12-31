@@ -1,5 +1,78 @@
 [
   {
+    "slug": "vietnam-fine-dining-michelin-heritage-2026",
+    "title": "237美元与2美元之间：越南高端餐饮热与饮食遗产的署名权",
+    "subtitle": "从620万越南盾的圣诞套餐到2美元（约13元人民币）一碗的河粉，米其林入场三年间11家获星、行业规模约180亿美元（约合1206亿元人民币）；当「饮食遗产」成为卖点，堤岸华族的底稿与端盘人的工资账该如何安放",
+    "category": "社会文化",
+    "tags": [
+      "越南",
+      "餐饮",
+      "华侨华人",
+      "饮食文化",
+      "米其林",
+      "消费",
+      "文化认同",
+      "东南亚"
+    ],
+    "country": "越南",
+    "date": "2026-12-31",
+    "readingTime": 21,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，越南高端餐饮随财富增长与米其林入场升温，圣诞套餐达620万越南盾（约1588元人民币），街头小吃仅2美元（约13元人民币）。文章认为，两个价格标签映照收入分配；「饮食遗产」叙事遮蔽了堤岸华族贡献，星级与流量亦难自动转化为从业者体面工资与本地增加值。",
+    "image": "images/articles/vietnam-fine-dining-michelin-heritage-2026.jpg",
+    "imageCredit": "Unsplash — photo 1414235077428-338989a2e8c0",
+    "imageAccessed": "2026-12-31",
+    "imageAlt": "灯光温暖的精致餐厅内，一只白瓷盘上摆着酱汁点缀的主菜，桌旁有香槟杯、面包篮与用餐者的手，呈现高端餐饮的餐桌场景",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Vietnam's rise and food heritage fuel surge in fine dining",
+        "url": "https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "Vietnam.vn（转引《日经亚洲》）",
+        "title": "Nikkei Asia: Vietnamese people are increasingly willing to spend money at luxury restaurants",
+        "url": "https://www.vietnam.vn/en/nikkei-asia-nguoi-viet-ngay-cang-san-sang-chi-tien-an-nha-hang-xa-xi",
+        "date": "2026-12-23"
+      },
+      {
+        "source": "Dining and Cooking（转载《日经亚洲》）",
+        "title": "Vietnam's rise and food heritage fuel surge in fine dining",
+        "url": "https://www.diningandcooking.com/restaurants/75071/",
+        "date": "2026-12-22"
+      }
+    ],
+    "en": {
+      "title": "Between $237 and $2: Vietnam's Fine-Dining Boom and the Credit for Its Culinary Heritage",
+      "subtitle": "From a 6.2 million dong Christmas menu to $2 bowls of pho, three years of Michelin have brought 11 starred restaurants and an industry worth roughly US$18 billion; when \"culinary heritage\" becomes a selling point, what becomes of Cholon's Hoa legacy and the wages of those who serve the food?",
+      "category": "Society & Culture",
+      "country": "Vietnam",
+      "summary": "According to Nikkei Asia, Vietnam's fine-dining scene is surging on rising wealth and Michelin recognition, with a Christmas menu at 6.2 million dong (~US$237) against $2 street food. The commentary argues the two price tags map income distribution rather than mere taste: the \"culinary heritage\" narrative obscures the Hoa contribution from Cholon, and stars and social-media traffic do not automatically deliver living wages or local value added.",
+      "imageAlt": "A plated fine-dining dish with sauce and greens on a white plate in a warmly lit restaurant, surrounded by champagne glasses, a bread basket and diners' hands, illustrating an upscale meal",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Vietnam's rise and food heritage fuel surge in fine dining",
+          "url": "https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Vietnam.vn (citing Nikkei Asia)",
+          "title": "Nikkei Asia: Vietnamese People Are Increasingly Willing to Spend Money at Luxury Restaurants",
+          "url": "https://www.vietnam.vn/en/nikkei-asia-nguoi-viet-ngay-cang-san-sang-chi-tien-an-nha-hang-xa-xi",
+          "date": "2026-12-23"
+        },
+        {
+          "source": "Dining and Cooking (reprinting Nikkei Asia)",
+          "title": "Vietnam's rise and food heritage fuel surge in fine dining",
+          "url": "https://www.diningandcooking.com/restaurants/75071/",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-rosatom-floating-nuclear-halmahera-2026",
     "title": "磋商不是许可：俄罗斯浮动核电与印尼哈马黑拉的电力账",
     "subtitle": "两台200兆瓦、约60年购电、40亿美元私人投资：当俄方称初步审查「未发现安全原则障碍」遇上哈马黑拉镍走廊7.1吉瓦自备煤电，印尼买的究竟是低碳基荷，还是一套要经受60年检验的规则",
