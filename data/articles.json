@@ -1,5 +1,94 @@
 [
   {
+    "slug": "malaysia-cybercrimes-act-2026-diaspora-digital-trust",
+    "title": "从防黑客到管身份：马来西亚网络犯罪新法与华商的数字信任账",
+    "subtitle": "8部分61条、2027年1月1日生效，取代实施近三十年的旧法；把伪造、欺诈、深度伪造与身份凭证一并纳入刑责之后，华商与侨社面对的不只是反诈，更是一套新的合规边界",
+    "category": "华侨华人",
+    "tags": [
+      "马来西亚",
+      "华侨华人",
+      "华商",
+      "法律",
+      "网络安全",
+      "网络犯罪",
+      "网络诈骗",
+      "深度伪造",
+      "人工智能",
+      "数据合规",
+      "平台责任",
+      "东南亚"
+    ],
+    "country": "马来西亚",
+    "date": "2026-12-31",
+    "readingTime": 20,
+    "featured": false,
+    "summary": "据中国新闻网报道，马来西亚《2026年网络犯罪法》将于2027年1月1日生效，取代实施近三十年的旧法。文章认为，新法把伪造、欺诈、深度伪造与身份凭证纳入刑责，补上了反诈的成文法骨架；对马来西亚华商与侨社而言，真正的考题是调查权边界、平台共同责任与多语合规指引能否同步到位。",
+    "image": "images/articles/malaysia-cybercrimes-act-2026-diaspora-digital-trust.jpg",
+    "imageCredit": "Unsplash — photo 1556745757-8d76bdb6984b",
+    "imageAccessed": "2026-12-31",
+    "imageAlt": "顾客在柜台以非接触式卡片完成支付，店员手持读卡终端，呈现数字支付与身份凭证核验的日常场景",
+    "references": [
+      {
+        "source": "中国侨网",
+        "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
+        "url": "https://www.chinaqw.com/huazhu/2026/12-30/415912.shtml",
+        "date": "2026-12-30"
+      },
+      {
+        "source": "中国新闻网",
+        "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
+        "url": "https://www.chinanews.com/gj/2026/12-29/10756837.shtml",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "马国新网络罪案法1月1日生效 涵盖深伪盗窃身份等罪行",
+        "url": "https://www.zaobao.com/news/sea/story20261229-10219391",
+        "date": "2026-12-29"
+      },
+      {
+        "source": "The Star",
+        "title": "NSC: Cybercrimes Act 2026 expands scope of offences to cover AI deepfakes, computer fraud",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/nsc-cybercrimes-act-2026-expands-scope-of-offences-to-cover-ai-deepfakes-computer-fraud",
+        "date": "2026-12-30"
+      }
+    ],
+    "en": {
+      "title": "From Hacking to Identity: Malaysia's Cybercrimes Act and the Digital Trust Ledger of Chinese Business",
+      "subtitle": "Eight Parts, 61 sections, effective 1 January 2027: by criminalising forgery, fraud, deepfakes and identity credentials, does Malaysia's replacement of a near-thirty-year-old statute give its Chinese business community a predictable digital trust framework?",
+      "category": "Overseas Chinese",
+      "country": "Malaysia",
+      "summary": "According to China News Service, Malaysia's Cybercrimes Act 2026 takes effect on 1 January 2027, replacing a nearly thirty-year-old computer crimes law. The commentary argues that by criminalising computer-related forgery and fraud, deepfakes and identity theft, the Act supplies the statutory spine missing from ad-hoc anti-scam measures. For Chinese Malaysian businesses and the diaspora, the real test is whether expanded investigative powers, platform shared responsibility and multilingual compliance guidance are similarly well bounded.",
+      "imageAlt": "A customer makes a contactless card payment at a counter while a staff member holds the terminal, illustrating everyday digital payments and authentication at the point of sale",
+      "references": [
+        {
+          "source": "China Qiao Wang",
+          "title": "Malaysia's Cybercrime Act 2026 to Take Effect on January 1 Next Year",
+          "url": "https://www.chinaqw.com/huazhu/2026/12-30/415912.shtml",
+          "date": "2026-12-30"
+        },
+        {
+          "source": "China News Service",
+          "title": "Malaysia's Cybercrime Act 2026 to Take Effect on January 1",
+          "url": "https://www.chinanews.com/gj/2026/12-29/10756837.shtml",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Malaysia's new Cybercrimes Act takes effect Jan 1, covering deepfakes and identity theft",
+          "url": "https://www.zaobao.com/news/sea/story20261229-10219391",
+          "date": "2026-12-29"
+        },
+        {
+          "source": "The Star",
+          "title": "NSC: Cybercrimes Act 2026 expands scope of offences to cover AI deepfakes, computer fraud",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/nsc-cybercrimes-act-2026-expands-scope-of-offences-to-cover-ai-deepfakes-computer-fraud",
+          "date": "2026-12-30"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-ecommerce-small-parcel-tariff-2027",
     "title": "三成的税能买回多少公平：泰国给跨境小包裹加闸，与电商平台的账本之争",
     "subtitle": "从0%到最高30%、一年两度收紧，包裹量却从1亿3400万件涨到2亿2500万件；把关税、平台佣金与国营货架并读，才能看清中小商户被两头挤压的真实账单",
