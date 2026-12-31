@@ -107,7 +107,8 @@
   , '非税国家收入': 'Non-Tax State Revenue', '特许权使用费': 'Royalty', '法律确定性': 'Legal Certainty'
   , '宗教多元主义': 'Religious Pluralism', '社团登记': 'Mass Organisation Registration', '华裔少数族群': 'Ethnic Chinese Minority'
   , '平台佣金': 'Platform Commission', '国营平台': 'State-Run Platform'
-  , '网络犯罪': 'Cybercrime', '深度伪造': 'Deepfakes'};
+  , '网络犯罪': 'Cybercrime', '深度伪造': 'Deepfakes'
+  , '浮动核电': 'Floating Nuclear Power', '哈马黑拉': 'Halmahera', '自备电厂': 'Captive Power Plant'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）

@@ -1,5 +1,119 @@
 [
   {
+    "slug": "indonesia-rosatom-floating-nuclear-halmahera-2026",
+    "title": "磋商不是许可：俄罗斯浮动核电与印尼哈马黑拉的电力账",
+    "subtitle": "两台200兆瓦、约60年购电、40亿美元私人投资：当俄方称初步审查「未发现安全原则障碍」遇上哈马黑拉镍走廊7.1吉瓦自备煤电，印尼买的究竟是低碳基荷，还是一套要经受60年检验的规则",
+    "category": "经济产业",
+    "tags": [
+      "印度尼西亚",
+      "俄罗斯",
+      "核能",
+      "浮动核电",
+      "哈马黑拉",
+      "镍",
+      "能源安全",
+      "自备电厂",
+      "中资企业",
+      "华商",
+      "电力",
+      "普拉博沃",
+      "东南亚"
+    ],
+    "country": "印度尼西亚",
+    "date": "2026-12-31",
+    "readingTime": 18,
+    "featured": false,
+    "summary": "据联合早报援引《雅加达环球报》报道，俄方称印尼监管机构对浮动核电装置的初步审查未发现安全原则障碍。文章认为，这仍是许可前磋商而非许可证；200兆瓦瞄准哈马黑拉镍走廊的基荷缺口，低电价对标柴油而非园区自备煤电，约60年俄方持有与乏燃料返俄则把商业合同变成主权与标准之争。",
+    "image": "images/articles/indonesia-rosatom-floating-nuclear-halmahera-2026.jpg",
+    "imageCredit": "Pexels — photo 10467999",
+    "imageAccessed": "2026-12-31",
+    "imageAlt": "海岸边高耸烟囱与工业厂区构成的电厂鸟瞰，浓烟升向暮色天空，右侧是伸入海中的栈桥与小船，呈现沿海工业电力设施与海域并置的场景",
+    "references": [
+      {
+        "source": "联合早报 Lianhe Zaobao",
+        "title": "俄拟在印尼建浮动核电站 初审暂未发现安全问题",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261230-10226844",
+        "date": "2026-12-30"
+      },
+      {
+        "source": "国际在线（引安塔拉通讯社）",
+        "title": "印尼将引进俄方专家技术支持浮动核电站建设",
+        "url": "https://news.cri.cn/20261225/fa4c74cd-ce52-4bfb-911b-0d54cdd14bc0.html",
+        "date": "2026-12-25"
+      },
+      {
+        "source": "印度尼西亚商报",
+        "title": "印尼与俄罗斯核能巨头Rosatom签署协议 配备两座浮动核电站为哈马黑拉供电",
+        "url": "https://www.shangbaoindonesia.com/read/2026/10/19/economy-1792381259",
+        "date": "2026-10-19"
+      },
+      {
+        "source": "亚洲日报",
+        "title": "印尼携手俄罗斯推进首座浮动核电站项目",
+        "url": "https://cn.asiadaily.org/news/24035",
+        "date": "2026-12-27"
+      },
+      {
+        "source": "新浪财经",
+        "title": "消息人士：青山要求印尼部分镍生产商减产释放电力供应电解铝厂",
+        "url": "https://finance.sina.com.cn/wm/2026-05-18/doc-inhykhiz7759312.shtml",
+        "date": "2026-05-18"
+      },
+      {
+        "source": "印尼国际日报",
+        "title": "印尼纬达贝工业园11个镍下游项目落地 启动电池首出口",
+        "url": "https://hmguojiribao.com/204188",
+        "date": "2026-10-08"
+      }
+    ],
+    "en": {
+      "title": "Consulting, Not Licensing: Russia's Floating Nuclear Gamble and the Power Ledger of Halmahera",
+      "subtitle": "Two 100 MW units, a sixty-year power purchase relationship and US$4 billion in private capital: when Rosatom's \"no fundamental obstacle\" review meets 7.1 GW of captive coal power in the Halmahera nickel corridor, what is Indonesia actually buying?",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "According to Lianhe Zaobao citing the Jakarta Globe, Rosatom says Indonesia's regulator found no fundamental safety obstacle to its FPU-100 floating nuclear units. The commentary argues this is pre-licensing consultation, not a licence: 200 MW targets the baseload squeeze of the Halmahera nickel corridor, the 15-cent tariff benchmarks diesel rather than the park's captive coal, and sixty-year Russian ownership plus spent-fuel repatriation turns a commercial contract into a question of sovereignty and regulatory standards.",
+      "imageAlt": "Aerial view of a coastal power plant with tall chimneys and industrial facilities against a dusk sky, with a jetty and small boats extending into the sea, illustrating the juxtaposition of industrial power generation and coastal waters",
+      "references": [
+        {
+          "source": "Lianhe Zaobao",
+          "title": "Russia Plans Floating Nuclear Plant in Indonesia; Preliminary Review Finds No Safety Obstacles",
+          "url": "https://www.zaobao.com.sg/news/sea/story20261230-10226844",
+          "date": "2026-12-30"
+        },
+        {
+          "source": "CRI Online (citing ANTARA)",
+          "title": "Indonesia to Bring in Russian Experts to Support Floating Nuclear Power Plant",
+          "url": "https://news.cri.cn/20261225/fa4c74cd-ce52-4bfb-911b-0d54cdd14bc0.html",
+          "date": "2026-12-25"
+        },
+        {
+          "source": "Indonesia Shangbao",
+          "title": "Indonesia and Russia's Rosatom Sign Agreement for Two Floating Nuclear Plants to Power Halmahera",
+          "url": "https://www.shangbaoindonesia.com/read/2026/10/19/economy-1792381259",
+          "date": "2026-10-19"
+        },
+        {
+          "source": "Asia Daily",
+          "title": "Indonesia Advances First Floating Nuclear Power Plant Project",
+          "url": "https://cn.asiadaily.org/news/24035",
+          "date": "2026-12-27"
+        },
+        {
+          "source": "Sina Finance",
+          "title": "Tsingshan Asked Some Indonesian Nickel Producers to Cut Output to Free Power for an Aluminium Smelter",
+          "url": "https://finance.sina.com.cn/wm/2026-05-18/doc-inhykhiz7759312.shtml",
+          "date": "2026-05-18"
+        },
+        {
+          "source": "Indonesia International Daily",
+          "title": "11 Nickel Downstream Projects Land at Weda Bay Industrial Park, First Battery Export Launched",
+          "url": "https://hmguojiribao.com/204188",
+          "date": "2026-10-08"
+        }
+      ]
+    }
+  },
+  {
     "slug": "malaysia-cybercrimes-act-2026-diaspora-digital-trust",
     "title": "从防黑客到管身份：马来西亚网络犯罪新法与华商的数字信任账",
     "subtitle": "8部分61条、2027年1月1日生效，取代实施近三十年的旧法；把伪造、欺诈、深度伪造与身份凭证一并纳入刑责之后，华商与侨社面对的不只是反诈，更是一套新的合规边界",
