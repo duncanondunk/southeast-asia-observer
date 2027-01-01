@@ -240,6 +240,32 @@ COMPOUND_PROTECT = [
     # Seen in the 2026-12-30 PMK 95/2026 mining-revenue article.
     "雅加达证交所",
     "雅加达综合指数",
+    # Prefix containment: 东盟 inside the permit name 东盟公共服务车辆准证
+    # (ASEAN Public Service Vehicle Permit), which already carries its full
+    # English rendering in parentheses. Glossing the bloc mid-name produces
+    # "东盟（ASEAN）公共服务车辆准证（ASEAN Public Service Vehicle Permit）".
+    # Seen in the 2027-01-01 Johor cross-border taxi article.
+    "东盟公共服务车辆准证",
+    # Prefix containment: 苏哈托 inside Chief Justice 苏哈托约 (Suhartoyo).
+    # Inserting the glossary gloss for former president Suharto produces the
+    # factually wrong "苏哈托（Suharto）约". Seen in the 2027-01-01 Indonesian
+    # Constitutional Court land-acquisition article.
+    "苏哈托约",
+    # Prefix containment: 印度尼西亚 inside the newspaper title
+    # 《印度尼西亚商报》 (Shangbao Indonesia). Glossing the country mid-masthead
+    # produces "《印度尼西亚（Indonesia）商报》"; 印尼 is glossed at its
+    # standalone title occurrence instead. Same 2027-01-01 article.
+    "印度尼西亚商报",
+    # Prefix containment: 雅加达 inside the university name
+    # 雅加达穆罕默迪亚大学 (cf. Universitas Muhammadiyah Yogyakarta, which
+    # the English actually names). Fragmenting the institution name is wrong;
+    # the city is glossed at its next standalone occurrence ("雅加达智库").
+    # Seen in the 2027-01-01 parliamentary-threshold article.
+    "雅加达穆罕默迪亚大学",
+    # Prefix containment: 中东 inside 中东欧 (Central and Eastern Europe).
+    # Glossing produces the factually wrong "中东（the Middle East）欧".
+    # Seen in the 2027-01-01 Guangdong online matchmaking article.
+    "中东欧",
 ]
 
 
