@@ -1,5 +1,94 @@
 [
   {
+    "slug": "indonesia-court-land-acquisition-psn-2026",
+    "title": "征地权收归国企：印尼宪法法院的一纸裁决，给「国家战略项目」加了什么闸？",
+    "subtitle": "据《日经亚洲》报道，印尼宪法法院裁定国家战略项目征地只能由政府或国企实施，私企限参与建设阶段，苏拉威西镍加工与巴布亚粮食园区的拿地路径随之改写",
+    "category": "经济产业",
+    "tags": [
+      "印度尼西亚",
+      "东南亚",
+      "宪法法院",
+      "土地征收",
+      "国家战略项目",
+      "国有企业",
+      "镍",
+      "粮食安全",
+      "法律确定性",
+      "华商",
+      "资源民族主义",
+      "法治"
+    ],
+    "country": "印尼",
+    "date": "2027-01-01",
+    "readingTime": 16,
+    "featured": false,
+    "summary": "据《日经亚洲》报道，印尼宪法法院2026年12月22日裁定，国家战略项目征地只能由中央政府、地方政府、国企或地方国企实施，私企仅限建设阶段。评论认为，判决并未关闭外资之门，而是把征地公权力从「战略项目」提速通道中剥离；中资与印尼华商须改走市场购地或国企合作，合规成本与议价权同步重排。",
+    "image": "images/articles/indonesia-court-land-acquisition-psn-2026.jpg",
+    "imageCredit": "Pexels — photo 2101140 (Tom Fisk)",
+    "imageAccessed": "2027-01-01",
+    "imageAlt": "航拍视角下的露天采矿与加工场地，紧邻热带绿色林地，重型机械与运输车辆沿坡道作业",
+    "references": [
+      {
+        "source": "日经亚洲 Nikkei Asia",
+        "title": "Indonesia rules only state firms may acquire land for key projects",
+        "url": "https://asia.nikkei.com/politics/indonesia-rules-only-state-firms-may-acquire-land-for-key-projects",
+        "date": "2026-12-23"
+      },
+      {
+        "source": "印度尼西亚商报",
+        "title": "印尼宪法法院收紧《创造就业法》权限 明确禁止私企参与国家战略项目征地环节",
+        "url": "https://www.shangbaoindonesia.com/read/2026/12/22/hukum-1797936280",
+        "date": "2026-12-22"
+      },
+      {
+        "source": "印度尼西亚商报",
+        "title": "经济统筹部长称 民企开发国家战略项目须自行取得用地",
+        "url": "https://shangbaoindonesia.com/read/2026/12/27/economy-1798375771",
+        "date": "2026-12-27"
+      },
+      {
+        "source": "亚洲日报",
+        "title": "印尼法院禁止私营企业为战略项目征地",
+        "url": "https://cn.asiadaily.org/news/23642",
+        "date": "2026-12-23"
+      }
+    ],
+    "en": {
+      "title": "Who May Take the Land: Indonesia's Constitutional Court Puts a Gate in Front of \"National Strategic Projects\"",
+      "subtitle": "Indonesia's Constitutional Court reserves land acquisition for strategic projects to governments and state-owned firms, confining private investors to the development stage and rewriting the land route for nickel hubs and food estates",
+      "category": "Economy & Industry",
+      "country": "Indonesia",
+      "summary": "Indonesia's Constitutional Court ruled on Dec. 22, 2026 that land for national strategic projects may be acquired only by governments, state-owned firms or regional state firms, confining private companies to the development stage. Rather than an anti-investment measure, the decision strips compulsory-acquisition power out of the Job Creation Law's fast lane. Chinese investors and ethnic Chinese businesses now face market purchases or state-enterprise partnerships, shifting leverage and compliance costs.",
+      "imageAlt": "Aerial view of an open-pit mining and processing site beside tropical green forest, with heavy machinery and trucks working along terraced slopes",
+      "references": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Indonesia rules only state firms may acquire land for key projects",
+          "url": "https://asia.nikkei.com/politics/indonesia-rules-only-state-firms-may-acquire-land-for-key-projects",
+          "date": "2026-12-23"
+        },
+        {
+          "source": "Shangbao Indonesia",
+          "title": "Constitutional Court tightens Job Creation Law: private firms barred from land acquisition for national strategic projects",
+          "url": "https://www.shangbaoindonesia.com/read/2026/12/22/hukum-1797936280",
+          "date": "2026-12-22"
+        },
+        {
+          "source": "Shangbao Indonesia",
+          "title": "Coordinating Minister: private firms must acquire land for strategic projects themselves",
+          "url": "https://shangbaoindonesia.com/read/2026/12/27/economy-1798375771",
+          "date": "2026-12-27"
+        },
+        {
+          "source": "Asia Daily Indonesia",
+          "title": "Indonesian court bars private companies from acquiring land for strategic projects",
+          "url": "https://cn.asiadaily.org/news/23642",
+          "date": "2026-12-23"
+        }
+      ]
+    }
+  },
+  {
     "slug": "indonesia-5-percent-parliamentary-threshold-2029-2026",
     "title": "1700万张选票换不来一个席位：印尼5%议会门槛之争，谁在给2029年大选设闸？",
     "subtitle": "据《南华早报》报道，2024年印尼逾1700万张选票因政党未过4%门槛而无缘席位，18个参选政党仅8个进入人民代表会议；主要政党拟把门槛抬至5%，个别派系提出7%",
