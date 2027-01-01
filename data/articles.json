@@ -1,5 +1,90 @@
 [
   {
+    "slug": "indonesia-5-percent-parliamentary-threshold-2029-2026",
+    "title": "1700万张选票换不来一个席位：印尼5%议会门槛之争，谁在给2029年大选设闸？",
+    "subtitle": "据《南华早报》报道，2024年印尼逾1700万张选票因政党未过4%门槛而无缘席位，18个参选政党仅8个进入人民代表会议；主要政党拟把门槛抬至5%，个别派系提出7%",
+    "category": "地缘政治",
+    "tags": [
+      "印尼",
+      "东南亚",
+      "选举",
+      "地缘政治",
+      "议会门槛",
+      "宪法法院",
+      "比例代表制",
+      "政党政治"
+    ],
+    "country": "印尼",
+    "date": "2027-01-01",
+    "readingTime": 22,
+    "featured": false,
+    "summary": "据《南华早报》报道，印尼2024年逾1700万张选票因政党未过4%门槛而无缘席位，18个参选政党仅8个进入议会；主要政党拟在2029年大选前把门槛提至5%。评论认为，「委员会人手不足」把机构便利凌驾于代议权之上，草案未公开与放宽总统提名、抗拒错峰选举合起来，暴露的是既有政党的控制权算盘。",
+    "image": "images/articles/indonesia-5-percent-parliamentary-threshold-2029-2026.jpg",
+    "imageCredit": "Unsplash (photo-1540910419892-4a36d2c3266c)",
+    "imageAccessed": "2027-01-01",
+    "imageAlt": "一只手把选票投入深色投票箱，白色背景，象征被计入或被作废的选票",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "17 million votes, 0 seats: Indonesia's clash over a 5% seat threshold",
+        "url": "https://www.scmp.com/week-asia/politics/article/3379849/17-million-votes-zero-seats-indonesias-clash-over-5-seat-threshold",
+        "date": "2026-12-31"
+      },
+      {
+        "source": "Tempo 英文版",
+        "title": "Why Indonesia's Non-Parliament Parties Reject 5% Election Threshold",
+        "url": "https://en.tempo.co/amp/2119921/why-indonesias-non-parliament-parties-reject-5-election-threshold",
+        "date": "2026-09-17"
+      },
+      {
+        "source": "印尼人民代表会议电子媒体",
+        "title": "5 Percent Parliamentary Threshold for 2029 Elections Requires Further Review",
+        "url": "https://emedia.dpr.go.id/en/news/2026/12/04/parliamentary-threshold-lima-persen-di-pemilu-2029-butuh-kajian-lebih-lanjut",
+        "date": "2026-12-04"
+      },
+      {
+        "source": "雅加达穆罕默迪亚大学 UMY",
+        "title": "关于将议会门槛提高5%的讨论，学者们强调浪费选民选票的风险",
+        "url": "https://zh-tw.umy.ac.id/parliamentary-threshold",
+        "date": "2026-09-30"
+      }
+    ],
+    "en": {
+      "title": "Seventeen Million Votes, Not a Single Seat: Who Is Setting the Gate for Indonesia's 2029 Election?",
+      "subtitle": "According to the South China Morning Post, more than 17 million Indonesians voted in 2024 for parties that missed the 4 per cent threshold, leaving only eight parties in the House of Representatives; major parties now want 5 per cent, with some floating 7 per cent",
+      "category": "Geopolitics",
+      "country": "Indonesia",
+      "summary": "According to the South China Morning Post, more than 17 million votes in Indonesia's 2024 election failed to clear the 4 per cent parliamentary threshold, leaving only eight of 18 national parties in the legislature; major parties now want 5 per cent for 2029. The \"committee workload\" rationale puts institutional convenience above representation. Combined with an unpublished draft, widened presidential nominations and resistance to staggered polls, the dispute is about incumbents managing access rather than improving efficiency.",
+      "imageAlt": "A hand dropping a ballot paper into a dark ballot box against a white background, symbolising votes counted and votes discarded",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "17 million votes, 0 seats: Indonesia's clash over a 5% seat threshold",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379849/17-million-votes-zero-seats-indonesias-clash-over-5-seat-threshold",
+          "date": "2026-12-31"
+        },
+        {
+          "source": "Tempo English",
+          "title": "Why Indonesia's Non-Parliament Parties Reject 5% Election Threshold",
+          "url": "https://en.tempo.co/amp/2119921/why-indonesias-non-parliament-parties-reject-5-election-threshold",
+          "date": "2026-09-17"
+        },
+        {
+          "source": "House of Representatives of Indonesia (DPR RI)",
+          "title": "5 Percent Parliamentary Threshold for 2029 Elections Requires Further Review",
+          "url": "https://emedia.dpr.go.id/en/news/2026/12/04/parliamentary-threshold-lima-persen-di-pemilu-2029-butuh-kajian-lebih-lanjut",
+          "date": "2026-12-04"
+        },
+        {
+          "source": "Universitas Muhammadiyah Yogyakarta (UMY)",
+          "title": "Scholars warn of wasted votes in the debate over raising the parliamentary threshold to 5 per cent",
+          "url": "https://zh-tw.umy.ac.id/parliamentary-threshold",
+          "date": "2026-09-30"
+        }
+      ]
+    }
+  },
+  {
     "slug": "overseas-chinese-chambers-guangdong-online-matchmaking-2026",
     "title": "从乡情到供应链：60个海外侨团与广东的线上对接会，把「侨力」写成了产业链接口",
     "subtitle": "据中国新闻网报道，50多个国家的60个海外侨团与80名广东企业代表线上对接产业链协同与生产性服务出海；广东全年50场活动促成47个项目、金额含意向476亿元",
