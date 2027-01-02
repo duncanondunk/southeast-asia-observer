@@ -1,5 +1,80 @@
 [
   {
+    "slug": "thailand-household-debt-loan-sharks-collectors-2027",
+    "title": "84.1%的回落与20%的高利贷：泰国人的债务为什么越还越多？",
+    "subtitle": "据《南华早报》报道，泰国三季度家庭债务率降至七年低点84.1%，但曼谷街头的现金贷名片、超过20%的年利率与上门催收仍在升温；正规信贷收缩不是去杠杆的胜利，而是把风险推向了征信盲区与高利贷市场",
+    "category": "经济产业",
+    "tags": [
+      "泰国",
+      "家庭债务",
+      "高利贷",
+      "债务重组",
+      "非正规经济",
+      "先买后付",
+      "小微融资",
+      "普惠金融",
+      "民生",
+      "东南亚"
+    ],
+    "country": "泰国",
+    "date": "2027-01-02",
+    "readingTime": 19,
+    "featured": false,
+    "summary": "据《南华早报》报道，泰国三季度家庭债务率降至七年低点84.1%，但街头现金贷报价仍超20%、上门催收招人不断。比率回落源于银行收紧授信，并非偿债能力恢复；风险被挤出征信系统，转向合作社贷款盲区与高利贷市场。去杠杆若以催收扩张为代价，只是换了一本账。",
+    "image": "images/articles/thailand-household-debt-loan-sharks-collectors-2027.jpg",
+    "imageCredit": "Pexels — photo 37675713 (Toon Van Dyck)",
+    "imageAccessed": "2027-01-02",
+    "imageAlt": "曼谷耀华力路唐人街街景，泰文与中文招牌交错，街道上车流、摩托车与行人密集",
+    "references": [
+      {
+        "source": "南华早报 South China Morning Post",
+        "title": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
+        "url": "https://www.scmp.com/week-asia/economics/article/3380087/new-year-old-problems-debt-laden-thais-fear-collectors-knocking-doors",
+        "date": "2027-01-02"
+      },
+      {
+        "source": "泰国央行 Bank of Thailand",
+        "title": "Box 3: BOT's targeted financial measures in the recent period",
+        "url": "https://www.bot.or.th/content/dam/bot/documents/en/our-roles/monetary-policy/mpc-publication/monetary-policy-report/mpr-box/MPR_2026_Q2_BOX3.pdf",
+        "date": "2026-06"
+      },
+      {
+        "source": "泰国央行 Bank of Thailand",
+        "title": "Economic and Financial Data (SDDS)",
+        "url": "https://www.bot.or.th/en/statistics/sdds.html",
+        "date": "2026-12"
+      }
+    ],
+    "en": {
+      "title": "84.1% and 20% Interest: Why Thai Household Debt Keeps Growing Even as the Ratio Falls",
+      "subtitle": "Thailand's household debt ratio fell to a seven-year low of 84.1 per cent, yet cash-loan cards offering rates above 20 per cent and doorstep collectors are thriving; the retreat of formal bank credit is not a deleveraging victory but a migration of risk into unrecorded lending",
+      "category": "Economy & Industry",
+      "country": "Thailand",
+      "summary": "Thailand's household debt-to-GDP ratio fell to a seven-year low of 84.1 per cent, yet street cash-loan cards quote rates above 20 per cent and collections are hiring. The decline stems from tighter bank lending, not stronger repayment capacity, pushing risk out of the credit registry into cooperative-loan blind spots and loan sharks. If deleveraging comes at the cost of expanding doorstep collection, it is a change of ledger rather than a recovery.",
+      "imageAlt": "A busy street in Bangkok's Yaowarat Chinatown with Thai and Chinese signs, traffic, motorcycles and pedestrians",
+      "references": [
+        {
+          "source": "South China Morning Post",
+          "title": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
+          "url": "https://www.scmp.com/week-asia/economics/article/3380087/new-year-old-problems-debt-laden-thais-fear-collectors-knocking-doors",
+          "date": "2027-01-02"
+        },
+        {
+          "source": "Bank of Thailand",
+          "title": "Box 3: BOT's targeted financial measures in the recent period",
+          "url": "https://www.bot.or.th/content/dam/bot/documents/en/our-roles/monetary-policy/mpc-publication/monetary-policy-report/mpr-box/MPR_2026_Q2_BOX3.pdf",
+          "date": "2026-06"
+        },
+        {
+          "source": "Bank of Thailand",
+          "title": "Economic and Financial Data (SDDS)",
+          "url": "https://www.bot.or.th/en/statistics/sdds.html",
+          "date": "2026-12"
+        }
+      ]
+    }
+  },
+  {
     "slug": "thailand-delivery-riders-minimum-pay-fuel-2026",
     "title": "六公里32.7泰铢：泰国骑手向政府要一条收入底线，平台的账该由谁算？",
     "subtitle": "据《日经亚洲》报道，泰国配送骑手在燃油同比涨23.5%、每公里计酬跌至3泰铢的挤压下递交请愿，要求按真实运营成本设定最低计酬；从15天承诺拖成120天僵局，真正的问题是平台、商户与消费者之间谁来为底线买单",

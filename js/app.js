@@ -111,7 +111,7 @@
   , '浮动核电': 'Floating Nuclear Power', '哈马黑拉': 'Halmahera', '自备电厂': 'Captive Power Plant'
   , '饮食文化': 'Culinary Heritage', '米其林': 'Michelin Guide'
   , '关键基础设施': 'Critical Infrastructure', '铜价': 'Copper Prices', '国家战略项目': 'National Strategic Project'
-  , '新山': 'Johor Bahru', '跨境交通': 'Cross-Border Transport', '公共交通': 'Public Transport', '德士': 'Taxis', '通勤': 'Commuting', '准证费': 'Permit Fee', '配额': 'Quotas', '监管套利': 'Regulatory Arbitrage', '燃油价格': 'Fuel Prices'};
+  , '新山': 'Johor Bahru', '跨境交通': 'Cross-Border Transport', '公共交通': 'Public Transport', '德士': 'Taxis', '通勤': 'Commuting', '准证费': 'Permit Fee', '配额': 'Quotas', '监管套利': 'Regulatory Arbitrage', '燃油价格': 'Fuel Prices', '家庭债务': 'Household Debt', '高利贷': 'Loan Sharking', '先买后付': 'Buy Now, Pay Later'};
   function tagI18n(t) { return LANG === 'en' ? (TAG_I18N[t] || t) : t; }
 
   // 按语言取文章字段（英文模式优先 a.en[field]）
