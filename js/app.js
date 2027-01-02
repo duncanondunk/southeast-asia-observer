@@ -99,7 +99,7 @@
   , '教育政策': 'Education Policy', '独中统考': 'Unified Examination Certificate (UEC)', '薪资差距': 'Wage Gap'
   , '佐科': 'Jokowi', '吉布兰': 'Gibran Rakabuming Raka', '印尼团结党': 'Indonesian Solidarity Party (PSI)', '副总统': 'Vice Presidency', '政治家族': 'Political Dynasty', '叛国罪': 'Treason', '协商一致': 'Consensus Decision-Making (Musyawarah Mufakat)', '执政联盟': 'Ruling Coalition'
   , '方言': 'Dialects', '华语': 'Mandarin', '文化政策': 'Cultural Policy', '薪酬': 'Public Sector Pay', '跨境污染': 'Transboundary Pollution', '公积金': 'Central Provident Fund'
-  , '巴厘岛': 'Bali', '过度旅游': 'Overtourism', '旅游承载力': 'Tourism Carrying Capacity', '旅游税': 'Tourism Levy'
+  , '巴厘岛': 'Bali', '过度旅游': 'Overtourism', '旅游承载力': 'Tourism Carrying Capacity', '旅游税': 'Tourism Levy', '旅游年': 'Visit Malaysia Year', '教育旅游': 'Education Tourism', '客源市场': 'Source Markets', '承载力': 'Carrying Capacity'
   , '搜索引擎': 'Search Engine', '数字平台': 'Digital Platform', '电子收费': 'Electronic Toll Collection', '数据合规': 'Data Compliance'
   , '污染者付费': 'Polluter Pays', '区域合作': 'Regional Cooperation'
   , '信息公开': 'Information Disclosure', '砷污染': 'Arsenic Contamination', '公民监测': 'Citizen Monitoring'
